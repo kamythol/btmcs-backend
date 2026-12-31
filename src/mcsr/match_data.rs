@@ -90,10 +90,10 @@ pub struct Completions {
     time: u32,
 }
 
-#[derive(Serialize, Deserialize, Debug)]
+#[derive(Serialize, Deserialize, Debug, Default)]
 pub struct Timeline {
     pub(crate) uuid: String,
-    time: u32,
+    pub(crate) time: i64,
     #[serde(rename = "type")]
     pub(crate) timeline_type: String,
 }

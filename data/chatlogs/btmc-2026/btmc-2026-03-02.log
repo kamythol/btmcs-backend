@@ -1,0 +1,317 @@
+# Start logging at 2026-03-02 00:15:41 PST
+[00:15:41] disconnected
+[00:15:41] Server connection timed out, reconnecting
+[00:16:32] connected
+[00:16:33] joined channel
+[00:23:37] disconnected
+[00:23:37] Server connection timed out, reconnecting
+[00:24:16] connected
+[00:24:17] joined channel
+[00:27:46] disconnected
+[00:27:46] Server connection timed out, reconnecting
+[00:28:18] connected
+[00:28:19] joined channel
+[00:29:28] disconnected
+[00:29:28] Server connection timed out, reconnecting
+[00:29:43] connected
+[00:29:45] joined channel
+[00:31:03] disconnected
+[00:31:03] Server connection timed out, reconnecting
+[00:31:19] connected
+[00:31:21] joined channel
+[00:32:14] disconnected
+[00:32:14] Server connection timed out, reconnecting
+[00:32:51] connected
+[00:32:53] joined channel
+[00:33:41] disconnected
+[00:33:41] Server connection timed out, reconnecting
+[00:34:15] connected
+[00:34:21] joined channel
+[00:34:55] disconnected
+[00:34:55] Server connection timed out, reconnecting
+[00:36:15] connected
+[00:36:15] joined channel
+[00:37:24] disconnected
+[00:37:24] Server connection timed out, reconnecting
+[00:37:58] connected
+[00:38:05] joined channel
+[00:40:23] disconnected
+[00:40:23] Server connection timed out, reconnecting
+[00:40:36] connected
+[00:40:37] joined channel
+[01:09:51] disconnected
+[01:09:51] Server connection timed out, reconnecting
+[01:11:02] connected
+[01:11:03] joined channel
+[01:13:33] itsirfan05: GoodMorning TeaTime
+[01:23:04] kamythol: 00:34:55 Server connection timed out, reconnecting 00:36:15 connected 00:36:15 joined channel 00:37:24 disconnected 00:37:24 Server connection timed out, reconnecting 00:37:58 connected 00:38:05 joined channel 00:40:23 disconnected 00:40:23 Server connection timed out, reconnecting 00:40:36 connected 00:40:37 joined channel 01:09:51 disconnected 01:09:51 Server connection timed out, reconnecting 01:11:02 connected 01:11:03 joined channel
+[01:26:57] disconnected
+[01:26:57] Server connection timed out, reconnecting
+[01:38:10] connected
+[01:38:11] joined channel
+[01:38:18] kamythol: my internet went out bruh
+[01:38:25] kamythol: gn ig
+# Start logging at 2026-03-02 01:38:48 PST
+[01:38:48] connected
+[01:38:48] joined channel
+# Stop logging at 2026-03-02 01:38:53 PST
+[01:40:00] disconnected
+[01:40:00] Server connection timed out, reconnecting
+[01:40:01] connected
+[01:40:02] joined channel
+[03:53:07] znxtech: Focus, G. https://youtu.be/K3pKjiUQU6g
+[04:07:56] znxtech: hl3 announcement tomorrow btw trust trust
+[04:23:51] inbqq: @itsirfan05 Itsinbfan05
+[04:27:00] novaa_osu: !watchtime
+[04:27:18] novaa_osu: !commands
+[04:27:18] nightbot: @novaa_osu -> The bot commands for this channel are available at https://nightbot.tv/t/btmc/commands
+[04:27:18] streamelements: @novaa_osu Full Command List: https://streamelements.com/btmc/commands
+[06:12:04] hurleazy: :)
+[06:13:34] teamyosh: YuyukoVibe
+[08:11:45] getchanned: good morning
+[08:11:45] sheppsubot: @getChanned Your afk has been removed. (Afk for 20 hours 10 minutes)
+[08:11:47] getchanned: forsen
+[08:22:58] exersalza: goon morning chan catKISS
+[08:23:17] getchanned: goon morning salsa catKISS
+[08:23:21] exersalza: Strands #729 “Home office alternative” 🟡🔵🔵🔵 🔵🔵🔵
+[08:23:25] exersalza: strands pro
+[09:55:30] exersalza: 18:53:10.708 Twitch Servers requested us to reconnect, reconnecting 18:53:11.515 reconnected 18:53:11.922 joined channel
+[09:57:22] Twitch Servers requested us to reconnect, reconnecting
+[09:57:22] disconnected
+[09:57:22] joined channel
+[10:18:53] teamyosh: https://catboy.best/beatmaps/2513719#osu/5541708 YuyukoVibe
+[10:41:55] hacki_0: !rt
+[10:41:55] streamelements: 0.8 Actuation Point, Rapid Trigger Enabled: 0.3mm Activate | 0.7mm Deactivate
+[11:00:38] kamythol: gm
+[11:00:46] exersalza: gm
+[11:02:33] florin1246: gm
+[11:06:28] inbqq: FRICK  exersalza
+[11:31:13] florin1246: TheVoices
+[11:31:26] getchanned: TheVoices
+[11:56:35] defendium: !scramble
+[11:56:35] sheppsubot: Unscramble this word: usbrh
+[11:56:37] defendium: brush
+[11:56:37] sheppsubot: @Defendium You got it right! brush was the word. Drake You've won 25 Becky Bucks!
+[12:00:44] tapling: exersalza how do i get my libraries inside the venv i just created FeelsDankMan
+[12:00:51] exersalza: pip install
+[12:00:56] tapling: if i try to install them through the terminal its says they already exist
+[12:01:04] exersalza: bc you're not inside the venv
+[12:01:07] exersalza: you gotta activate it
+[12:01:17] exersalza: inside venv/Scripts/
+[12:01:28] exersalza: there should be something for your terminal
+[12:01:50] exersalza: so on normal windows it should be activate.bat or activate.ps1
+[12:02:51] tapling: ok i ran it but its still not there, do i need to restart vscode?
+[12:03:00] exersalza: huh
+[12:03:09] enyoti: vscode has a setting that automatically activates it in the terminal
+[12:03:16] enyoti: just turn that one
+[12:03:17] enyoti: on*
+[12:03:22] exersalza: what enyoti sais
+[12:04:30] tapling: no its active in the terminal, it's not active inside the file that is in the workspace
+[12:04:34] tapling: which the environment is in
+[12:05:14] tapling: like it gives me "no module named "numpy"" when i try to run it in my script
+[12:05:32] enyoti: wdym in the file
+[12:05:39] enyoti: you can install packages from the terminal
+[12:06:25] tapling: ok idk how to explain, i created a venv to use for my script, i have it selected as the 'kernel'
+[12:07:02] exersalza: !afk btmcZzz ThinkL may enyoti help you with anything you need !vanish ThinkR
+[12:07:03] sheppsubot: @exersalza Your afk has been set.
+[12:07:08] tapling: gn
+[12:07:37] getchanned: gn salsa catKISS
+[12:07:52] tapling: i guess the libraries are in the venv already Chatting i just can't use them somehow
+[12:07:57] enyoti: if they're installed in the venv and vscode is pointing the venv then it should just work lol
+[12:08:02] enyoti: relaunch vs code
+[12:08:13] tapling: luh
+[12:08:30] tapling: still not found
+[12:09:16] tapling: ok maybe they aren't there FeelsDankMan
+[12:09:23] streamelements: Join my Discord! https://discord.gg/btmc
+[12:09:51] enyoti: do they show up in .venv/Lib/site-packages
+[12:10:21] tapling: no
+[12:10:29] enyoti: if the venv wasn't activated in the terminal when you installed them they just installed globally
+[12:10:36] tapling: oh wait
+[12:10:43] tapling: Activate.ps1 cannot be loaded because running scripts is disabled on this system.
+[12:10:51] tapling: buh
+[12:10:51] enyoti: cuz it points to the global version unless you tell it not to
+[12:10:59] enyoti: oh yeah i got that too lol
+[12:11:51] enyoti: i don't remember the command to fix it
+[12:12:00] enyoti: something something set execution policy third party blah blah blah
+[12:12:24] streamelements: Follow me on Twitter! https://twitter.com/btmclive
+[12:12:55] kamythol: playstation 1
+[12:18:23] tapling: ok i just made it use cmd
+[12:18:35] enyoti: i don't think it makes much of a difference
+[12:18:46] enyoti: but yeah that's a powershell thing
+[12:19:01] tapling: it works now without changing any security settings or whatever
+[12:19:20] lv60risu: bmc
+[12:19:22] enyoti: well you only have to do it once supposedly Chatting
+[12:19:27] lv60risu: ed is taking his 2 week break o7
+[12:19:30] tapling: per environment no
+[12:19:32] getchanned: mhm
+[12:19:39] getchanned: two week break indeed mhm
+[12:19:40] enyoti: no the security policy change
+[12:19:51] tapling: yeah
+[12:19:58] tapling: u can do it globally too
+[12:20:11] enyoti: once
+[12:20:44] enyoti: i don't remember what scope mine was at when i changed it actually lol
+[12:21:09] tapling: smh no opsec
+[12:21:33] tapling: ok Pog it works
+[12:21:40] enyoti: PS C:\WINDOWS\system32\WindowsPowerShell\v1.0> Get-ExecutionPolicy
+[12:21:43] enyoti: RemoteSigned
+[12:21:51] tapling: WINDOWS
+[12:21:57] enyoti: REEEE WINDOWS
+[12:23:01] getchanned: me when windows completely shits itself for no reason
+[12:23:55] florin1246: helloooooooooo?
+[12:23:59] getchanned: gm florin
+[12:24:16] florin1246: twtch just doesnt let you chat with a vpn on
+[12:24:23] florin1246: weird
+[12:24:33] getchanned: what
+[12:24:46] florin1246: i couldnt chat!
+[12:24:47] getchanned: the fuck were you doing with a vpn LULE
+[12:24:51] tapling: it depends on the vpn
+[12:24:58] tapling: on most mullvad servers i can chat
+[12:25:01] tapling: Chatting
+[12:25:09] florin1246: idk a romanian one
+[12:25:19] tapling: but yes i had some issue with a vpn server and not being able to post images on discord
+[12:25:24] tapling: which was very fun to troubleshoot
+[12:25:35] florin1246: im sure it was
+[12:26:42] getchanned: !afk btmcLeave bed
+[12:26:42] sheppsubot: @getChanned Your afk has been set.
+[12:27:04] tapling: also twitch sometimes
+[12:29:04] kamythol: twitch just decides at random whether i can chat with a vpn on or not
+[12:30:12] lv60risu: oh
+[12:44:06] tapling: my environment crashed...
+[12:44:11] tapling: we love pymc
+[13:03:51] tapling: ahhhh finally made blas work
+[13:04:15] tapling: don't think my usecase actually demanded it but the warning was annoying LULE
+[13:37:57] florin1246: ForeverAlone
+[13:38:02] florin1246: fuk
+[13:38:06] florin1246: forsen
+[13:52:42] mstr3: forsen
+[14:33:54] florin1246: did france own us territory at some point in history?
+[14:34:16] florin1246: U.S*
+[14:35:35] derpyfoxplayz: iirc yeah
+[14:50:09] kamythol: https://youtu.be/7dcNcOnuRAc
+[14:50:12] kamythol: we're regressing
+[14:50:39] tapling: what does that mean
+[14:51:00] tapling: the title
+[14:54:03] kamythol: blah blah it's similar to needing an apple dev license to make and install your own apps
+[14:54:41] kamythol: https://keepandroidopen.org
+[15:00:12] florin1246: 1984
+[15:00:37] florin1246: the frog boils slowly
+[15:00:41] florin1246: we are the frog
+[15:01:00] florin1246: id verification... censorship..
+[15:01:21] aasd2gfn: @kamythol anything but fixing their bs
+[15:01:21] florin1246: government Spyware..
+[15:01:31] tapling: anyone ever get that thing where u have the urge to bite into something hard really strong and it feels good when it hurts
+[15:01:55] florin1246: I havent had that in a loooong time but yes I know what you mean
+[15:02:01] aasd2gfn: yuh
+[15:02:05] tapling: i'm getting that in my hands right now for some reason
+[15:02:16] florin1246: erm
+[15:02:27] florin1246: biting your hands?
+[15:02:31] tapling: no like
+[15:02:33] florin1246: or biting with your handa
+[15:02:45] florin1246: squeezing something
+[15:02:47] tapling: just putting hella force on my hands
+[15:02:51] florin1246: me when I see boo-
+[15:02:53] florin1246: jk
+[15:02:57] tapling: yea squeezing for examle
+[15:03:02] tapling: it would hurt yknow
+[15:03:13] florin1246: do some excersize
+[15:03:16] florin1246: lift
+[15:03:25] tapling: lift what bro
+[15:03:26] florin1246: punch something
+[15:03:30] tapling: i dont have dumbells at home
+[15:03:35] tapling: no its in my palms
+[15:03:40] florin1246: lift those 6 packs of eater
+[15:03:42] florin1246: water
+[15:03:45] tapling: wait i know what i need
+[15:03:55] tapling: massage balls
+[15:04:03] tapling: is this what they are for monkaHmm
+[15:04:06] florin1246: squeeze a water bottle
+[15:04:15] tapling: nah i need it to be like really hard
+[15:04:19] florin1246: well thats one use for them
+[15:04:33] florin1246: people use them like adhd toys I think
+[15:04:47] tapling: yeah i tried doing that but i kept dropping the really hard one
+[15:04:52] tapling: and i think my neighbors could ehar
+[15:04:53] tapling: hear
+[15:05:09] florin1246: u ok btw?
+[15:05:15] florin1246: why do you have that urge
+[15:05:30] znxtech: peepoCozy CoffeeTime gm
+[15:05:35] florin1246: maybe you need to use your energy
+[15:05:48] prodchay: @tapling squeezing boobs yea
+[15:05:52] streamelements: Follow me on Twitter! https://twitter.com/btmclive
+[15:06:14] prodchay: hoooooooooooooooo
+[15:06:14] prodchay subscribed with Prime. They've subscribed for 47 months, currently on a 46 month streak!
+[15:06:15] streamelements: prodchay just subscribed for 47 months PogU HYPERCLAP
+[15:06:24] florin1246: PogU offline sub
+[15:06:53] tapling: @florin1246 how would i know
+[15:07:23] florin1246: Shrug
+[15:07:31] tapling: probalby just lack of sleep
+[15:07:58] florin1246: nah
+[15:08:22] streamelements: Join my Discord! https://discord.gg/btmc
+[15:08:49] tapling: well anyways
+[15:08:51] tapling: GoodNight
+[15:09:09] florin1246: gn
+[15:23:03] florin1246: !afk btmcLeave 🛌
+[15:23:04] sheppsubot: @Florin1246 Your afk has been set.
+[16:36:48] aasd2gfn: Daily osudle #471 🗺🟥🟩⬜️⬜️⬜️ https://osumusicquiz.com/
+[16:36:48] aasd2gfn has been timed out for 1s. 
+[16:42:48] enyoti: i wanna make a ktane bot
+[16:44:26] kamythol: tldr wc Count lines, words, and bytes.
+[16:44:36] kamythol: wow that could've been useful 1 year ago
+[16:51:20] Started upload...
+[16:51:22] Your image has been uploaded tohttps://ftn.s-ul.eu/Irye3DIp(Deletion link:https://s-ul.eu/delete.php?file=Irye3DIp&key=(key)).
+[16:51:24] kamythol: https://ftn.s-ul.eu/Irye3DIp HOLY
+[16:51:51] kamythol: they might be onto something
+[16:51:52] znxtech: short update video
+[16:53:19] enyoti: @znxtech https://www.youtube.com/watch?v=CylLNY-WSJw
+[17:04:55] fybakaa: @ZnxTech, catKISS
+[17:05:01] znxtech: @Fybakaa catKISS
+[17:10:22] lv60risu: o7
+[17:16:39] teamyosh: Fybakaa Tasty
+[17:35:13] fybakaa: Tasty @TeamYosh
+[17:38:45] enyoti: https://x.com/triplemfooty/status/2028346125472891047
+[17:38:52] enyoti: Clue
+[17:47:22] kamythol: me when it hits november
+[18:05:40] claire_deluneee: at btmc go live
+[18:05:55] claire_deluneee: did my message get eaten the fuck
+[18:06:01] claire_deluneee: anyway GoodMorning
+[18:06:14] claire_deluneee: idk if its wayland's fault or chatterino's fault
+[18:06:27] claire_deluneee: but every time i close a popup the wayland connection dies
+[18:06:51] claire_deluneee: the best i can do is log in
+[18:07:01] claire_deluneee: but i cant add splits
+[18:07:16] claire_deluneee: Chatting
+[18:08:41] claire_deluneee: i fucking hate chromebooks
+[18:08:43] claire_deluneee: ReallyMad
+[18:18:13] enyoti: rappa rerun cereal2
+[18:27:38] inbqq: !utime
+[18:27:39] sheppsubot: @inbqq Time for inbqq: 07:27 (+05)
+[18:27:42] inbqq: WYSI
+[18:50:36] aasd2gfn: https://catboy.best/beatmaps/2513719#osu/5541708 new diffs dropped
+[18:50:36] aasd2gfn has been timed out for 1s. 
+[19:03:40] frumpy4: Daily osudle #471 🗺🟩⬜️⬜️⬜️⬜️ https://osumusicquiz.com/
+[19:03:41] frumpy4 has been timed out for 1s. 
+[19:18:48] lv60risu: @BTMC
+[19:20:21] aasd2gfn: @BTMC go live
+[19:53:13] madders2020: bro has fully went dark?
+[20:13:28] kamythol: yeah he quit osu and then quit streaming
+[20:14:27] kamythol: hard drive got 51 r/w errors Death
+[20:14:42] frumpy4: o7
+[20:16:00] kamythol: it's either because i dropped it 3 months ago or because my vm keeps panicking and i can't eject it properly after or it's just naturally dying
+[20:28:25] kamythol: Emotedle #144 🟥🟩 https://btmclive.github.io/emotedle
+[20:35:27] frumpy4: Emotedle #144 🟥🟥🟩 https://btmclive.github.io/emotedle
+[20:35:27] frumpy4 has been timed out for 1s. 
+[21:32:22] kamythol: youtube broke again
+[21:32:25] kamythol: MyHonestReaction
+[21:33:24] kamythol: fuck off man
+[21:55:05] kamythol: a future with flying cars looks a lot more age verification gated right now
+[22:07:02] kexiv_: https://www.youtube.com/watch?v=kzJdZzseRG0 browsing through rips
+[22:07:16] kexiv_: blabla osu whatever
+[22:07:27] kexiv_: https://uwu.so/8ektu2ey09q OMEGADANCEBUTFAST so real
+[22:09:57] kexiv_: ok bed time peepoLeave
+[22:42:17] threegale_: MyHonestReaction im reacting honestly
+[22:58:35] znxtech: Emotedle #144 🟥🟩 https://btmclive.github.io/emotedle
+[22:59:36] znxtech: wtf is that caterpiller at the bottom of the website
+[23:00:05] znxtech: ok its visits
+[23:01:23] kamythol: that is a CAT
+[23:01:50] znxtech: idk man cats usually have only 4 legs
+[23:04:44] znxtech: Listening flyyyyyy in the skyyy flyyyyyy in the wiiiiind
+[23:28:01] kamythol: >pasta random
+[23:28:10] kamythol: 34309 days without pogpegabot

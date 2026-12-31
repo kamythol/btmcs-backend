@@ -3,7 +3,7 @@ use serde::{Deserialize};
 use rocket::serde::{json::Json, Serialize};
 use lazy_static::lazy_static;
 
-mod config;
+pub mod config;
 
 lazy_static!{
     static ref OAUTH_TOKEN: String = config::get_oauth();

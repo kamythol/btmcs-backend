@@ -1,0 +1,942 @@
+# Start logging at 2026-06-25 00:06:00 PDT
+[00:06:00] znxtech: yes you fucking can lmao
+[00:19:56] claire_deluneee: @znxtech theresw no fucking way lmao
+[00:43:32] tapling: https://www.reddit.com/r/osugame/comments/1uf1l9z/beavr_laurinha_costa_six_seven_thats_so_insane/
+[00:43:32] tapling has been timed out for 1s. 
+[00:46:12] darkdylandev: finally not boring scoreposting
+[00:49:59] tapling: kanuii67
+[01:25:56] darkdylandev: kanuii67
+[01:25:58] darkdylandev: bru
+[01:26:10] inbqq: znx watermelon
+[01:26:41] darkdylandev: !rs
+[01:26:42] sheppsubot: Recent score for DarkDylan: Will Stetson - phony [extra] (Astronic, 5.85*) 97.26% 523/1121 | (751/22/1/4) | 185.0pp (259.96 for 98.01% FC) | 4 minutes 11 seconds ago
+[01:26:52] tapling: !rs
+[01:26:53] sheppsubot: Recent score for tapLing: (Failed 70%) Anyma, Argy & Son of Son - Voices In My Head [K-on K-on K-on K-on] (tapLing, 7.54*) 72.51% 113/915 | (288/93/14/54) | 67.26pp (392.91 for 88.58% FC) | 23 seconds ago
+[01:27:01] darkdylandev: @sheppsubot #67 top play i'm not even joking
+[01:27:05] tapling: kanuii67 pp
+[01:28:06] exersalza: GoodMorning
+[01:28:07] sheppsubot: @exersalza Your afk has been removed. (Afk for 9 hours 57 minutes)
+[01:28:10] darkdylandev: @darkdylandev https://ri.nadeko.net/a/TwjXdIj
+[01:28:16] znxtech: inb mango
+[01:28:21] exersalza: i hate myself
+[01:28:23] exersalza: gm znx catKISS
+[01:28:32] znxtech: gm salza!! catKISS
+[01:28:44] exersalza: znx
+[01:28:48] exersalza: ima setup arch on my now
+[01:28:55] exersalza: hopefully dualboot still wokrs
+[01:29:14] exersalza: and can i get your hyprland design config elisAsk
+[01:29:30] znxtech: you want my configs? LULE
+[01:29:38] exersalza: not anymore after this message om
+[01:29:43] darkdylandev: did they update to linux 7 ?
+[01:29:45] darkdylandev: I haven't booted my arch laptop on a while
+[01:29:45] inbqq: @exersalza elisAsk
+[01:29:52] znxtech: https://github.com/ZnxTech/.dotfiles
+[01:30:05] exersalza: i dont think mine will still work after three years luel
+[01:30:06] znxtech: welcome to a pile of unmaintained dogshit
+[01:30:08] darkdylandev: free dotfiles ?
+[01:30:13] darkdylandev: that's like free feet
+[01:30:39] exersalza: oh yeah, didnt they make lua an option now for configuring?
+[01:30:51] exersalza: @darkdylandev https://github.com/exersalza/dotfiles
+[01:31:11] exersalza: only config i've been updating is nvim LULE
+[01:31:14] znxtech: yes but idk if its out yet
+[01:31:21] darkdylandev: damn thx, i'll keep the links to try them once I go back to arch
+[01:31:21] exersalza: i think so
+[01:31:28] exersalza: i set it up in a vm like a week ago
+[01:31:30] znxtech: it prob i havent updated my shit in like 2 months
+[01:31:44] exersalza: https://exersalza.s-ul.eu/GEC3sT12 om
+[01:31:57] darkdylandev: umbre fc incoming
+[01:32:02] claire_deluneee: weiii
+[01:32:13] exersalza: anyways brb checking if dual boot still works or if microshit fucked it up again
+[01:32:14] streamelements: Join my Discord! https://discord.gg/btmc
+[01:32:16] claire_deluneee: >pasta random
+[01:32:16] pogpegabot: Pogpega Did someone say MKO?' Caboozled materializes out of thin air, holding a large bag over his shoulder. Before you can reply he whips out L and J pieces from the bag and slams them on the floor, cracking the ceramic. 'Nobody said MKO!' you yell in desperation, but it is too late - Caboozled had already stacked four floating TSDs in your living room. You close your eyes in resignation to your fate as your house is obliterated in a massive 50 spike.
+[01:32:20] claire_deluneee: Classic
+[01:32:47] znxtech: i really need to redo my entire dotfiles + reinstall arch at some point
+[01:32:55] znxtech: my shit is a mess
+[01:33:05] darkdylandev: same, I saw this guy "Salar" on YT
+[01:33:12] darkdylandev: he has a clean config
+[01:33:17] darkdylandev: I'll copy that
+[01:34:23] darkdylandev: can I send yt links or not ?
+[01:34:40] znxtech: Chatting yes you can
+[01:34:46] darkdylandev: https://www.youtube.com/watch?v=-S_OPP97q3U
+[01:34:48] exersalza: ITS FUCKING BROKEN
+[01:34:49] exersalza: NOOO
+[01:34:54] tapling: u are sub u can send any link
+[01:35:11] darkdylandev: @tapling didn't know that was a sub thing, thx
+[01:35:20] darkdylandev: @exersalza NOOO
+[01:35:23] tapling: https://www.youtube.com/watch?v=-S_OPP97q3U
+[01:35:24] tapling has been timed out for 1s. 
+[01:35:24] znxtech: TrollDespair SmokeTime Qt/Kde configs
+[01:35:26] tapling: Chatting
+[01:35:56] exersalza: also darkdylandev we're all on chatterino or a clone, we could still see links Chatting
+[01:36:14] znxtech: Nerdge its "fork"
+[01:36:17] darkdylandev: isn't it the client made by some streamer ?
+[01:36:24] exersalza: znx ReallyMad
+[01:36:34] tapling: doesnt vanilla twitch chat also see links
+[01:36:36] exersalza: :|:()
+[01:36:37] tapling: deleted
+[01:36:41] tapling: u just have to click on them or smth
+[01:36:42] znxtech: $fork
+[01:36:42] exersalza: i dont think so
+[01:36:45] darkdylandev: well I see links
+[01:36:46] exersalza: znxmech dead
+[01:36:50] znxtech: negetive uptime
+[01:36:51] exersalza: when will he ever be back
+[01:36:52] tapling: i meant deleted messages
+[01:37:05] darkdylandev: oh yeah I see them grayed out
+[01:37:12] tapling: !vanish
+[01:37:16] tapling: ok
+[01:37:17] znxtech: $fork
+[01:37:19] darkdylandev: for you it said 'timed out (1s)'
+[01:37:19] znxmech: :tf: :(){ :|:& }; :
+[01:37:21] tapling: https://www.youtube.com/watch?v=-S_OPP97q3U
+[01:37:21] tapling has been timed out for 1s. 
+[01:37:29] darkdylandev: same yt link
+[01:37:30] tapling: oh nvm you actually can't
+[01:37:42] tapling: i guess it was the ffz addon letting u see them
+[01:37:44] streamelements: Subscribe to my YouTube! https://www.youtube.com/c/btmclive
+[01:37:44] exersalza: ah well, time to setup dual boot again forsen
+[01:37:50] exersalza: !afk dual boot fuckery
+[01:37:50] sheppsubot: @exersalza Your afk has been set.
+[01:38:14] streamelements: Follow me on Twitter! https://twitter.com/btmclive
+[01:38:47] tapling: anyone got silly 200-300 bpm jump/alt
+[01:38:51] tapling: thats like very dense jumps
+[01:38:55] darkdylandev: here I am on chatterino ig
+[01:54:40] exersalza: i uhhh
+[01:54:41] sheppsubot: @exersalza Your afk has been removed. (Afk for 16 minutes 51 seconds)
+[01:54:51] exersalza: may have accidently nuked my windows install om
+[01:54:59] claire_deluneee: gg
+[01:55:06] noelletgs: good riddance
+[01:55:22] tapling: kanuiiSob
+[01:56:17] exersalza: thabk god i just created an image of it
+[01:57:14] exersalza: ok its back Saved
+[01:57:25] tapling: ur like the 3rd person i know who did that
+[01:57:41] exersalza: its not even the first time i did
+[01:57:46] exersalza: i nuked it like 3 times already
+[01:57:46] claire_deluneee: ok how do you accidentally nuke your windows install
+[01:57:50] exersalza: soooo
+[01:57:57] tapling: happy song
+[01:57:58] exersalza: archinstall > best effort > enter > enter > enter
+[01:58:01] exersalza: muscle memory
+[01:58:10] claire_deluneee: theres an archinstall????
+[01:58:13] exersalza: yur
+[01:58:21] exersalza: its been there for the past 5 years tho
+[01:58:22] claire_deluneee: bro ALL my installs are manual
+[01:58:31] noelletgs: setting up dualboot was sooooo fucking annoying with archinstall, for whatever reason i just could not find a guide how to do it properly for the life of me
+[01:58:31] claire_deluneee: i did NOT know theres that
+[01:58:32] exersalza: it got really good tbf
+[01:58:44] exersalza: om
+[01:58:52] noelletgs: every archinstall guide ever wanted me to wipe my whole disk
+[01:58:55] exersalza: claire making the arch install an actual installation
+[01:59:01] noelletgs: 😭
+[01:59:12] exersalza: anyways i ate an snickers ice to calm down
+[01:59:16] exersalza: FeelsGoodMan
+[01:59:29] exersalza: !weather hamburg
+[01:59:29] fossabot: Hamburg, Germany: 🌕 25 °C (77 °F). Feels like 26.3 °C (79.3 °F). 0% cloudy. Wind is blowing from the North-West at 5 mph (8 kph). 65% humidity. Air pressure: ~1020 hPa. Visibility: 6 miles (10 km).
+[02:00:52] exersalza: wellp
+[02:00:57] tapling: !weather riga
+[02:00:58] fossabot: Riga, Latvia: 🌕 21.4 °C (70.5 °F). Feels like 21.4 °C (70.5 °F). 25% cloudy. Wind is blowing from the North-West at 6 mph (9 kph). 56% humidity. Air pressure: ~1016 hPa. Visibility: 6 miles (10 km).
+[02:00:58] exersalza: i cba to make a manual install again
+[02:01:04] exersalza: guess the midnight urge to install arch has to hit again
+[02:01:51] exersalza: or what it
+[02:01:53] exersalza: if
+[02:01:57] exersalza: i get a new 4tb for arch Hmm
+[02:02:14] exersalza: https://exersalza.s-ul.eu/YjPaEAga nvm
+[02:02:14] streamelements: Join my Discord! https://discord.gg/btmc
+[02:03:59] kamythol: yeah good one bro
+[02:04:28] kamythol: https://github.com/Sebixer23/batch-beatmap-downloader-arch 🙏
+[02:05:12] florin1246: salza catKISS
+[02:05:25] znxtech: @exersalza omg its on sale what a great price! 😄
+[02:05:25] exersalza: floring catKISS
+[02:05:28] florin1246: salza will you go to coe
+[02:05:30] kamythol: yeah i know i could've built it myself but i don't have the storage or will to do it
+[02:05:36] exersalza: @florin1246 dont know yet
+[02:05:40] florin1246: mhm
+[02:05:47] exersalza: cant bring myself to pay that much if half of the gang aint even there
+[02:06:07] kamythol: true just wait for next year
+[02:06:07] exersalza: its like a 6 hour drive from me, maybe i come for a day and crash in the car on the parking lot om
+[02:06:09] florin1246: 25 euro a day?
+[02:06:23] exersalza: i think so
+[02:06:27] florin1246: yeah its 13 hours for me I was thinking to do the same maybe
+[02:06:46] tapling: 25 euro a day and 6 hour drive
+[02:06:49] tapling: i wish it was that easy for me
+[02:06:52] tapling: kanuiiSob
+[02:06:57] florin1246: YEP  me too
+[02:07:09] florin1246: imagine being only 6 hours of car
+[02:07:20] exersalza: hamburg baby
+[02:07:25] exersalza: yall should just move here
+[02:07:42] florin1246: I saw ed is going so I wish to meet him and get an autograph
+[02:07:44] streamelements: Subscribe to my YouTube! https://www.youtube.com/c/btmclive
+[02:07:48] exersalza: https://exersalza.s-ul.eu/mCsgt0Fj
+[02:08:01] florin1246: mhm
+[02:08:11] exersalza: @florin1246 i went last year and pulled up to him with new stuff to sign everyday to see if he notices
+[02:08:14] streamelements: Follow me on Twitter! https://twitter.com/btmclive
+[02:09:57] florin1246: lmaoo
+[02:10:15] florin1246: every day something bigger
+[02:10:29] florin1246: "hey ed can you sign my 42" plasma TV please
+[02:10:35] exersalza: om
+[02:10:41] exersalza: then he would defo remember me
+[02:10:57] tapling: get something that already has his signature
+[02:10:59] florin1246: https://kappa.lol/BNDUhS 🫠
+[02:11:00] tapling: and ask again
+[02:11:02] exersalza: oh yeah ed, was nice meeting you, i was the guy who brought an 65" tv to sign
+[02:11:06] noelletgs: @tapling LOL
+[02:11:17] claire_deluneee: fucking photocopy that shit
+[02:11:19] claire_deluneee: om
+[02:11:22] exersalza: om
+[02:11:31] claire_deluneee: go go gadget forgery
+[02:12:12] exersalza: print out his signature on a 3d printer and let him sign it
+[02:12:17] noelletgs: i remember getting my tablet signed by ed in 2023 i was shaking so badly it was so embarassing
+[02:12:44] florin1246: I feel thats pretty normal
+[02:12:46] exersalza: i got my tablet, my hat, my hawaiian shirt, my water bottle and then didnt get the oppurtunity anymore
+[02:12:48] noelletgs: bad nerve control in osu = bad nerve control in real life over literally nothing
+[02:13:33] tapling: you were excited peepoHappy
+[02:13:41] noelletgs: true....
+[02:13:42] tapling: i wish i could feel excitement
+[02:13:55] exersalza: tbf i also was, but in the moment there was nothing but joy
+[02:15:23] noelletgs: it was probably more of a social anxiety thing as well, im way better these days than i was back then so maybe i wouldnt embarass myself as much lmao
+[02:15:27] exersalza: i looove chatgpt 😃 👍
+[02:15:51] noelletgs: i gotta get my new tablet signed anyways i switched tablets like two months after i got my old one signed
+[02:16:00] noelletgs: coe someday for me...
+[02:16:01] florin1246: I was thinking that if I come I will likely be one stinky dude cuz i wont have a place to shower Hmm
+[02:16:10] florin1246: I dont wanna be that guy lowkey...
+[02:16:11] noelletgs: you will be FAR from the only one
+[02:16:33] exersalza: tbf i could prob ask jurrian or some other friends from last year if i can shower at their place
+[02:16:50] tapling: you will be in the unfortunate majority
+[02:17:08] noelletgs: @jurriian yo lemme crash
+[02:17:12] exersalza: water bottles and shampoo Tomfoolery
+[02:17:27] exersalza: @noelletgs i doubt he will after last year Aware
+[02:17:52] noelletgs: idk what happened
+[02:18:13] exersalza: with 10 people in an 4 person airbnb
+[02:18:15] tapling: someone peed in his bed
+[02:18:17] noelletgs: ough
+[02:18:25] exersalza: we were quite loud i think
+[02:18:33] exersalza: znx Wokege
+[02:18:41] znxtech: what Wokege
+[02:18:46] florin1246: how did they manage to pee on the bed...
+[02:18:47] exersalza: last years coe airbnb
+[02:19:41] tapling: https://x.com/MinecraftMeme16/status/2069744155887009856?s=20
+[02:19:41] tapling has been timed out for 1s. 
+[02:19:42] florin1246: did yall get hammered
+[02:19:47] exersalza: not all of us
+[02:19:51] exersalza: but like half did
+[02:20:02] florin1246: Classic
+[02:20:04] exersalza: was fun
+[02:20:07] exersalza: till corona came
+[02:20:23] florin1246: wait you went before corona HUH
+[02:20:25] znxtech: 🤮 alcohol
+[02:20:28] florin1246: what corona
+[02:20:29] florin1246: huh
+[02:20:29] exersalza: no after
+[02:20:35] noelletgs: corona beer
+[02:20:35] florin1246: the beer?
+[02:20:35] znxtech: coe sickness
+[02:20:38] exersalza: like one of us got corona on the last day
+[02:20:41] florin1246: wtf Pffttt
+[02:20:58] exersalza: and prob pulled half of us into it
+[02:20:59] znxtech: i got a good cough for like 2 weeks after coe
+[02:21:09] exersalza: i had 4 weeks Despairge
+[02:21:14] florin1246: you got corona
+[02:21:25] florin1246: the alcohol keeps it away fr
+[02:21:30] exersalza: yur
+[02:21:46] exersalza: i remember one night we came back to airbnb and znx beeing in bed watching an isaacwhy video om
+[02:22:07] exersalza: How do I activate the firewall?
+[02:22:29] znxtech: sudo ufw enable
+[02:22:39] exersalza: good that i found it
+[02:22:39] florin1246: sudo woodo
+[02:22:46] noelletgs: sudo voodoo
+[02:22:49] exersalza: we somehow use the hosters firewall
+[02:22:52] znxtech: sudo systemctl enable --now ufw
+[02:22:57] exersalza: bitch ass friend who doesnt know how to do ufw
+[02:23:04] claire_deluneee: sudo rm -rf /
+[02:23:05] noelletgs: systemctl enable --now --user opentabletdriver
+[02:23:19] noelletgs: does that work or does user have to come before enable
+[02:23:20] noelletgs: forgor
+[02:23:26] florin1246: why tf is everyone a programmer in this chat AINTNOWAY
+[02:23:33] noelletgs: because programming is awesome
+[02:23:33] claire_deluneee: @florin1246 free will
+[02:23:33] florin1246: except me
+[02:23:55] znxtech: sudo rc-update add ufw; sudo rc-service ufw start GIGACHAD
+[02:23:58] noelletgs: tho yea it is strange to me how a sizable portion of ed's regulars are big into linux and/or programming lmao
+[02:24:41] exersalza: also i love how brave broke my bitwarden
+[02:24:44] florin1246: I mean its one of those things where a certain type of people have common interests etc
+[02:25:13] florin1246: also like the stereotypes about who drives what car are mostly true
+[02:25:39] claire_deluneee: i threw a dynamite in my terraria town
+[02:25:40] florin1246: a certain type of person will choose a certain type of car/interests/games
+[02:25:47] claire_deluneee: i have never closed the game so fucking fast LULE
+[02:25:51] tapling: its more of the fact that someone in this chat is likely to be using a custom chat client and being on their pc alot
+[02:25:56] florin1246: the real question is why I am here then
+[02:26:05] tapling: and those traits are very common in people who also do programming stuffs
+[02:26:05] noelletgs: @tapling that makes the most sense to me
+[02:26:12] tapling: so the overlap is obvious
+[02:26:13] exersalza: @tapling dont know what you mean Tomfoolery
+[02:26:27] florin1246: @tapling yeah
+[02:26:55] tapling: @claire_deluneee i have actual paranoia from this
+[02:27:13] tapling: every time i had to put dynamite in chests n shit i took my sweet ass time to not misclick
+[02:29:21] tapling: https://x.com/dinosaurs1969/status/2069933702084223484?s=20
+[02:29:21] tapling has been timed out for 1s. 
+[02:30:24] kamythol: nerd pipeline
+[02:33:05] dexoit: !skin
+[02:33:05] streamelements: @dexoit Current skin: FREEDOM DiVE REiMAGINED: https://osu.ppy.sh/community/forums/topics/2019099 | Skin Archive: https://skins.btmc.live
+[02:34:36] exersalza: nearly forgot to add ssh to ufw monkaS
+[02:35:05] noelletgs: my server is so open to the public its scary
+[02:35:13] noelletgs: no firewall no nothing
+[02:35:28] noelletgs: every webui port forwarded through my domain no password
+[02:35:35] exersalza: i get emails from the german information security team every two weeks bc my db is open to them bc someone is stopping ufw all the time
+[02:36:49] exersalza: i need a bucket
+[02:37:13] defendium: @exersalza this shit hits differently after replaying stanley parable ultra deluxe
+[02:37:43] exersalza: om
+[02:38:18] exersalza: thinking of going to the baumarkt to get a bucket for my filamnent
+[02:41:25] exersalza: rental car and lets go
+[02:41:29] exersalza: !afk bucket
+[02:41:30] sheppsubot: @exersalza Your afk has been set.
+[02:45:15] fybakaa: ShadyCat
+[02:49:52] kamythol: >pasta random
+[02:49:52] pogpegabot: Pogpega Chatting OKAY SO WE HAD THESE BALLS FROM DOLLERAMA; THEY HAD WHITE LIQUID IN THEM. SOME IS SOLID, AND MY BALL WAS A DOG, AND I SQUEEZED MY BALL TOO HARD. my little brother bursted his too, so they were shit balls LULW OH SHIT ITS ALL OVER MY CLOTHES TOO
+[02:50:11] kamythol: cum
+[02:50:30] dexoit: !skin
+[02:50:30] streamelements: @dexoit Current skin: FREEDOM DiVE REiMAGINED: https://osu.ppy.sh/community/forums/topics/2019099 | Skin Archive: https://skins.btmc.live
+[02:51:56] kamythol: >pasta random
+[02:51:56] pogpegabot: Pogpega FUCK SPEZ
+[02:52:05] frumpy4: >pasta random
+[02:52:06] pogpegabot: Pogpega Plink WICKED plink WICKED plink WICKED plink WICKED plink WICKED Pogpega plink WICKED plink WICKED plink WICKED plink WICKED plink WICKED
+[02:52:06] kamythol: >pasta  random
+[02:52:12] noelletgs: Plink
+[02:52:19] noelletgs: plink
+[02:52:19] kamythol: Plink
+[02:52:26] kamythol: >pasta random
+[02:52:26] pogpegabot: Pogpega Upang hanapin ang mga araw ng kaluwalhatian 🌅 lalaban tayo sa daan ng leon 🦁 pagkatapos ay hayaang hugasan ng ulan 🌧️ lahat ng iyong pagmamataas 😇 kaya kung ang tagumpay na ito 🏆 ay ang ating huling odyssey 🚗 pagkatapos ay hayaan ang KAPANGYARIHAN sa loob natin ang magdesisyon 💪
+[02:52:38] kamythol: loob
+[02:52:40] kamythol: >pasta random
+[02:52:40] pogpegabot: Pogpega The speaker expresses their excitement and joy, using a combination of emojis and Pogpega, a popular Twitch emote. However, their enthusiasm is suddenly dampened by the mention of reeferSad, a symbol for sadness or disappointment. Despite this setback, the speaker's initial upbeat tone suggests they are still in good spirits overall.
+[02:53:09] kamythol: so basically
+[02:53:09] You are sending messages too quickly.
+[02:53:11] kamythol: 😀 👍 woohoo!! 😀 👍 Pogpega ! 😀 👍 Pogpega ! 😀 👍 oh reeferSad
+[02:53:19] frumpy4: @pogpegabot i think i have one of those its a duck and i was always scared of popping it
+[02:53:45] noelletgs: sudo pacman -Syu
+[02:53:48] noelletgs: uhhhhh nope
+[02:53:53] noelletgs: this is not my terminal window
+[02:54:16] kamythol: close enough
+[02:54:23] noelletgs: close
+[02:54:40] noelletgs: time to update and sleep
+[02:54:42] noelletgs: gn
+[02:54:47] kamythol: gn
+[02:54:53] frumpy4: g!markov PogpegaBot
+[02:54:59] botterglit: @frumpy4 Generated message for PogpegaBot (try #1): Pogpega Beat Saber. But osu! Standard
+[02:55:56] kamythol: >pasta random
+[02:55:56] pogpegabot: Pogpega @dumbo_elefunt
+[02:56:20] kamythol: >pasta  random
+[02:56:28] kamythol: >pasta random
+[02:56:28] pogpegabot: Pogpega I'd just like to interject for a moment. What you're refering to as Linux, is in fact, GNU/Linux, or as I've recently taken to calling it, GNU plus Linux. Linux is not an operating system unto itself, but rather another free component of a fully functioning GNU system made useful by the GNU corelibs, shell utilities and vital system components comprising a full OS as defined by POSIX.
+[02:56:35] kamythol: incredible
+[02:56:44] frumpy4: g!markov PogpegaBoT
+[02:56:51] botterglit: @frumpy4 Generated message for PogpegaBoT (try #1): Pogpega Fulcrum shitting himself Is a prime example of his crosshair not hittening the notes but they still hitting? Lol obviously hacking
+[02:57:18] mstr3: !rs
+[02:57:18] sheppsubot: Recent score for mstr3: Various Artists - Phonk Jump Pack [Iron Mouse Funk] +DTHDCL (Mike Tyson, 10.71*) 47.97% 37/277 | (81/48/8/68) | 69.95pp (957.88 for 81.14% FC) | 16 seconds ago
+[02:57:29] frumpy4: >pasta random fulcrum
+[02:57:29] pogpegabot: Pogpega Fulcrum shitting himself Is a prime example of his philosophy on life. Not every day will be a hit, just like this one where he shidded his pants. You'll have bad days but don't let that stop you from being who you were meant to be #yodiegang 🙏
+[02:57:34] kamythol: what ever happened to that guy
+[02:58:16] mstr3: !rs
+[02:58:16] sheppsubot: Recent score for mstr3: Expe - MONTAGEM BAILAO X NEVERMIND [DORO'S EXPERT] +DTHDCL (MindFreak, 8.75*) 72.53% 33/206 | (88/14/1/25) | 103.33pp (590.62 for 92.06% FC) | 7 seconds ago
+[03:05:11] mstr3: !rs
+[03:05:11] sheppsubot: Recent score for mstr3: MXZI, Rushex - MONTAGEM BATCHI [INSANE] +DTHDCL (Kumocha, 7.02*) 93.76% 101/269 | (142/10/0/3) | 181.77pp (336.64 for 95.7% FC) | 11 seconds ago
+[03:06:02] mstr3: !rs
+[03:06:03] sheppsubot: Recent score for mstr3: MXZI, Rushex - MONTAGEM BATCHI [INSANE] +DTHDCL (Kumocha, 7.02*) 93.12% 98/269 | (142/7/0/6) | 151.91pp (355.2 for 96.99% FC) | 7 seconds ago
+[03:06:41] florin1246: !scramble
+[03:06:41] sheppsubot: Unscramble this word: ogln
+[03:06:48] florin1246: long
+[03:06:48] sheppsubot: @Florin1246 You got it right! long was the word. Drake You've won 40 Becky Bucks!
+[03:06:51] florin1246: !scramble
+[03:06:51] sheppsubot: Unscramble this word: eehrt
+[03:06:54] florin1246: hearth
+[03:06:59] florin1246: heart
+[03:07:05] florin1246: three
+[03:07:11] florin1246: Dentge
+[03:07:26] florin1246: theer
+[03:07:29] florin1246: reeth
+[03:07:31] florin1246: teeth
+[03:07:44] streamelements: Subscribe to my YouTube! https://www.youtube.com/c/btmclive
+[03:08:01] florin1246: theer
+[03:08:08] florin1246: am i dumb?
+[03:08:14] streamelements: Follow me on Twitter! https://twitter.com/btmclive
+[03:08:15] florin1246: !scramble_anime
+[03:08:15] sheppsubot: Unscramble this anime: arogmraig toaona
+[03:08:21] florin1246: noragami aragoro
+[03:08:22] tapling: there
+[03:08:22] sheppsubot: @tapLing You got it right! there was the word. Drake You've won 40 Becky Bucks!
+[03:08:24] florin1246: noragami aragoto
+[03:08:25] sheppsubot: @Florin1246 You got it right! Noragami Aragoto was the anime. Drake You've won 141 Becky Bucks!
+[03:08:31] florin1246: yes im dumb apparently
+[03:08:49] florin1246: three could also work tho Smadge
+[03:08:53] florin1246: !scramble_anime
+[03:08:54] sheppsubot: Unscramble this anime: dy rh e dvm s hoaiaan:aninga'feitn
+[03:09:15] florin1246: !hint_anime
+[03:09:15] sheppsubot: Here's a hint (anime): h?????????????????????????????????
+[03:09:26] sheppsubot: @defendium DinkDonk Reminder! ok so like
+[03:09:31] florin1246: !hint_anime
+[03:09:31] sheppsubot: Here's a hint (anime): ha????????????????????????????????
+[03:10:54] sheppsubot: Time is up! The anime was Haganai: I don't have many friends
+[03:17:54] tapling: mood
+[03:47:48] kamythol: >pasta random
+[03:47:48] pogpegabot: Pogpega Penne
+[03:47:53] kamythol: =rfind -
+[03:47:54] kamychine: 2026-02-04:[17:47:19] zay͏qza͏yq: -2 gold
+[03:47:54] You are sending messages too quickly.
+[03:47:57] kamythol: =rfind -ss
+[03:47:58] kamychine: 2022-01-24:[16:16:48] shr͏ugn͏a: Caught in 64K UHD surround sound 16 Gigs ram, HDR GEFORCE RTX, TI-80 texas insturments, Triple A duracell battery ultrapower100 Cargador Compatible iPhone 1A 5 W 1400 + Cable 100% 1 Metro Blanco Compatible iPhone 5 5 C 5S 6 SE 6S 7 8 X XR XS XS MAX GoPro hero 1 2 terrabyte xbox series x Dell UltraSharp 49 Curved Monitor - U4919DW Sony HDC-3300R 2/3" CCD HD Super Motion Color Camera, 1080p Resolution Toshiba EM131A5C-SS Microwave Oven with Smart Sensor, E
+[03:47:58] kamythol: br
+[03:48:03] kamythol: WAYTOODANK
+[03:48:38] kamythol: 16 gigs ram
+[03:48:40] kamythol: =rfind -s
+[03:48:41] kamychine: 2024-10-14:[15:36:54] kam͏yth͏ol: who won Chatting
+[03:48:55] kamythol: =rfind -s (\w+ ){4}
+[03:48:56] kamychine: 2024-02-20:[07:52:10] kam͏yth͏ol: smh why can't audio to midi be 100% accurate
+[03:49:01] kamythol: true
+[03:49:03] kamythol: =rfind -s (\w+ ){4}
+[03:49:04] kamychine: 2025-12-26:[12:50:00] kam͏yth͏ol: he already has a vods channel so might as well
+[03:49:10] kamythol: =rfind  -s (\w+ ){4}
+[03:49:11] kamychine: 2024-04-13:[05:17:11] kam͏yth͏ol: it's not even that same
+[03:49:16] kamythol: =rfind -s (\w+ ){4}
+[03:49:17] kamychine: 2023-12-23:[06:46:08] kam͏yth͏ol: its fun to turn off your brain and mine for debris Chatting
+[03:49:45] kamythol: =rfind  -s (\w+ ){4}
+[03:49:46] kamychine: 2025-10-05:[18:48:35] kam͏yth͏ol: PagMan a stack of minute
+[03:50:09] kamythol: =rfind -s (\w+ ){4}
+[03:50:10] kamychine: 2026-04-22:[21:58:42] kam͏yth͏ol: what could possibly be in this video
+[03:50:15] kamythol: =rfind -s (\w+ ){14}
+[03:50:17] kamychine: 2023-08-21:[13:38:39] kam͏yth͏ol: nothing else is really comfortable so i just make a few layers with my pants so less heat goes through
+[03:50:34] kamythol: WhaT
+[03:50:36] kamythol: =rfind -s (\w+ ){14}
+[03:50:37] kamychine: 2024-12-06:[13:42:45] kam͏yth͏ol: actually i remember getting an emote or something just from having a chat open for 2 minutes
+[03:50:43] kamythol: =rfind  -s (\w+ ){14}
+[03:50:44] kamychine: 2026-01-17:[15:58:21] kam͏yth͏ol: i can't wait for a big lag spike and then ed dies to a bedrock ass death
+[03:50:51] kamythol: =rfind -s (\w+ ){14}
+[03:50:52] kamychine: 2024-06-26:[02:44:35] kam͏yth͏ol: avoid this project like the plague. 2-bit coders have taken over and ruined it. best to fork and make your own thing gone from people posting daily to 7 videos in two days. rogue coder has gone full megalomanic!
+[03:51:00] kamythol: =rfind  -s (\w+ ){14}
+[03:51:01] kamychine: 2025-04-20:[14:31:07] kam͏yth͏ol: why does chatterino give the link preview a bold all caps ANIMATED tag for gifs lol
+[03:51:07] kamythol: =rfind -s (\w+ ){14}
+[03:51:08] kamychine: 2025-01-10:[14:32:30] kam͏yth͏ol: have not heard of musynx but my excuse is its not listed in english
+[03:51:21] kamythol: =rfind  -s (\w+ ){14}
+[03:51:22] kamychine: 2026-02-11:[00:31:17] kam͏yth͏ol: genuinely how did he go from always dying in the bastion to always fucking up one cycles
+[03:51:40] kamythol: =rfind -s (\w+ ){14}
+[03:51:41] kamychine: 2024-08-17:[22:53:12] kam͏yth͏ol: there's no demand for a lot of things but somehow they still exist as a project somewhere
+[03:51:51] kamythol: =rfind  -s (\w+ ){14}
+[03:51:52] kamychine: 2025-09-08:[15:48:34] kam͏yth͏ol: why is it that i don’t wanna do something but then i fucking drag myself to do it and then i get hooked for like 5 ours
+[03:51:59] kamythol: ours
+[03:54:18] znxtech: !afk
+[03:54:18] sheppsubot: @ZnxTech Your afk has been set.
+[03:54:53] defendium: =rfind -s
+[03:54:54] kamychine: 2021-06-16to2021-06-30:[2021-06-27 13:59:29] def͏end͏ium: :tf:
+[03:55:27] disconnected
+[03:55:27] Server connection timed out, reconnecting
+[03:55:28] connected
+[03:55:28] joined channel
+[03:59:55] fybakaa: @Defendium DinkDonk
+[04:00:00] defendium: @Fybakaa DinkDonk
+[04:07:40] le0276: !dc
+[04:07:40] streamelements: @le0276 BTMC Discord: https://discord.gg/btmc
+[04:18:56] exersalza: chat Sadge
+[04:18:56] sheppsubot: @exersalza Your afk has been removed. (Afk for 1 hours 37 minutes)
+[04:19:02] exersalza: they didnt have buckets
+[04:19:17] soword: NOOO
+[04:19:29] exersalza: meow soword
+[04:19:38] soword: @exersalza meow !
+[04:25:49] exersalza: mr znx you dont have satisfactory
+[04:25:50] exersalza: D:
+[04:43:32] aasd2gfn: Jeje7dyejenaoaoahevehsuaoqmwnedh
+[04:43:34] aasd2gfn: Sorry
+[04:46:01] exersalza: JULIO
+[04:46:04] exersalza: hey :3
+[04:46:12] aasd2gfn: Sup
+[04:46:40] aasd2gfn: Fucking love waking up 5am everyday FeelsGoodMan
+[04:46:56] aasd2gfn: The more i sleep the more sleepy i feel this time
+[05:04:12] fybakaa: @exersalza catKISS
+[05:04:17] exersalza: fyb catKISS
+[05:04:27] exersalza: @aasd2gfn me for the past 5 years btmcDed
+[05:10:07] derpyfoxplayz: https://x.com/cryshina81/status/2070110802649010316 he got the wooting 80he now
+[05:34:15] prodchay: I cant anymore mannnn im dyingggg
+[05:34:23] prodchay: can someone turn off the sun
+[05:38:13] derpyfoxplayz: yes please 🙏
+[05:41:35] claire_deluneee: https://x.com/CavoesOsuEvent/status/2069793292032557447
+[05:41:37] claire_deluneee: im fucking sobbing
+[05:43:26] exersalza: I FUCKING SAW THAT GUY YESTERDAY ON MY FY PAGE
+[05:44:25] tapling: btmc?
+[05:55:55] kamythol: @aasd2gfn yeah i need to stop sleeping 9 hours a day
+[05:56:18] kamythol: when did ssds become normal
+[05:56:23] aasd2gfn: 2015?
+[05:56:26] aasd2gfn: 16 maybe
+[05:57:12] kamythol: randomly thought of that one ssd vs hdd windows boot race video where the ssd gapped
+[05:57:37] exersalza: @tapling no the naked lifter
+[05:58:00] kamythol: like that shit is the definition of revolutionary
+[05:58:14] kamythol: wonder if we'll ever have that again
+[05:58:38] kamythol: maybe not during this time though..
+[05:58:47] exersalza: m.2
+[05:59:16] kamythol: what would the successor to sdds be called
+[05:59:24] kamythol: ssds
+[05:59:36] claire_deluneee: stateless tachyonic drives
+[05:59:40] claire_deluneee: aka stds
+[05:59:45] tapling: True
+[05:59:51] exersalza: sas drives Tomfoolery
+[06:00:03] kamythol: ass drive
+[06:00:22] exersalza: ssss
+[06:00:24] exersalza: sssd*
+[06:01:05] kamythol: hdd ssd hmm
+[06:01:31] claire_deluneee: @kamythol atomic storage system
+[06:01:51] claire_deluneee: fuck using magnets we're scanning ATOMS
+[06:02:10] kamythol: yeah whatever ill put my bryd on ass being the next name
+[06:02:14] kamythol: bets
+[06:02:14] streamelements: Join my Discord! https://discord.gg/btmc
+[06:02:35] exersalza: https://appliedenergistics.org/
+[06:02:47] claire_deluneee: No link info found (520)
+[06:03:17] kamythol: we're not naming it ae2
+[06:03:20] kamythol: gn
+[06:03:24] exersalza: gn
+[06:03:39] exersalza: ae4^2
+[06:05:00] kamythol: bro i'm so stupid i tried updating a package in my vm but the terminal i opened was on my host and not the vm
+[06:05:11] kamythol: !remind 8h remove thign
+[06:05:11] sheppsubot:  Set reminder to occur in 8 hours 0 minutes YIPPEE
+[06:05:12] kamythol: gn
+[06:05:17] tapling: thi gn
+[06:05:20] exersalza: !remind 8h remove thigh
+[06:05:20] sheppsubot: @exersalza Set reminder to occur in 8 hours 0 minutes YIPPEE
+[06:05:28] disconnected
+[06:05:29] joined channel
+[06:05:34] tapling: !remind 8h hi
+[06:05:34] sheppsubot: @tapLing Set reminder to occur in 8 hours 0 minutes YIPPEE
+[06:07:44] streamelements: Subscribe to my YouTube! https://www.youtube.com/c/btmclive
+[06:12:21] aasd2gfn: @claire_deluneee I meaan
+[06:12:26] aasd2gfn: Technically doable?
+[06:33:02] derpyfoxplayz: r/osureport is just getting spammed with posts on toromivana at this point 💀
+[06:38:42] derpyfoxplayz: https://www.reddit.com/r/osureport/comments/1ufa2v5/osustd_cryshina_breathing/ AINTNOWAY
+[06:43:03] aasd2gfn: Non serious post
+[06:43:05] aasd2gfn: Just ignore
+[06:43:19] derpyfoxplayz: the other 2 are nothing burgers too
+[06:47:18] ambatoonat: !skin
+[06:47:19] streamelements: @ambatoonat Current skin: FREEDOM DiVE REiMAGINED: https://osu.ppy.sh/community/forums/topics/2019099 | Skin Archive: https://skins.btmc.live
+[06:54:30] aasd2gfn: Literally shitpost
+[07:08:20] exersalza: !afk grass touching
+[07:08:20] sheppsubot: @exersalza Your afk has been set.
+[07:26:32] tapling: https://x.com/eliteobsolete/status/2069784585022423396?s=20
+[07:26:32] tapling has been timed out for 1s. 
+[07:40:54] worrth_: !skin
+[07:40:54] streamelements: @worrth_ Current skin: FREEDOM DiVE REiMAGINED: https://osu.ppy.sh/community/forums/topics/2019099 | Skin Archive: https://skins.btmc.live
+[08:03:10] getchanned: good morning
+[08:03:11] sheppsubot: @getChanned Your afk has been removed. (Afk for 18 hours 9 minutes)
+[08:38:08] getchanned: !rs
+[08:38:09] sheppsubot: Recent score for Channed: (Failed 9%) Toromaru - Enigma [ULTRA] +CL (Avena, 6.9*) 86.75% 90/1120 | (67/15/0/1) | 277.33pp (432.11 for 98.89% FC) | 55 seconds ago
+[08:38:11] getchanned: !rs
+[08:38:14] getchanned: dumbass
+[08:38:17] getchanned: !rs
+[08:38:18] sheppsubot: Recent score for Channed: (Failed 41%) Toromaru - Enigma [ULTRA] +CL (Avena, 6.9*) 89.38% 160/1120 | (324/28/11/12) | 206.0pp (383.44 for 96.92% FC) | 14 seconds ago
+[08:38:21] getchanned: good map
+[08:39:36] getchanned: !rs
+[08:39:36] sheppsubot: Recent score for Channed: (Failed 42%) Toromaru - Enigma [ULTRA] +CL (Avena, 6.9*) 92.49% 416/1120 | (348/21/1/14) | 214.85pp (417.13 for 98.36% FC) | 10 seconds ago
+[08:39:38] getchanned: fuck!
+[08:45:03] getchanned: !rs
+[08:45:04] sheppsubot: Recent score for Channed: SHK - Identity Part 4 (Sped Up Ver.) [flow aim godmode] +NFCL (Janeru, 8.35*) 85.79% 139/850 | (588/47/7/63) | 86.28pp (599.42 for 94.73% FC) | 25 seconds ago
+[08:45:08] getchanned: I still love this map
+[08:45:14] getchanned: it's so fun
+[09:09:34] tapling: https://x.com/exaiosu/status/2069645397967122550?s=20
+[09:09:34] tapling has been timed out for 1s. 
+[09:25:37] defendium: !scramble
+[09:25:37] sheppsubot: Unscramble this word: itegnts
+[09:25:44] defendium: ignites
+[09:25:57] defendium: !hint
+[09:25:57] sheppsubot: Here's a hint (word): s??????
+[09:26:00] defendium: signet
+[09:26:14] defendium: stinge
+[09:26:16] defendium: bro
+[09:26:18] defendium: bro
+[09:26:20] defendium: !Hint
+[09:26:20] sheppsubot: Here's a hint (word): se?????
+[09:26:27] defendium: setting
+[09:26:27] sheppsubot: @Defendium You got it right! setting was the word. Drake You've won 45 Becky Bucks!
+[09:27:12] getchanned: hai defender!! miyanoHype
+[09:27:18] defendium: hai chan miyanoHype
+[10:20:06] oathkeepers: !time
+[10:20:06] streamelements: @oathkeepers It is currently 10:20 AM for Ed (Los Angeles, US Pacific)
+[10:22:29] defendium: >pasta random
+[10:22:29] pogpegabot: Pogpega rat fucker [are you a rat] +DT [6.42★] | C | 3.47PP (163.36PP for 78.64% FC) | 70.19%| 298,170 | x116/324 | [128/62/5/18] | Try #1 • On osu! Akatsuki Server
+[10:22:34] defendium: cereal2 IT WORKS
+[10:22:40] defendium: >pasta random
+[10:22:40] pogpegabot: Pogpega >pasta new *copypasta*
+[10:22:42] defendium: >pasta  random
+[10:22:43] getchanned: cereal2
+[10:22:44] defendium: >pasta random
+[10:22:45] pogpegabot: Pogpega cum in the sink or sink in the cum?
+[10:22:51] getchanned: both
+[10:22:54] defendium: auh
+[10:23:00] getchanned: >pasta random
+[10:23:00] pogpegabot: Pogpega @AdaptedGD
+[10:23:03] getchanned: >pasta  random
+[10:23:06] getchanned: >pasta random
+[10:23:06] pogpegabot: Pogpega ay tha- ay that crawfish alive dont do that, ay that crawfish alive AY- AY GET THAT CRAWFISH OUTTA THERE! AYYY GET THAT CRAWFISH OUTTA THERE! uh~oh... reeferSad
+[10:23:11] getchanned: uh oh
+[10:23:16] 1e16: Glerm
+[10:23:22] defendium: uhmge
+[10:23:49] defendium: >pasta random
+[10:23:49] pogpegabot: Pogpega Ye who are blessed by dictum divine, and who bear in your breasts earnest hearts that yearn for endless knowledge, browse through this treasure trove of endless wisdom! Here, in these halls that link your realm to the Immernachtreich, lies a paradise in which your Prinzessin finds repose. Now, now, thou needst not rush to seek an audience. When you have witnessed the rise and fall of countless worlds and deciphered the truth
+[10:24:14] florin1246: Glerm
+[10:37:35] inbqq: defendium
+[10:37:41] defendium: inbqq
+[10:37:43] inbqq: Hello
+[10:37:46] defendium: Hello
+[10:37:46] inbqq: Okay
+[10:37:57] defendium: uhm
+[10:38:31] getchanned: inbqq
+[10:38:34] inbqq: defendium i almost got an ace with a bandit today
+[10:38:43] defendium: whatever the fuck that means
+[10:38:44] inbqq: getChanned
+[10:38:51] getchanned: Hello
+[10:38:54] inbqq: @defendium it means i almost got an ace with a bandit
+[10:38:56] inbqq: Hello
+[10:39:02] defendium: wow thanks for explaining
+[10:39:06] getchanned: HUGGIES
+[10:39:21] inbqq: ok look
+[10:39:23] inbqq: !def i
+[10:39:23] sheppsubot: @inbqq (1/10) i [noun] :the 9th letter of the English alphabet | from before 12th century
+[10:39:30] inbqq: !def almost
+[10:39:30] sheppsubot: @inbqq (1/7) almost [adverb] :very nearly but not exactly or entirely | from before 12th century
+[10:39:37] inbqq: !def got
+[10:39:37] sheppsubot: @inbqq (1/10) got :No definition available for this index
+[10:39:43] inbqq: mhm
+[10:39:45] inbqq: you get the idea
+[10:39:48] defendium: explanation ruined
+[10:40:23] inbqq: defendium should i pull velina
+[10:40:28] inbqq: or wait for ramielle
+[10:40:33] defendium: ramielle
+[10:40:36] defendium: idk who velina is
+[10:40:41] inbqq: ramielle is wanted
+[10:40:44] inbqq: i saw posters on the wall
+[10:40:46] inbqq: why is she wanted
+[10:40:51] inbqq: i mean i want her
+[10:40:53] inbqq: mhm
+[10:40:56] defendium: you have answered yourself
+[10:41:01] inbqq: i want her and i want her
+[10:41:02] inbqq: ykwim
+[10:41:44] inbqq: getChanned thoughts on the new skin bundle in valorant
+[10:43:00] getchanned: idk I dont play valorant anymore
+[10:58:24] defendium: !scramble
+[10:58:24] sheppsubot: Unscramble this word: ormdencma
+[10:58:27] defendium: commander
+[10:58:27] sheppsubot: @Defendium You got it right! commander was the word. Drake You've won 72 Becky Bucks!
+[10:58:30] defendium: =rfind -s
+[10:58:32] kamychine: 2021-08-01to2021-09-01:[2021-08-29 10:16:48] def͏end͏ium: om
+[10:58:34] defendium: om
+[10:58:36] defendium: >pasta random
+[10:58:36] pogpegabot: Pogpega Meditating OkaygeBusiness MaN Meditating OkaygeBusiness MaN Meditating OkaygeBusiness MaN Meditating OkaygeBusiness MaN Meditating OkaygeBusiness MaN Meditating OkaygeBusiness MaN Meditating OkaygeBusiness MaN Meditating OkaygeBusiness MaN Meditating OkaygeBusiness MaN 3:19 REVAULT: KEKW
+[10:58:49] inbqq: !scramble
+[10:58:49] sheppsubot: Unscramble this word: nifish
+[10:58:53] inbqq: finish
+[10:58:53] sheppsubot: @inbqq You got it right! finish was the word. Drake You've won 36 Becky Bucks!
+[11:01:20] oathkeepers: reddit.com/r/osureport/comments/1uf8zbq/osustd_cryshina_aim_assistance/ another one
+[11:01:38] oathkeepers: nothing in it tho
+[11:02:14] streamelements: Join my Discord! https://discord.gg/btmc
+[11:08:07] techmaster728: 🕴️
+[11:14:21] inbqq: !scramble
+[11:14:21] sheppsubot: Unscramble this word: pictmvieote
+[11:14:44] inbqq: competitive
+[11:14:44] sheppsubot: @inbqq You got it right! competitive was the word. Drake You've won 77 Becky Bucks!
+[11:15:46] inbqq: !scramble
+[11:15:47] sheppsubot: Unscramble this word: lfy
+[11:15:48] inbqq: fly
+[11:15:49] sheppsubot: @inbqq You got it right! fly was the word. Drake You've won 24 Becky Bucks!
+[11:16:14] inbqq: !scramble
+[11:16:14] sheppsubot: Unscramble this word: tpae
+[11:16:16] inbqq: tape
+[11:16:16] sheppsubot: @inbqq You got it right! tape was the word. Drake You've won 20 Becky Bucks!
+[11:16:18] inbqq: !scramble
+[11:16:18] sheppsubot: Unscramble this word: rfo
+[11:16:20] inbqq: for
+[11:16:20] sheppsubot: @inbqq You got it right! for was the word. Drake You've won 30 Becky Bucks!
+[11:16:22] inbqq: !scramble
+[11:16:23] sheppsubot: Unscramble this word: seidl
+[11:16:28] inbqq: slide
+[11:16:28] sheppsubot: @inbqq You got it right! slide was the word. Drake You've won 30 Becky Bucks!
+[11:16:32] inbqq: !scramble
+[11:16:33] sheppsubot: Unscramble this word: infgnid
+[11:16:40] inbqq: finding
+[11:16:40] sheppsubot: @inbqq You got it right! finding was the word. Drake You've won 42 Becky Bucks!
+[11:17:56] inbqq: !scramble
+[11:17:56] sheppsubot: Unscramble this word: lena
+[11:17:58] inbqq: lean
+[11:17:58] sheppsubot: @inbqq You got it right! lean was the word. Drake You've won 28 Becky Bucks!
+[11:18:03] inbqq: bleedPurple
+[11:18:25] inbqq: !scramble
+[11:18:25] sheppsubot: Unscramble this word: swearn
+[11:18:49] inbqq: answer
+[11:18:50] sheppsubot: @inbqq You got it right! answer was the word. Drake You've won 60 Becky Bucks!
+[11:19:45] inbqq: !scramble
+[11:19:46] sheppsubot: Unscramble this word: riaf
+[11:20:21] inbqq: fair
+[11:20:21] sheppsubot: @inbqq You got it right! fair was the word. Drake You've won 40 Becky Bucks!
+[11:26:06] fybakaa: elisDancy
+[11:28:46] inbqq: Fybakaa ThatsAServe
+[11:29:03] fybakaa: inbqq ShadyCat
+[12:04:08] tapling: !scramble
+[12:04:09] sheppsubot: Unscramble this word: otnstalucn
+[12:04:26] tapling: locations
+[12:04:48] tapling: !hint
+[12:04:48] sheppsubot: Here's a hint (word): c?????????
+[12:04:55] tapling: Defendium u know this
+[12:05:42] defendium: !hint
+[12:05:42] sheppsubot: Here's a hint (word): co????????
+[12:05:48] defendium: consultant
+[12:05:48] sheppsubot: @Defendium You got it right! consultant was the word. Drake You've won 56 Becky Bucks!
+[12:05:52] tapling: Drake
+[12:23:58] mstr3: !rs
+[12:23:59] sheppsubot: Recent score for mstr3: Expe - MONTAGEM BAILAO X NEVERMIND [DORO'S EXPERT] +DTHDCL (MindFreak, 8.75*) 78.39% 50/206 | (94/18/2/14) | 160.75pp (564.28 for 89.32% FC) | 10 seconds ago
+[12:25:35] mstr3: !rs
+[12:25:36] sheppsubot: Recent score for mstr3: Expe - MONTAGEM BAILAO X NEVERMIND [DORO'S EXPERT] +DTHDCL (MindFreak, 8.75*) 76.3% 47/206 | (93/13/2/20) | 127.07pp (589.22 for 91.93% FC) | 11 seconds ago
+[12:34:16] mstr3: !rs
+[12:34:16] sheppsubot: Recent score for mstr3: Sayfalse, Scythermane, TRXSHBXY - ESSE CARA! [INSANE!] +DTCL (Mita, 6.21*) 97.49% 223/255 | (141/4/0/1) | 184.92pp (273.24 for 98.17% FC) | 12 seconds ago
+[12:34:36] mstr3: okay i have a 300 when this gets ranked
+[12:57:13] oathkeepers: !o
+[12:57:14] sheppsubot: Oathkeepers's profile [osu!standard]: #30677 ↓1132 (GB#1140) - 7369.02pp; Peak: #23169 1 years 7 months ago | 98.36% | 97293 playcount (1196 hrs) | Medal count: 53/352 (15.06%) | Followers: 119 | Mapping subs: 5
+[12:57:19] oathkeepers: !o tapling
+[12:57:20] sheppsubot: tapLing's profile [osu!standard]: #57671 ↓544 (LV#162) - 6177.52pp; Peak: #54821 1 years 3 months ago | 96.61% | 108227 playcount (1960 hrs) | Medal count: 67/352 (19.03%) | Followers: 65 | Mapping subs: 0
+[12:57:27] oathkeepers: gg
+[12:57:35] tapling: almost 2k
+[12:57:51] oathkeepers: 67
+[12:58:06] tapling: when do i get good
+[12:58:21] oathkeepers: gotta get the flow state
+[13:28:45] mstr3: !rs
+[13:28:46] sheppsubot: Recent score for mstr3: Expe - MONTAGEM BAILAO X NEVERMIND [DORO'S EXPERT] +DTHDCL (MindFreak, 8.75*) 82.55% 51/206 | (100/17/0/11) | 194.15pp (581.14 for 91.15% FC) | 9 seconds ago
+[14:05:11] sheppsubot: @kamythol DinkDonk Reminder! remove thign
+[14:05:20] sheppsubot: @exersalza DinkDonk Reminder! remove thigh
+[14:05:28] noelletgs: remove thigh
+[14:05:34] sheppsubot: @tapling DinkDonk Reminder! hi
+[14:05:43] tapling: DinkDonk
+[14:06:11] frumpy4: @exersalza, 🦵 nom
+[14:06:11] sheppsubot: @frumpy4 exersalza is afk (6 hours 57 minutes ago): grass touching
+[14:14:15] tapling: https://x.com/YEAROFTHEWIZARD/status/2069928622635323608?s=20
+[14:14:15] tapling has been timed out for 1s. 
+[14:51:09] getchanned: !afk btmcLeave bed
+[14:51:09] sheppsubot: @getChanned Your afk has been set.
+[15:10:00] samurai_guy_: !skin
+[15:10:01] streamelements: @samurai_guy_ Current skin: FREEDOM DiVE REiMAGINED: https://osu.ppy.sh/community/forums/topics/2019099 | Skin Archive: https://skins.btmc.live
+[15:18:32] kamythol: gm
+[15:22:34] disconnected
+[15:22:34] Server connection timed out, reconnecting
+[15:22:36] connected
+[15:22:37] joined channel
+[15:25:01] kamythol: >pasta random
+[15:25:01] pogpegabot: Pogpega it is a known fact that every person that has played osu for years has the ability to erase someone off the earth with a flick of their index and middle finger
+[15:26:42] kexiv_: True
+[15:26:51] frumpy4: >pasta random
+[15:26:51] pogpegabot: Pogpega HAPPY BIRTHDAY DANIEL !!! did you really think I’d let this day pass quietly? I know the kind of power you vibe with, the kind that keeps climbing no matter what. So here’s your gift, a profile picture wrapped in that same aura, use it anywhere, you know the rule, EVEN IF THE STAIRS NEVER END, WE KEEP CLIMBING!!!
+[15:38:10] kexiv_: insane banger from decaten https://x.com/decaten10/status/2069897171747344869
+[15:48:03] kamythol: sunday..
+[16:05:07] oathkeepers: what song says this melodies so complex
+[16:09:00] afkkinglp: Truths, Ironies, The Secret Lyrics ?
+[16:16:13] oathkeepers: yes ty
+[16:24:04] znxtech: https://x.com/wario64/status/2070194751907770562
+[16:24:04] sheppsubot: @ZnxTech Your afk has been removed. (Afk for 12 hours 29 minutes)
+[16:24:17] znxtech: its time to open up your wallets guys
+[16:26:32] znxtech: also gm
+[16:27:59] znxtech: BELIEVERS holy fuck i love steam sales
+[16:40:47] derpyfoxplayz: @znxtech ikr
+[16:43:18] enyoti: !rs
+[16:43:18] sheppsubot: Recent score for Enyoti: Ayase Rie - Hijitsuzaikei Joshitachi wa Dou Surya Ii Desu ka? [Affection] +EZCL (Lasse, 6.43*) 91.92% 260/1595 | (1088/49/3/62) | 49.96pp (290.37 for 97.07% FC) | 7 seconds ago
+[16:44:05] enyoti: i'm playing very well for having no warmup and could probably get a good score on this right now but i'm lowkey just lazy
+[16:44:26] enyoti: time to bullshit for 15 minutes and then hop off
+[16:45:00] frumpy4: https://7tv.app/emotes/01KDZREQX4SCWP8Y9J0QBN3DET
+[16:45:09] kamythol: urethra
+[16:45:12] enyoti: ugly ass cat
+[16:45:23] znxtech: URETHRA! 💡
+[16:49:23] enyoti: !rs
+[16:49:24] sheppsubot: Recent score for Enyoti: Street - Maritime Police [Marigold] +EZCL (Mir, 5.54*) 95.66% 248/1424 | (847/26/3/19) | 54.97pp (165.63 for 97.78% FC) | 9 seconds ago
+[16:49:26] enyoti: score v 1
+[16:51:42] enyoti: !rs
+[16:51:43] sheppsubot: Recent score for Enyoti: Toyama Nao - Gunjou Infinity [Forever] +EZCL (HeTo, 5.53*) 100% 586/586 | (427/0/0/0) | 176.71pp | 5 seconds ago
+[16:51:44] enyoti: lmao
+[16:51:55] enyoti: it be like that sometimes
+[16:59:16] kexiv_: i always thought it would be so easy grocery shopping for myself
+[16:59:32] kexiv_: cause it's so easy to just not get the shit you know you shouldn't eat
+[16:59:37] kexiv_: and that part is true
+[16:59:49] kexiv_: but then i'm annoyed that i don't have any chips or shit to eat
+[17:01:26] enyoti: !rs
+[17:01:27] sheppsubot: Recent score for Enyoti: seatrus - MONONOKE [Orientalism] +EZCL (Realazy, 5.74*) 95.16% 276/1254 | (759/41/0/12) | 76.64pp (183.59 for 96.63% FC) | 10 seconds ago
+[17:01:30] enyoti: okayyyyy
+[17:01:34] enyoti: i can play this now apparently
+[17:02:40] kexiv_: RNGdle 🎲 524423 🟩 UNCOMMON • Top 45% 🟩 🌌 Meaning of Life 🟩 🔗 2 Consecutive Numbers (Nearby) ⬜ 👯‍♀️ Two Pair +10 more 5,739 EP https://rngdle.com
+[17:02:49] kexiv_: audibly upset that the last digit wasnt 5
+[17:03:00] kexiv_: also the site is just working properly
+[17:03:10] enyoti: i can get a decent score on that
+[17:03:20] frumpy4: RNGdle 🎲 18822 🟦 RARE • Top 17% 🟩 👨‍👩‍👧‍👦 Contiguous Two Pair 🟩 ♠️ Blackjack 🟩 ⚜️ Trinity +9 more 12,467 EP https://rngdle.com
+[17:04:01] frumpy4: Despairge the silhouetted family emojis
+[17:04:24] frumpy4: so fucking stupid man
+[17:05:02] kexiv_: new aricin upload
+[17:05:05] kexiv_: reeferSad it's so peak
+[17:05:50] enyoti: !rs
+[17:05:50] sheppsubot: Recent score for Enyoti: iconoclasm feat.GUMI - Idola [Final Deus] +EZCL (toybot, 5.66*) 97.57% 323/829 | (606/8/1/9) | 101.69pp (187.53 for 99.01% FC) | 10 seconds ago
+[17:05:51] enyoti: ok
+[17:08:07] kamythol: c
+[17:08:48] 1e16: d
+[17:10:21] disconnected
+[17:10:21] Server connection timed out, reconnecting
+[17:10:37] connected
+[17:10:38] joined channel
+[17:11:52] enyoti: !rs
+[17:11:53] sheppsubot: Recent score for Enyoti: Camellia - farewell to today [Bye] +EZCL (Scaltinof, 5.7*) 97.27% 390/2457 | (1532/38/0/18) | 83.7pp (221.52 for 98.4% FC) | 4 seconds ago
+[17:11:55] enyoti: WYSI
+[17:12:39] enyoti: i kinda trolled so i can probably get a 98 if i tried
+[17:12:53] frumpy4: Emotedle #259 🟩 https://btmclive.github.io/emotedle
+[17:13:42] enyoti: https://osu.ppy.sh/scores/6076155249 oh this is probably also worth something in the rework
+[17:13:50] enyoti: i can't check now tho cuz the site is dead
+[17:15:58] disconnected
+[17:15:58] Server connection timed out, reconnecting
+[17:16:27] connected
+[17:16:28] joined channel
+[17:21:56] aasd2gfn: felt
+[17:22:33] enyoti: !rs
+[17:22:34] sheppsubot: Recent score for Enyoti: Camellia - Looking for Edge of Ground [Artificial Star] +EZCL (Mir, 5.92*) 95.91% 606/3267 | (2017/102/3/17) | 91.65pp (249.56 for 96.7% FC) | 8 seconds ago
+[17:22:43] enyoti: i'm literally gambler
+[17:22:57] enyoti: also scorev1 (Lol)
+[17:23:31] enyoti: i can get like a 97 if i lock in
+[17:24:34] enyoti: ok enough osu for today Chatting
+[17:27:42] disconnected
+[17:27:42] Server connection timed out, reconnecting
+[17:27:56] connected
+[17:27:56] joined channel
+[17:29:46] disconnected
+[17:29:46] Server connection timed out, reconnecting
+[17:32:10] disconnected
+[17:32:10] joined channel
+[17:34:37] teamyosh: daily is taiko no way NOWAY (time to put nf and shit miss everywhere)
+[17:34:55] disconnected
+[17:34:55] Server connection timed out, reconnecting
+[17:35:17] connected
+[17:35:21] joined channel
+[17:36:01] kamythol: i'm gonna throw my router and modem into a wall bro
+[17:37:33] disconnected
+[17:37:33] Server connection timed out, reconnecting
+[17:38:41] connected
+[17:38:42] joined channel
+[17:43:36] disconnected
+[17:43:36] Server connection timed out, reconnecting
+[17:44:06] connected
+[17:44:06] joined channel
+[17:44:21] disconnected
+[17:44:21] Server connection timed out, reconnecting
+[17:44:22] connected
+[17:44:22] joined channel
+[17:44:51] kamythol: 17:37:33 disconnected 17:37:33 Server connection timed out, reconnecting 17:38:41 connected 17:38:42 joined channel 17:43:36 disconnected 17:43:36 Server connection timed out, reconnecting 17:44:06 connected 17:44:06 joined channel 17:44:21 disconnected 17:44:21 Server connection timed out, reconnecting 17:44:22 connected 17:44:22 joined channel
+[17:53:51] znxtech: wow silicone rubber is absolute trash lmao
+[17:54:39] znxtech: styrene rubber is legit easier to make and its a rubber tier above silicone
+# Start logging at 2026-06-25 18:05:46 PDT
+[18:05:46] connected
+[18:05:46] joined channel
+# Stop logging at 2026-06-25 18:06:11 PDT
+[18:09:48] disconnected
+[18:09:49] joined channel
+[18:21:29] frumpy4: rubber tier list
+[18:24:44] sxnzutv: !jobathon
+[18:24:44] streamelements: @sxnzutv The Jobathon answers the question; What if I treated streaming like a 9-5 job? Except YOU control how much I... suffer? Details: https://btmc.live/jobathon
+[18:43:07] enyoti: BTS Charts News @btschartsxdaily 🚨 ARMYs 🚨 1. Delete / unsubscribe your account on @lastfm 2. Uninstall @lastfm 3. Give a 1 star rating and give an review to @lastfm
+[18:46:40] frumpy4: https://x.com/QTHESTORMM/status/1986962150070300994
+[18:55:18] perrogueon_: btmcB
+[19:00:29] enyoti: fob unboxing gooner figure
+[19:00:44] enyoti: WW
+[21:05:53] deebs98: !skin
+[21:05:53] streamelements: @deebs98 Current skin: FREEDOM DiVE REiMAGINED: https://osu.ppy.sh/community/forums/topics/2019099 | Skin Archive: https://skins.btmc.live
+[21:17:00] kamythol: >pasta random
+[21:17:00] pogpegabot: Pogpega Got ketchup mixed with lettuce cheese cuz every time I wake up in the morning I got burgers on my mind Ketchup, mustard, mayo, fries, lettuce it's Number Nine And all these yummy burgers tasty tryna' Get me off my grind, but I can't let 'em do it I got burgers on my mind Bitch I got burgers on my mind I got burgers on my mind
+[21:17:25] kamythol: >markov
+[21:17:30] pogpegabot: Pogpega (Generation #1) kamythol: kouyz
+[21:17:39] kamythol: FireWriting
+[21:18:44] disconnected
+[21:18:44] Server connection timed out, reconnecting
+[21:18:45] connected
+[21:18:45] joined channel
+[21:35:16] kamythol: >pasta random
+[21:35:16] pogpegabot: Pogpega PLAY TETR.IO
+[21:35:17] pogpegabot has been timed out for 1s. 
+[21:36:01] frumpy4: >pasta random
+[21:36:01] pogpegabot: Pogpega Enyoti: hannah montana linux
+[21:43:25] kamythol: true
+[21:43:27] kamythol: €
+[21:43:29] kamythol: >pasta random
+[21:43:29] pogpegabot: Pogpega brb lol
+[21:44:32] kamythol: >pasta random
+[21:44:32] pogpegabot: Pogpega @techmaster287271
+[21:44:32] sheppsubot: @PogpegaBot techmaster287271 is afk (3 years 2 months ago): account abandoned peepoBye
+[21:44:52] kamythol: >pasta random chatt
+[21:44:52] pogpegabot: Pogpega Chatting neuro-sama this neuro-sama that Chatting neuro-sama this neuro-sama that Chatting neuro-sama this neuro-sama that Chatting neuro-sama this neuro-sama that Chatting neuro-sama this neuro-sama that Chatting neuro-sama this neuro-sama that Chatting neuro-sama this neuro-sama that Chatting neuro-sama this neuro-sama that Chatting neuro-sama this neuro-sama that
+[21:46:03] kamythol: >pasta random chatt
+[21:46:03] pogpegabot: Pogpega Chattinf
+[21:48:24] frumpy4: >pasta  random
+[21:48:27] frumpy4: >pasta random
+[21:48:27] pogpegabot: Pogpega @MrDutchBoi Tomfoolery
+[21:50:06] frumpy4: ive been writing a small library to compile to wasm
+[21:50:12] frumpy4: but now i dont feel like figuring out how to use wasm
+[21:54:10] kamythol: my light just flickered glup!
+[22:07:12] frumpy4: >pasta random
+[22:07:12] pogpegabot: Pogpega you found die katze Tasty
+[22:07:29] frumpy4: ein katze
+[22:07:57] frumpy4: >pasta random
+[22:07:58] pogpegabot: Pogpega Oratrice🕺🏻 Mecanique🕺🏻 D'analyse 🕺🏻Cardinale 🕺🏻
+[22:31:19] kamythol: >pasta random
+[22:31:19] pogpegabot: Pogpega COOKIEZI OUTDATED Jebaited RAFIS OVERRATED Jebaited MATHI HATED Jebaited ABYSSAL OVERWEIGHTED Jebaited R0HULK MASTURB8TED Jebaited HOW LONG HAVE WE WAITED Jebaited BEASTTROLL ACTIVATED POGGERS
+[22:47:29] frumpy4: >pasta randoM
+[22:47:29] pogpegabot: Pogpega AMBASING Kreygasm AMBATUKAM Kreygasm
+[22:52:37] znxtech: !math (8*64*6)/60
+[22:52:37] fossabot: @znxtech 51.2
+[22:56:36] fybakaa: @ZnxTech catKISS !!
+[22:56:44] znxtech: @Fybakaa catKISS !!
+[23:04:44] equitly: !commands
+[23:04:44] nightbot: @equitly -> The bot commands for this channel are available at https://nightbot.tv/t/btmc/commands
+[23:04:44] streamelements: @equitly Full Command List: https://streamelements.com/btmc/commands
+[23:04:58] equitly: !skin
+[23:04:59] streamelements: @equitly Current skin: FREEDOM DiVE REiMAGINED: https://osu.ppy.sh/community/forums/topics/2019099 | Skin Archive: https://skins.btmc.live
+[23:05:33] kamythol: =rfind -s
+[23:05:34] kamychine: 2023-10-22:[02:37:19] kam͏yth͏ol: YIPPEE
+[23:05:43] kamythol: =rfind -s (\w+ ){10}
+[23:05:44] kamychine: 2024-02-09:[02:09:04] kam͏yth͏ol: swear i have never had one good experience using vulkan for anything
+[23:07:37] defendium: =rfind -S
+[23:07:41] kamychine: 2024-07-24:[06:02:32] znx͏tec͏h: mushi-shi
+[23:07:45] defendium: uhm
+[23:07:52] defendium: accidental capitalization
+[23:07:52] kamythol: me when case sens
+[23:07:57] defendium: =rfind -s
+[23:08:01] kamychine: [2020-09-13 19:32:56] def͏end͏ium: PogU WTFFF
+[23:11:22] inbqq: Defendium
+[23:11:23] inbqq: Hello
+[23:11:36] fybakaa: @Defendium DinkDonk
+[23:11:42] defendium: @Fybakaa DinkDonk
+[23:11:44] defendium: inbqq
+[23:11:46] defendium: Hello
+[23:11:58] fybakaa: inbqq elisWHAT
+[23:12:40] inbqq: elisWHAT fybakaa
+[23:14:29] kamythol: Hentai Vs Furries
+[23:15:31] noelletgs: mrekk
+[23:16:02] kamythol: =rfind -s musynx
+[23:16:03] kamychine: 2025-01-10:[14:32:30] kam͏yth͏ol: have not heard of musynx but my excuse is its not listed in english
+[23:16:14] kamythol: why did i mention this
+[23:20:18] kamythol: Genital Jousting
+[23:24:38] claire_deluneee: @kamythol first thing i see
+[23:24:40] claire_deluneee: gg
+[23:24:42] claire_deluneee: GoodMorning
+[23:27:11] oathkeepers: !utime
+[23:27:11] sheppsubot: @Oathkeepers Time for oathkeepers: 07:27 (BST)
+[23:32:02] claire_deluneee: !utime
+[23:32:02] sheppsubot: @claire_deluneee Time for claire_deluneee: 14:32 (PST)
+[23:56:20] disconnected
+[23:56:20] Server connection timed out, reconnecting
+[23:56:43] connected
+[23:56:46] joined channel
+[23:57:09] disconnected
+[23:57:09] Server connection timed out, reconnecting
+[23:57:33] connected
+[23:57:33] joined channel
+[23:58:11] defendium: >pasta random
+[23:58:11] pogpegabot: Pogpega Tssk nuh uh
+[23:58:15] defendium: reeferSad it still works
+[23:58:20] defendium: >pasta random
+[23:58:20] pogpegabot: Pogpega COMPETITIVE SHITTING RAGEY
+[23:58:26] defendium: >pasta  random
+[23:58:29] defendium: >pasta random
+[23:58:29] pogpegabot: Pogpega KURU you spin me right round, spinofdog baby right round! ppCircle like a record baby! DIANO right! round! round! round! COGW
+[23:58:34] defendium: sumiku3Spin
+[23:59:48] frumpy4: >pasta random
+[23:59:49] pogpegabot: Pogpega @Defendium You got it right! defend was the word. Drake You've won 42 Becky Bucks! cereal2
+[23:59:57] frumpy4: good job man

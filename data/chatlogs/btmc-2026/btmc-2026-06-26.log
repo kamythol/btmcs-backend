@@ -1,0 +1,888 @@
+# Start logging at 2026-06-26 00:00:10 PDT
+[00:00:10] defendium: True
+[00:02:15] streamelements: Join my Discord! https://discord.gg/btmc
+[00:12:44] uycactus: COMPETITIVE SHITTING RAGEY
+[00:12:59] znxtech: RAGEY COMPETIVE SHITTING
+[00:19:48] frumpy4: g!markov PogpegaBot
+[00:19:55] botterglit: @frumpy4 Generated message for PogpegaBot (try #1): Pogpega You pulled Defendium's Dad 🌟 🌟 🌟 ! PogYou Rolls in: 90
+[00:20:02] frumpy4: wow
+[00:25:05] znxtech: sick ass score wtf https://youtu.be/2X_EVK9eCyk
+[00:25:31] znxtech: 1075pp this system sucks ass man
+[00:27:43] disconnected
+[00:27:43] Server connection timed out, reconnecting
+[00:27:44] connected
+[00:27:44] joined channel
+[00:34:25] mstr3: !rs
+[00:34:26] sheppsubot: Recent score for mstr3: Adamusic - WAP x Toxic [Insane] +DTCL (- ascended -, 6.38*) 93.89% 203/762 | (493/41/2/4) | 164.99pp (271.11 for 94.63% FC) | 12 seconds ago
+[00:34:30] mstr3: this is kinda fun
+[00:36:14] znxtech: PagBounce new zundagoat math video https://youtu.be/P9vTgCYuFjw
+[00:40:28] kamythol: pipewire 😃
+[00:40:53] noelletgs: who up piping they wire
+[00:42:07] defendium: true
+[00:44:25] znxtech: EV time https://file.znxtech.me/f/KXU2Z8da.png
+[00:48:00] kamythol: Startup finished in 7.314s (firmware) + 1.711s (loader) + 1.101s (kernel) + 3.236s (userspace) = 13.364s
+[00:48:20] kamythol: slow ass firmware
+[00:48:31] znxtech: what is that command again
+[00:48:35] kamythol: systemd-analyze
+[00:48:45] znxtech: Startup finished in 34.155s (firmware) + 5.201s (loader) + 4.272s (kernel) + 3.076s (userspace) = 46.705s
+[00:48:50] kamythol: even slower firmware
+[00:48:54] znxtech: beat yah
+[00:49:09] noelletgs: Startup finished in 18.406s (firmware) + 6.124s (loader) + 2.902s (kernel) + 4.152s (initrd) + 1min 30.977s (userspace) = 2min 2.563s
+[00:49:11] noelletgs: help
+[00:49:19] kamythol: 😭 ?
+[00:49:22] noelletgs: wtf is taking a minute 30 to start up
+[00:49:28] znxtech: crazy userspace
+[00:49:39] noelletgs: zero clue what this means LOL
+[00:49:54] kamythol: systemd-analyze blame or systemd-analyze critical-chain
+[00:50:31] znxtech: 830ms man-db.service ??????
+[00:50:35] kamythol: 8.274s man-db.service 832ms vmware-networks.service 745ms NetworkManager.service 632ms input-remapper.service
+[00:50:37] kamythol: mogged
+[00:50:43] znxtech: wtf is man doing
+[00:50:57] kamythol: man
+[00:51:05] znxtech: #FuckSystemD
+[00:51:21] znxtech: (everything else is only like 2s faster)
+[00:51:39] kamythol: Description: A utility for reading man pages
+[00:51:48] kamythol: Wow
+[00:51:58] frumpy4: manuel
+[00:52:33] kamythol: systemd-analyze plot > sd-plot.svg
+[00:53:20] znxtech: 41.119s archlinux-keyring-wkd-sync.service
+[00:53:21] znxtech: ok
+[00:53:24] kamythol: lmao
+[00:53:32] noelletgs: @kamythol this shit is too big for me to read lmao
+[00:53:42] kamythol: yeah i bet with your fucking 2 minutes
+[00:53:48] noelletgs: 😭 😭 😭 😭 😭
+[00:57:02] znxtech: at least yours is userspace, go disable some stuff
+[00:57:15] kamythol: true this is like windows startup optimization 101 type shit
+[00:57:17] noelletgs: im trying to figure out what exactly that stuff is
+[00:57:51] mstr3: !rs
+[00:57:52] sheppsubot: Recent score for mstr3: tictacto - WIIPOP [Wii Party] +CL (lilybannanas9, 7.16*) 89.4% 728/8782 | (4678/678/13/119) | 50.74pp (443.84 for 91.57% FC) | 14 seconds ago
+[00:57:55] znxtech: i wonder if its my uefi's fast boot or w/e
+[00:57:58] mstr3: what a banger map
+[00:58:01] znxtech: cuz i think i have it off
+[00:58:28] znxtech: and id rather keep it that way since i have no clue what that shit does
+[00:58:49] kamythol: i remember i did systemctl disable networkmanager-wait-online or some shit a while back cause that was taking a really long time for whatever reason
+[00:59:37] znxtech: why is that a req for startup lol
+[00:59:46] kamythol: one of the first things i did was disable fast boot when starting on linux
+[01:00:41] znxtech: @znxtech graphic session would be a more correct term* assuming analyze shows the tim up to that idk
+[01:00:49] znxtech: tim
+[01:00:55] kamythol: cook
+[01:00:59] znxtech: 🧍‍♂️
+[01:01:17] inbqq: znx snek 🐍
+[01:01:21] defendium: 🐍
+[01:01:38] kamythol: yeah all it shows is the time until it reaches your lock screen or whatever
+[01:01:43] znxtech: inb ladder 🪜
+[01:02:04] kamythol: what does avahi even do
+[01:02:15] streamelements: Join my Discord! https://discord.gg/btmc
+[01:02:35] kamythol: Avahi is a system which facilitates service discovery on a local network via the mDNS/DNS-SD protocol suite. This enables you to plug your laptop or computer into a network and instantly be able to view other people who you can chat with, find printers to print to or find files being shared
+[01:02:50] kamythol: ah yes i'd love to view other people who i can chat with
+[01:02:58] inbqq: @znxtech elisWHAT
+[01:02:59] frumpy4: new friends :)
+[01:03:05] kamythol: get the FUCK outta here
+[01:03:13] znxtech: after expiriencing openrc i feel like half of the shit in systemd is absolutly random and unnessesery
+[01:03:30] kamythol: can't wait to boot into a tty the next time
+[01:03:46] znxtech: like wtf is systemd-random-seed.service
+[01:04:05] znxtech: systemd-userdb-load-credentials.service
+[01:04:14] kamythol: wtf is random-seed 😭
+[01:04:16] frumpy4: systemd-random-seed.service is a service that loads an on-disk random seed into the kernel entropy pool during boot and saves it at shutdown.
+[01:04:22] znxtech: like bitch just open a tty or display manager
+[01:04:28] znxtech: and mount my shit
+[01:04:52] znxtech: @frumpy4 fake service for fake people using fake computers
+[01:05:40] znxtech: the only none nessesery service i like is journeld everything else is slop
+[01:05:56] kamythol: systemd-tmpfiles-setup-dev vs systemd-tmpfiles-setup
+[01:06:07] znxtech: systemd-resolved.service is fucking useless
+[01:06:11] kamythol: true
+[01:06:12] znxtech: why is it a service
+[01:06:23] znxtech: you literally just edit one file
+[01:06:29] znxtech: be a normal ass binary
+[01:06:57] kamythol: systemd services vs windows services who wins
+[01:07:05] frumpy4: they should rewrite systemd in rust
+[01:07:12] znxtech: wtf is systemd-update-done.service
+[01:07:20] znxtech: is it a fucking package manager now
+[01:07:23] noelletgs: its for when your update is done
+[01:07:37] kamythol: true
+[01:07:45] streamelements: Subscribe to my YouTube! https://www.youtube.com/c/btmclive
+[01:08:15] streamelements: Follow me on Twitter! https://twitter.com/btmclive
+[01:08:52] kamythol: guys it's time to debloat systemd i'm now a openrc cock sucker i'm now i hate systemd
+[01:09:04] kamythol: what was that one systemd hate site
+[01:09:28] znxtech: https://ihatesystemd.com/why/ this one?
+[01:09:45] znxtech: https://nosystemd.org/
+[01:10:08] tapling: system dicks
+[01:11:13] frumpy4: is there a systemd love site
+[01:14:01] noelletgs: noelletgs.ca
+[01:14:03] noelletgs: yes
+[01:14:30] kamythol: ain't no one ever making a systemd love site
+[01:14:39] frumpy4: BLUBBERS
+[01:15:20] tapling: systemd will be able to kill a process if he needs/wants more RAM
+[01:15:23] tapling: 'he'
+[01:17:20] kamythol: systemd-appd
+[01:17:21] noelletgs: yea i cant figure out what is causing such a crazy boot time
+[01:17:25] noelletgs: blame isnt showing anything crazy
+[01:17:35] noelletgs: nothing that adds up to THAT much time at least
+[01:18:17] znxtech: yes https://znxtech.me/systemd
+[01:18:27] noelletgs: win
+[01:18:27] tapling: kanuiiSob
+[01:18:27] kamythol: does graphical.target also say it took 1.5 min
+[01:18:30] frumpy4: widepeepoHappy
+[01:19:00] noelletgs: @kamythol its very very long on the plot but doesnt say a specific amount of time, critical-chain just says 10s
+[01:19:36] kamythol: welllll if it's only 10 seocnds then it's finneee
+[01:19:43] noelletgs: yea
+[01:19:51] noelletgs: just strange that it doesnt match up with how long it is on the plot
+[01:20:14] kamythol: it's probably some bullshit network thing that isn't connecting or something idk
+[01:20:26] kamythol: timesyncd :tf:
+[01:21:27] noelletgs: killing networkmanager i dont need that shit im on ethernet
+[01:21:28] znxtech: crazy idea but what if you load the graphical env for the user and THEN do a time sync
+[01:21:34] Started upload...
+[01:21:40] Your image has been uploaded tohttps://ftn.s-ul.eu/1xPwkxxw(Deletion link:https://s-ul.eu/delete.php?file=1xPwkxxw&key={key}).
+[01:21:47] kamythol: https://ftn.s-ul.eu/1xPwkxxw
+[01:21:53] kamythol: 🙁
+[01:22:01] kamythol: 😨
+[01:22:05] noelletgs: happy meter is crazy
+[01:22:13] kamythol: like what does that shit even mean 😭
+[01:23:19] mstr3: !rs
+[01:23:19] sheppsubot: Recent score for mstr3: Various Artists - PHONK Aim Practice Map Pack [Doi Doi Doi] +DTHDCL (shergama131, 13.61*) 33.33% 19/203 | (43/19/6/83) | 91.21pp (2154.62 for 88.3% FC) | 13 seconds ago
+[01:23:24] mstr3: cheese of the year
+[01:23:46] noelletgs: dude is playing phonk aim practice maps
+[01:26:02] kamythol: dude
+[01:26:11] kamythol: systemd-analyze timestamp now
+[01:26:15] kamythol: are we deadass
+[01:26:24] kamythol: why the fuck is this a thing
+[01:26:30] kamythol: 😭 ????
+[01:26:42] noelletgs: LMAO
+[01:26:49] noelletgs: Original form: now Normalized form: Fri 2026-06-26 02:26:33 MDT (in UTC): Fri 2026-06-26 08:26:33 UTC UNIX seconds: @1782462393.430755 From now: 50us ago
+[01:26:59] kamythol: same command used to see boot times now used to analyze a buncha times
+[01:27:05] noelletgs: fifty μ's ago
+[01:28:17] tapling: μ
+[01:28:49] noelletgs: i need to enlargen my efi
+[01:28:59] noelletgs: shit keeps breaking if i have two kernels installed
+[01:29:10] noelletgs: it is ignoring my requests to not make fallbacks
+[01:29:11] kamythol: systemd-analyze calendar --iterations=5 '*-2-29 0:0:0'
+[01:29:57] kamythol: this is truly the weirdest fucking utility i've seen
+[01:30:17] noelletgs: this is why systemd is the goat
+[01:30:44] kamythol: goat of Random Ass Shit
+[01:38:36] frumpy4: mythos find every use after free in systemd make no mistakes
+[01:39:23] noelletgs: fable fix my fucking boot time make no mistakes
+[01:39:55] noelletgs: @noelletgs well i guess i dont need them anyways
+[01:40:10] noelletgs: i tried both zen and rt kernels to see if theyd fix my pipewire crackling and no dice
+[01:40:25] tapling: !rs
+[01:40:26] sheppsubot: Recent score for tapLing: Various Artist - Long Stream Practice Maps [Neurotoxin BPM180] +HR (onlyforyou, 5.08*) 94.76% 1167/1442 | (1333/94/13/2) | 172.02pp (188.94 for 94.9% FC) | 8 seconds ago
+[01:40:32] tapling: my tablet stopped working mid play
+[01:40:36] tapling: still almost 95 lol
+[01:41:02] tapling: i got a new pen like a year ago cause my other 2 pens were dropping inputs
+[01:41:06] tapling: and now this one is also dropping inputs
+[01:41:08] tapling: FeelsGoodMan
+[01:41:18] noelletgs: i need to buy a 7th tablet
+[01:41:20] noelletgs: strong urge
+[01:41:51] noelletgs: i never did buy the osu tablet pro
+[01:41:53] noelletgs: maybe todays the day
+[01:42:01] tapling: what tablet is it
+[01:42:06] noelletgs: 472
+[01:42:09] tapling: Hmm
+[01:42:21] noelletgs: didnt even have a 672 version -_- so i wouldnt use it
+[01:42:24] noelletgs: but cool collector item
+[01:42:31] tapling: same lol
+[01:42:38] tapling: well actually my area is now smaller so i could try it
+[01:42:43] tapling: but the bigger tablet is so comfy
+[01:42:56] noelletgs: i made my area smaller today too but its still bigger than 472 active area lmao
+[01:49:40] noelletgs: wtf did they discontinue the one by wacom
+[01:49:56] noelletgs: it still has a page link in the dropdown on the store but theres no products in it
+[01:50:27] noelletgs: stuck buying the shitty wacom one, the shitty intuos, or the $500 intuos pro
+[01:50:28] mstr3: !rs
+[01:50:28] sheppsubot: Recent score for mstr3: Set It Off - Why Worry (Nightcore & Cut Ver.) [Kumocha's Extra] +DTHDCL (PikAqours, 8.5*) 88.78% 204/346 | (170/20/0/9) | 229.98pp (563.37 for 93.3% FC) | 13 seconds ago
+[01:50:33] mstr3: back to ts
+[01:51:28] noelletgs: intuos pro is cheaper on sale right now than what you get with the academic discount 😭
+[01:51:58] tapling: apply both
+[01:52:02] noelletgs: not how it works
+[01:52:06] tapling: smh
+[01:52:13] noelletgs: i saw an open box intuos pro at best buy a few months ago for like $200 cad i totally should have bought that shit
+[01:53:00] noelletgs: or maybe i should just stop looking at tablets and play the fucking game considering my 680 is working perfectly fine
+[01:53:54] mstr3: isn't the 680 a little dated nowadays?
+[01:54:27] tapling: who cares if it works
+[01:54:43] noelletgs: its very dated yes but still has best performance you can get in the consumer line of tablets
+[01:54:53] noelletgs: its equal to the 472 family
+[01:55:24] noelletgs: and also i got mine for like twelve bucks
+[01:55:39] mstr3: Chatting i have a ptk-470 and it's quite good
+[01:56:03] noelletgs: wow rich
+[01:57:39] noelletgs: im buying a ptk-1240 someday
+[01:57:48] noelletgs: they really should have made a 1270
+[01:57:57] noelletgs: im sure that would have sold well Clueless
+[01:58:23] mstr3: i used the ctl-472 for 5 years however, if you're under a budget and you have a 472/480 i wouldn't upgrade your tablet to the 470
+[01:58:57] mstr3: just use temporal resampler in otd at 1,000hz
+[01:59:25] noelletgs: i still dont know if im using the temporal resampler correctly
+[01:59:29] noelletgs: too many options that i dont understand
+[02:00:33] noelletgs: anyways ya the 670 is a pipe dream for me rn i really dont need it at all, itd just be cool to have
+[02:00:35] tapling: just dont use filters
+[02:00:38] tapling: EZ
+[02:00:41] noelletgs: wrong
+[02:01:06] noelletgs: i have more important things to buy
+[02:01:11] noelletgs: like a fucking headset
+[02:01:21] tapling: dont buy headsets 🙏
+[02:01:29] noelletgs: been using my brothers cheap logitech one for like a year now after my old one broke
+[02:01:36] noelletgs: i need something that doesnt suck
+[02:01:42] mstr3: when i was on the 472 i had 0 on a lot of options, enabled extraframes, and had the frequency at 1000hz. i didn't touch reverse ema
+[02:01:54] noelletgs: 🤔
+[02:02:15] streamelements: Join my Discord! https://discord.gg/btmc
+[02:02:31] fybakaa: Tasty @MSTR3 ding
+[02:02:42] mstr3: why would i want prediction in temporal resampler
+[02:02:47] mstr3: Tasty @Fybakaa ding
+[02:03:11] claire_deluneee: weiii
+[02:03:46] noelletgs: @mstr3 lower latency
+[02:05:06] mstr3: why do i need my tablet to predict where i'm gonna go? im pretty confident that i know how to aim
+[02:05:23] noelletgs: youll get there faster tho
+[02:05:50] tapling: none of yall are mrekk it doesnt matter
+[02:05:53] tapling: Chatting
+[02:05:54] noelletgs: true
+[02:06:09] mstr3: true, im not australian and short
+[02:06:10] tapling: i'd even argue it barely matters on his level either
+[02:06:26] noelletgs: yooo messing around with the follow radius feels trippy as fuck
+[02:06:32] mstr3: mrekk uses no filters
+[02:06:38] noelletgs: since when
+[02:06:49] mstr3: since getting the ptk-470
+[02:06:57] noelletgs: oh
+[02:07:01] noelletgs: makes sense lmao
+[02:07:33] mstr3: yeahhh, i only use abstractqbit follow smoothing since getting the ptk-470
+[02:07:45] streamelements: Subscribe to my YouTube! https://www.youtube.com/c/btmclive
+[02:07:53] tapling: is that the intuos pro line
+[02:07:56] mstr3: yeah
+[02:08:15] streamelements: Follow me on Twitter! https://twitter.com/btmclive
+[02:08:45] tapling: wtf they have pen pens
+[02:08:48] tapling: https://estore.wacom.com/en-de/dr-grip-digital-for-wacom-black-cp202a02a.html
+[02:08:48] tapling has been timed out for 1s. 
+[02:08:51] tapling: 60 euros is crazy though
+[02:09:04] tapling: pencil pens too
+[02:09:07] noelletgs: doctor grip
+[02:09:29] tapling: Wacom Intuos Pro Medium The perfect balance of power and portability 399.99 €
+[02:09:35] tapling: i think i'll keep my money
+[02:09:43] mstr3: most of the pen pens are worse than the pen that comes with the tablet
+[02:09:50] tapling: define worse
+[02:10:13] tapling: i put writing pen rubber grips on my tablet pen and its really comfy for me Chatting
+[02:12:06] znxtech: PagBounce EV https://file.znxtech.me/f/zPp9qfjG.png
+[02:12:21] tapling: Amazing Computation Speed!
+[02:12:25] tapling: Umazing!
+[02:12:30] znxtech: 🐴
+[02:13:10] tapling: how far is that
+[02:13:12] tapling: in the game
+[02:13:16] mstr3: the report rate gets cut to 200rps on the non stock pens according to kuuube's tablet buying guide
+[02:13:26] znxtech: forth tier
+[02:13:30] tapling: out of
+[02:13:42] tapling: @mstr3 lmao
+[02:13:43] mstr3: the stock pen is 300rps
+[02:13:45] znxtech: 11
+[02:14:09] tapling: what was the tablet that ed used for a bit
+[02:14:11] tapling: !tablet
+[02:14:12] streamelements: @tapling Wacom Intuos Pro Large (2025)
+[02:14:16] znxtech: LV MV HV EV IV LuV ZPM UV UHV UEV MAX Chatting
+[02:14:25] tapling: it had like super high rps or smth
+[02:14:29] mstr3: ed used a ptk-470
+[02:14:40] mstr3: or the older version of the intuos pro
+[02:14:52] tapling: hmm
+[02:16:06] noelletgs: the 470 is the newest version of the intuos pro
+[02:16:27] mstr3: mhm
+[02:16:43] noelletgs: 460 was the older line
+[02:19:07] noelletgs: i wanna get one of the super old wacom tablets that are also still performant
+[02:19:16] noelletgs: like a xd-0608-u
+[02:21:25] noelletgs: oh shit those things had a mouse with them
+[02:21:25] tapling: interesting the 4762 and 672 have a medium hover distance
+[02:21:31] tapling: i wonder what a high distance feels like
+[02:22:41] tapling: i already thought the 72 line had a high hover distance om
+[02:22:56] exersalza: Wokege
+[02:22:57] sheppsubot: @exersalza Your afk has been removed. (Afk for 19 hours 14 minutes)
+[02:24:04] znxtech: catKISS gm salza!!
+[02:24:15] exersalza: gm znx catKISS
+[02:25:42] noelletgs: im tired gn
+[02:25:46] tapling: gn
+[02:25:47] noelletgs: i meant to sleep like three hours ago ffs
+[02:25:50] znxtech: gn
+[02:35:04] kamythol: gn
+[02:35:36] kamythol: @noelletgs pipewire 😃
+[02:35:47] noelletgs: yea
+[02:36:20] znxtech: is the rt kernel still a thing, i thought it was merged a while ago no?
+[02:37:38] noelletgs: uhhhhhhhhhhhhh
+[02:37:42] noelletgs: its definitely still a thing
+[02:37:48] noelletgs: tho i dont know if it does anything now lmao.
+[02:37:54] noelletgs: i completely forgot about that
+[02:37:59] znxtech: yeah me neither
+[02:38:06] kamythol: what happened to going sleep
+[02:38:13] znxtech: true
+[02:38:20] noelletgs: :3c
+[02:38:23] znxtech: Stare 👉 Bedge
+[02:38:28] noelletgs: you want to get rid of me soooo badly
+[02:38:35] noelletgs: i had to grab a drink first NOW im going to bed
+[02:39:38] kamythol: gn
+[02:39:42] kamythol: alright now we can celebrate
+[02:39:47] noelletgs: ffs
+[02:40:01] kamythol: Tomfoolery
+[02:40:34] kamythol: context.properties = { default.clock.min-quantum = 512 } FireWriting
+[02:40:49] kamythol: i forgot if that's slow or fast
+[02:42:08] znxtech: its pretty avg
+[02:43:28] znxtech: its (Quant/Rate)*1000 = ms iirc
+[03:24:17] florin1246: where is the party btmcArrive
+[03:24:50] inbqq: !cc rub usd 66
+[03:24:50] fossabot: 66 RUB = 0.88 USD
+[03:25:25] florin1246: robux
+[03:25:46] inbqq: that's not robux
+[03:25:53] inbqq: !cc rub brl 66
+[03:25:53] fossabot: 66 RUB = 4.59 BRL
+[03:25:55] inbqq: This is robux
+[03:32:35] kamythol: rubux
+[03:36:21] inbqq: National geographic god damnit
+[03:39:57] its_tatsuya: !commands
+[03:39:57] nightbot: @Its_Tatsuya -> The bot commands for this channel are available at https://nightbot.tv/t/btmc/commands
+[03:39:57] streamelements: @its_tatsuya Full Command List: https://streamelements.com/btmc/commands
+[03:49:20] kamythol: >pasta random stop sign
+[03:49:20] pogpegabot: Pogpega what oh my god 😱 it's a stop sign ⛔ finding nemo 🐡 gold fish 🐠 Dory 🐟 NATIONAL GEOGRAPHIC 🟨 GODDAMN IT
+[03:49:32] kamythol: what oh my god 😱 it's a stop sign ⛔ finding nemo 🐡 gold fish 🐠 Dory 🐟 NATIONAL GEOGRAPHIC 🟨 GODDAMN IT
+[03:56:39] disconnected
+[03:56:39] Server connection timed out, reconnecting
+[03:56:40] connected
+[03:56:40] joined channel
+[03:58:55] inbqq: Why's national geographic a yellow square
+[03:59:06] inbqq: 🟨
+[03:59:17] kamythol: isn't the logo yellow
+[03:59:31] kamythol: and a square
+[03:59:47] inbqq: idk
+[04:00:09] inbqq: hollow yellow rectangle
+[04:02:18] kamythol: not a single hollow square emoji
+[04:02:18] You are sending messages too quickly.
+[04:02:19] kamythol: br
+[04:02:46] tapling: 🔳
+[04:44:37] kamythol: any lazer nerds know what the scoring system is based on
+[04:44:53] kamythol: like how much is combo, acc
+[04:50:30] tapling: 70/30? maybe
+[04:50:59] tapling: empirically acc seems to be like fairly important
+[04:51:31] tapling: like i have a 82% fc on some map and its like 623k
+[04:51:53] tapling: but the curve is very weird
+[04:52:11] tapling: u can have a 90 miss play be 450k if it's good enough acc
+[04:52:14] tapling: or smth
+[04:52:45] tapling: kanuiiChatting i have no idea of the actual metrics though
+[04:55:31] aasd2gfn: I think its 60/40 no?
+[04:56:27] aasd2gfn: Ok apparently its 50/50?
+[04:58:09] tapling: https://grokipedia.com/page/osulazer
+[04:58:09] tapling has been timed out for 1s. 
+[04:58:24] tapling: what is he cooking
+[05:31:12] kamythol: what in the lord's shit is grokipedia bro
+[05:36:29] kamythol: whole ass seciton on the accuracy numbers but not the scoring numbers on the osu wiki
+[05:43:10] exersalza: mr znx elisHappy
+[05:44:45] kamythol: i can't fucking find anything
+[05:46:59] znxtech: yes? peepoHappy
+[05:55:33] exersalza: i got a working arch install
+[05:55:34] exersalza: YIPPEE
+[05:55:39] znxtech: Drake
+[05:55:42] exersalza: but cba to make all the configs atm btmcDed
+[05:55:57] exersalza: but BUT with an nvidia card and hyprland working flawlessly
+[06:01:20] kamythol: Please reset your password to log in.
+[06:01:24] fybakaa: @exersalza catKISS
+[06:01:25] kamythol: thanks discord
+[06:01:58] kamythol: Hey fython, You’re receiving this message because we detected suspicious activity on your account and believe your account may have been compromised.
+[06:02:02] kamythol: you fucking Dumbass that was me
+[06:02:04] kamythol: whatever
+[06:02:16] kamythol: do that to fucking ed bro not me
+[06:08:36] exersalza: catKISS fyb
+[06:09:10] kamythol: !define swoon
+[06:09:11] sheppsubot: (1/2) swoon [verb] :faint | from 13th century
+[06:09:11] fossabot: @kamythol, [swoon] noun - A faint.
+[06:09:18] kamythol: !def -i 2
+[06:09:18] sheppsubot: (?/2) swoon [noun] :a partial or total loss of consciousness | from 13th century
+[06:25:58] kamythol: i'm losing sense of time
+[06:26:01] kamythol: i never had a sense of time
+[06:26:02] You are sending messages too quickly.
+[06:26:03] kamythol: gn
+[06:39:09] derpyfoxplayz: @BTMC happy birthday
+[06:49:37] soword: meow happy btmc day
+[06:51:06] tapling: bmc day
+[06:51:16] druah: FeelsBirthdayMan Clap bmc
+[06:51:27] znxtech: its also minecraft's 1.7.10 12th birthday lmao
+[06:51:42] znxtech: @BTMC happy birthday FeelsBirthdayMan
+[06:52:03] claire_deluneee: @BTMC howdy, its your birthday FeelsBirthdayMan
+[06:52:30] exersalza: FeelsBirthdayMan @BTMC birth happy dady
+[06:52:36] exersalza: UHM
+[06:52:39] exersalza: day*
+[06:52:48] soword: btmcCorn
+[06:52:53] znxtech: btmcCorn
+[06:53:03] defendium: >pasta random
+[06:53:04] pogpegabot: Pogpega bruh monkaEXTREME WAYTOODANK ppCrazy bruh monkaEXTREME WAYTOODANK ppCrazy bruh monkaEXTREME WAYTOODANK ppCrazy bruh monkaEXTREME WAYTOODANK ppCrazy bruh monkaEXTREME WAYTOODANK ppCrazy bruh monkaEXTREME WAYTOODANK ppCrazy bruh monkaEXTREME WAYTOODANK ppCrazy bruh monkaEXTREME WAYTOODANK ppCrazy bruh monkaEXTREME WAYTOODANK ppCrazy bruh monkaEXTREME WAYTOODANK ppCrazy bruh monkaEXTREME WAYTOODANK ppCrazy bruh monkaEXTREME WAYTOODANK ppCrazy bruh monkaEXTREME WAYTOODANK ppCrazy
+[06:53:08] aasd2gfn: @exersalza Ayo????????
+[06:53:59] defendium: @BTMC happy yearly day of birth
+[06:54:02] defendium: sumiku3Policja
+[06:54:09] druah: @znxtech Aware
+[06:54:58] soword: may Ed get more btmcCorn on his bday as present
+[06:58:00] defendium: btmcCorn
+[06:58:13] znxtech: another day another vulnerability https://youtu.be/VtFaQjTcRts
+[07:00:18] soword: good thing my main pc isnt running windows anymore and my work laptop gets replaced with a m5 macbook btmcHydrate
+[07:00:27] soword: getting tired of windows
+[07:01:15] aasd2gfn: So whats the tldr of the vulnerability
+[07:01:26] defendium: I've been using linux for almost a year now (will be my anni in 2 months)
+[07:06:15] znxtech: @aasd2gfn defender ntfs race condition make windows go kaput
+[07:07:33] inbqq: Defendium
+[07:07:36] inbqq: Hello
+[07:07:38] defendium: inbqq
+[07:07:40] defendium: Hello
+[07:07:51] inbqq: evil defendium be like
+[07:07:52] inbqq: byeee
+[07:07:56] defendium: olleh
+[07:08:11] inbqq: muidnefeD
+[07:08:17] defendium: qqbni
+[07:17:52] claire_deluneee: today is friday in california
+[07:22:15] inbqq: fumo friday
+[07:26:35] tapling: love when videos like that include absolutely 0 text information and the title is completely useless too
+[07:27:48] tapling: oh there are news links mobile youtube just didnt show them
+[07:28:00] tapling: thanks google
+[07:30:24] tapling: @znxtech Defendium race condition
+[07:32:08] defendium: true
+[07:32:36] tapling: !scramble
+[07:32:36] sheppsubot: Unscramble this word: ha
+[07:32:38] tapling: ah
+[07:32:38] sheppsubot: @tapLing You got it right! ah was the word. Drake You've won 14 Becky Bucks!
+[07:32:43] tapling: !scramble
+[07:32:43] sheppsubot: Unscramble this word: otmocue
+[07:32:54] tapling: commite
+[07:33:21] tapling: !hint
+[07:33:22] sheppsubot: Here's a hint (word): o??????
+[07:33:39] tapling: !hint
+[07:33:39] sheppsubot: Here's a hint (word): ou?????
+[07:34:03] tapling: outcome
+[07:34:03] sheppsubot: @tapLing You got it right! outcome was the word. Drake You've won 35 Becky Bucks!
+[07:52:14] inbqq: Defendium
+[07:52:23] defendium: inbqq
+[07:52:31] inbqq: white
+[07:52:35] defendium: black
+[07:52:38] inbqq: small
+[07:52:50] defendium: big
+[07:52:55] inbqq: big black Pogpega
+[07:52:59] defendium: COCK
+[07:53:14] inbqq: FireSpeed COCK FireSpeed COCK FireSpeed COCK FireSpeed COCK FireSpeed COCK FireSpeed COCK FireSpeed COCK FireSpeed COCK FireSpeed COCK FireSpeed COCK FireSpeed COCK FireSpeed COCK FireSpeed COCK FireSpeed COCK FireSpeed COCK FireSpeed COCK FireSpeed COCK FireSpeed COCK FireSpeed COCK
+[07:53:19] defendium: True
+[07:53:31] inbqq: FeelsStrongMan this brings back memories
+[08:25:51] znxtech: !rs
+[08:25:52] sheppsubot: Recent score for GregTech: (Failed 81%) Hatsuki Yura - Muma Cauchemar [Nightmare] +DT(1.1x) (Lavi, 9.1*) 90.52% 331/1873 | (981/102/16/38) | 260.8pp (857.46 for 94.2% FC) | 8 seconds ago
+[08:25:54] znxtech: sick map
+[08:26:09] znxtech: Clue 9*
+[08:27:10] oathkeepers: banger
+[08:27:12] oathkeepers: !c
+[08:27:12] sheppsubot: Scores for oathkeepers on Hatsuki Yura - Muma Cauchemar [Nightmare] (Lavi): 🌟 +HRHDCL 92.77% 354/1873 | (1271/88/2/41) | 111.06pp | 2 years 5 months ago🌟 +HRHDNFCL 86.41% 278/1873 | (1153/169/13/67) | 47.45pp | 2 years 6 months ago
+[08:31:39] znxtech: !rs
+[08:31:40] sheppsubot: Recent score for GregTech: (Failed 80%) Hatsuki Yura - Muma Cauchemar [Nightmare] +DT(1.2x) (Lavi, 9.1*) 90.05% 273/1873 | (967/101/13/47) | 224.51pp (863.05 for 94.42% FC) | 4 seconds ago
+[08:31:44] getchanned: good morning
+[08:31:44] sheppsubot: @getChanned Your afk has been removed. (Afk for 17 hours 40 minutes)
+[08:31:48] getchanned: I got my new mouse
+[08:32:06] znxtech: the perfect stacks at the end of the hard part are fucking me
+[08:32:24] znxtech: also gm chan!! catKISS
+[08:32:28] getchanned: gm znx!! catKISS
+[08:33:08] znxtech: Chatting this is going into my aim ctrl collection, 10/10 map please map more
+[08:50:44] defendium: >pasta random
+[08:50:44] pogpegabot: Pogpega What if I say I'm not like the others? LETSGO What if I say I'm not just another one of your plays? LETSGO You're the pretender LETSGO What if I say I will never surrender? LETSGO
+[08:52:37] 1e16: >pasta random
+[08:52:38] pogpegabot: Pogpega nova flat
+[08:52:44] 1e16: Glerm
+[08:56:29] defendium: >pasta  random
+[08:56:32] defendium: >pasta random
+[08:56:32] pogpegabot: Pogpega @exersalza Tomfoolery 🤜 🔔
+[08:56:36] defendium: @exersalza Tomfoolery 🤜 🔔
+[09:02:19] getchanned: @exersalza Tomfoolery 🤜 🔔
+[09:08:28] inbqq: kok
+[09:08:37] getchanned: hai defender!! miyanoHype
+[09:08:41] getchanned: inbqq HUGGIES
+[09:09:30] inbqq: getChanned catLove
+[09:13:04] defendium: hai chan miyanoHype
+[09:15:42] fybakaa: chan chan man catKISS
+[09:15:46] getchanned: fybaka catKISS
+[09:40:40] 1e16: >pasta random
+[09:40:40] pogpegabot: Pogpega @Jurriian Tomfoolery
+[09:40:49] 1e16: heh
+[09:41:14] znxtech: >pasta random
+[09:41:14] pogpegabot: Pogpega you found el perro DOGGERS
+[09:41:18] znxtech: >pasta random
+[09:41:18] pogpegabot: Pogpega HandsUp TO SEEK modCheck THE GLORY DAYS AngelThump WE'LL FIGHT btmcSmash THE LIONS WAY 🦁 THEN LET THE RAIN FeelsRainMan WASH monkaSoap ALL OF OUR PRIDE AWAY Gayge SO IF THIS VICTORY FortOne IS OUR LAST ODYSSEY btmcDitch THEN LET THE POWER PowerUpL Pogpega PowerUpR WITHIN US gachiHYPER DECIDE btmc404
+[09:41:25] znxtech: >pasta random
+[09:41:25] pogpegabot: Pogpega Tssk nuh uh
+[09:41:29] znxtech: >pasta random
+[09:41:29] pogpegabot: Pogpega GunL PLAY GREGTECH NOW! OR ELSE...
+[09:41:33] znxtech: i am
+[09:41:35] znxtech: >pasta random
+[09:41:35] pogpegabot: Pogpega The Single UNIX Specification (SUS) is a standard for computer operating systems, compliance with which is required to qualify for using the 'UNIX' trademark.
+[09:41:41] znxtech: >pasta random
+[09:41:42] pogpegabot: Pogpega Hi guys, I’m the audio guy at The Roundtable II. I wanted to express how honored I am to be the first deaf audio engineer at an osu! tournament in history. Thank you bmc for this amazing opportunity, and I’ll try my best!
+[09:41:45] znxtech: >pasta random
+[09:41:45] pogpegabot: Pogpega DOOR
+[09:41:48] znxtech: >pasta random
+[09:41:48] pogpegabot: Pogpega balls cock torture cum ass tits futa shaft nut
+[09:41:53] znxtech: cool
+[10:20:24] defendium: >pasta random
+[10:20:25] pogpegabot: Pogpega Chatting FREEDOM DiVE [Extra] +No Mod [6.43★] | F | 6.19PP (216.58PP for 89.06% FC) | 85.81% | 3,957,342 | x346/2006 | [943/173/15/38] | Map Completion: 89.72% | Try #5 | 4 Seconds Ago On osu! Bancho Server
+[10:22:49] defendium: !scramble
+[10:22:49] sheppsubot: Unscramble this word: tnciiolontaust
+[10:22:58] defendium: constitutional
+[10:22:59] sheppsubot: @Defendium You got it right! constitutional was the word. Drake You've won 140 Becky Bucks!
+[10:23:06] defendium: DOUBTERS
+[10:24:01] inbqq: defendium
+[10:24:17] defendium: INBQQ
+[10:24:22] inbqq: Defendium
+[10:24:25] defendium: inbqq
+[10:24:29] inbqq: DEFENDIUM
+[10:24:35] defendium: Inbqq
+[10:24:43] inbqq: deFEndium
+[10:24:51] defendium: iNBqq
+[10:24:55] inbqq: elisWHAT
+[10:24:59] inbqq: Hello
+[10:25:02] inbqq: hEllo
+[10:25:02] defendium: Hello
+[10:25:05] inbqq: HeLLo
+[11:01:26] nouri_8: !skin
+[11:01:26] streamelements: @nouri_8 Current skin: FREEDOM DiVE REiMAGINED: https://osu.ppy.sh/community/forums/topics/2019099 | Skin Archive: https://skins.btmc.live
+[11:02:25] znxtech: !remine 4h twitchsports badge
+[11:02:29] znxtech: !remind 4h twitchsports badge
+[11:02:30] sheppsubot: @ZnxTech Set reminder to occur in 4 hours 0 minutes YIPPEE
+[11:15:37] exersalza: Wokege
+[11:46:35] tapling: !scramble
+[11:46:36] sheppsubot: Unscramble this word: rtareoop
+[11:46:40] tapling: operator
+[11:46:40] sheppsubot: @tapLing You got it right! operator was the word. Drake You've won 48 Becky Bucks!
+[11:46:50] tapling: smooth operator
+[11:47:23] tapling: >pasta random
+[11:47:23] pogpegabot: Pogpega @KingoverlorderV2 hello bud, i'm making skins for osu community, can you test mine? its a mixed skin of some osu top players(mrekk,ryuk,etc..)
+[11:47:31] tapling: HOLY response time
+[11:47:50] tapling: >pasta random
+[11:47:50] pogpegabot: Pogpega bitches be like 'bitches be like' like they aint like the bitch they be like like bitch
+[11:47:58] tapling: mhm
+[12:15:29] frumpy4: >pasta random
+[12:15:30] pogpegabot: Pogpega This cup of coffee doesn't spill...
+[12:27:23] defendium: >pasta random
+[12:27:24] pogpegabot: Pogpega who up gyzing their GYZE
+[12:27:27] defendium: GYZE
+[12:30:10] noelletgs: @pogpegabot does this bot seriously just like take from random messages or something
+[12:30:42] defendium: no, it just gives you anything that was saved in its database
+[12:30:44] defendium: for example
+[12:30:50] defendium: >pasta new 21:30 NoelleTGS: does this bot seriously just like take from random messages or something
+[12:30:50] pogpegabot: Pogpega @Defendium Added copypasta to the library
+[12:31:05] defendium: now there's a small chance that your specific message will appear as a copypasta
+[12:31:07] noelletgs: 😭 i see
+[12:31:11] defendium: sumiku3Policja
+[12:31:29] defendium: >pasta random
+[12:31:29] pogpegabot: Pogpega Chatting 'I'm only gonna say this once: You guys must be trolling if you think this is unrankable. The map effectively pursues the mapper's intention in a way that expresses the intricacies of the source game by creating a concept that is justified through creative direction, which at the core is what makes for competent game/level design. To disagree with this notion in mind, is to essentially disagree with the notion of freedom and the construction of abstraction.'
+[12:31:59] frumpy4: >pasta randoM
+[12:31:59] pogpegabot: Pogpega https://catboy.best/beatmaps/41823#osu/131891
+[12:32:00] pogpegabot has been timed out for 1s. 
+[12:32:10] defendium: Pogpega
+[12:32:15] streamelements: Join my Discord! https://discord.gg/btmc
+[12:45:58] florin1246: good evening
+[12:46:04] florin1246: !downtime
+[12:46:04] fossabot: 6 days, 13 hours and 56 minutes
+[12:46:07] florin1246: mhm
+[12:46:26] defendium: good afterevening, beforenight
+[12:46:29] defendium: >pasta random
+[12:46:29] pogpegabot: Pogpega Hello! I am 123drogon321. And I have played osu for a total of 3 months. I am a 7-digit jump player and cannot pass any stream beatmaps. I have the longest death streams beat map. It is an hour and 4 minutes. I watch on mobile and I play with tablet, A huiton tablet and pen. I am the best at osulcatch for I am a 6-digit in catch as well as osu!taiko. Psi is my favorite game. User: Dragonetgamer. Pp: 105 acc:88.10% and Ivl 29.
+[12:46:33] inbqq: defendium
+[12:46:36] defendium: inbqq
+[12:46:37] inbqq: Hello
+[12:46:39] defendium: Hello
+[12:57:45] mintmoii_xx: happy birthday ed
+[12:58:57] inbqq: happy ed day
+[12:59:13] noelletgs: !date
+[12:59:15] noelletgs: wrong
+[12:59:17] noelletgs: oh
+[12:59:18] noelletgs: !time
+[12:59:18] streamelements: @noelletgs It is currently 12:59 PM for Ed (Los Angeles, US Pacific)
+[12:59:25] noelletgs: we need a btmc date command
+[12:59:30] mintmoii_xx: real
+[12:59:48] inbqq: it's february 39th for edward
+[13:00:19] mintmoii_xx: ed pushing 30
+[13:00:51] mintmoii_xx: jk
+[13:02:59] mintmoii_xx: !time
+[13:03:00] streamelements: @mintmoii_xx It is currently 1:03 PM for Ed (Los Angeles, US Pacific)
+[13:05:56] defendium: >pasta random
+[13:05:56] pogpegabot: Pogpega btmcArrive You found Edward 'BTMC' 'Yung' Ling!
+[13:05:59] defendium: cereal2
+[13:06:29] noelletgs: no way
+[13:07:34] frumpy4: g!markov pogpegabot
+[13:07:40] botterglit: @frumpy4 Generated message for pogpegabot (try #1): Pogpega @/getChanned You rolled 177
+[14:18:54] aasd2gfn: a daily remidner that instagram has quite literally one of the worst memories leaks i've ever seen in a website
+[14:46:55] oathkeepers: !time
+[14:46:55] streamelements: @oathkeepers It is currently 2:46 PM for Ed (Los Angeles, US Pacific)
+[15:02:30] sheppsubot: @znxtech DinkDonk Reminder! twitchsports badge
+[15:08:47] enyoti: penis balls
+[15:12:24] enyoti: !osu
+[15:12:24] streamelements: @enyoti osu! is a free-to-play rhythm game, you can find it here: https://osu.ppy.sh
+[15:12:25] sheppsubot: Enyoti's profile [osu!standard]: #69969 ↓2080 (US#13670) - 5813.67pp; Peak: #39021 4 years 8 months ago | 99.21% | 118571 playcount (1801 hrs) | Medal count: 142/352 (40.34%) | Followers: 162 | Mapping subs: 5
+[15:12:30] enyoti: 69969
+[15:14:36] tapling: !rs
+[15:14:36] sheppsubot: Recent score for tapLing: Ninajirachi - Infohazard [2521] +EZHD (GRR SNARL GROWL, 5.64*) 80.83% 319/1696 | (894/234/31/52) | 26.53pp (128.11 for 84.98% FC) | 7 seconds ago
+[15:21:04] tapling: !rs
+[15:21:05] sheppsubot: Recent score for tapLing: Seven Lions - Summer Of The Occult [Divine Empire Of The Supernatural] +EZ (Alphabet, 5.56*) 91.34% 478/1483 | (830/67/13/41) | 38.97pp (154.53 for 94.16% FC) | 9 seconds ago
+[15:21:06] tapling: 91 pog
+[15:21:10] enyoti: !rs
+[15:21:11] sheppsubot: Recent score for Enyoti: Shaun Martin - Madiba [Dynamic] +EZCL (over_loadcode, 6.16*) 95.65% 531/2228 | (1529/47/12/29) | 75.95pp (257.36 for 97.44% FC) | 11 seconds ago
+[15:21:13] enyoti: whatever man
+[15:21:51] enyoti: pretty good first play of the session tho
+[15:27:16] enyoti: !rs
+[15:27:17] sheppsubot: Recent score for Enyoti: Yousei Teikoku - The Creator [Nyaten] +EZCL (meiikyuu, 5.7*) 96.1% 216/1648 | (954/22/4/21) | 65.96pp (194.46 for 98.2% FC) | 9 seconds ago
+[15:27:19] enyoti: sv1
+[15:32:07] enyoti: !rs
+[15:32:08] sheppsubot: Recent score for Enyoti: Silentroom - NULCTRL [Pattern 05c "exDEL" Error: not applicable] +EZCL (Nerova Riuz GX, 5.88*) 96.85% 212/634 | (611/6/6/11) | 100.08pp (198.58 for 98.58% FC) | 12 seconds ago
+[15:32:10] enyoti: sv1
+[15:35:51] enyoti: !rs
+[15:35:52] sheppsubot: Recent score for Enyoti: SIDxRAM - RAMSING [0PPINOSU'S ANOTHER] +EZCL (Ksardas, 5.55*) 94.58% 286/1373 | (741/47/0/12) | 57.41pp (155.23 for 96.08% FC) | 13 seconds ago
+[15:42:25] enyoti: !rs
+[15:42:26] sheppsubot: Recent score for Enyoti: Ponkichi - Hyakka Sakigake to Shiro Tokkuri [Rua] +EZCL (kanor, 5.37*) 95.75% 712/1781 | (1029/41/6/14) | 60.43pp (158.59 for 97.03% FC) | 39 seconds ago
+[15:42:36] enyoti: oh that beat my nomod score lmao
+[15:42:39] enyoti: WW
+[15:48:08] kamythol: gm
+[15:48:18] noelletgs: gm
+[15:52:24] kamythol: >pasta random
+[15:52:24] pogpegabot: Pogpega Chatting The change from simply 'OSU' was said to 'reflect the national stature of the institution.' University officials wanted the institution to be known as 'The Ohio State University,' again, since OSU could also mean Oregon State and Oklahoma State University.
+[15:54:22] frumpy4: g!markov pogpegaboT
+[15:54:29] botterglit: @frumpy4 Generated message for pogpegaboT (try #1): Pogpega no wae Pogpega thats correct its >rs +30 Pogpegas
+[15:59:03] enyoti: !rs
+[15:59:04] sheppsubot: Recent score for Enyoti: Camellia feat. Nanahira - senpai, notice me! [>.<] +EZCL (_RyuK, 6.52*) 92.09% 279/2180 | (1236/86/4/48) | 52.41pp (295.23 for 95.58% FC) | 5 seconds ago
+[15:59:09] enyoti: sightread
+[15:59:14] salcido0: W
+[15:59:16] salcido0: W W
+[15:59:18] salcido0: W BDAY
+[15:59:20] salcido0: W
+[15:59:26] salcido0: W
+[15:59:28] salcido0: W
+[15:59:29] salcido0: WW
+[15:59:30] salcido0: W
+[15:59:31] salcido0: W
+[15:59:32] salcido0: W
+[16:05:56] enyoti: !rs
+[16:05:57] sheppsubot: Recent score for Enyoti: Chihara Minori - SELF PRODUCER [Himenokouji Akiko] +EZCL (Startrick, 5.65*) 94.9% 729/2084 | (1223/64/10/16) | 57.41pp (161.41 for 96.12% FC) | 5 seconds ago
+[16:06:00] enyoti: also a sightread
+[16:08:11] enyoti: ok enough for now Chatting
+[16:33:44] kamythol: >pasta random
+[16:33:44] pogpegabot: Pogpega KURU you spin me right round, spinofdog baby right round! ppCircle like a record baby! DIANO right! round! round! round! COGW
+[16:37:37] kamythol: c
+[16:38:13] kamythol: >pasta random
+[16:38:14] pogpegabot: Pogpega THE OSU SLIDER Pogpega 👉 osuWHO  btmcJ btmcP btmcM  osuWHO
+[16:38:49] kamythol: =rfind -s (\w+ ){14}
+[16:38:51] kamychine: 2025-03-25:[22:27:15] kam͏yth͏ol: i might be delusional but who had the bot that also had an ai thing
+[16:38:54] oathkeepers: !time
+[16:38:54] streamelements: @oathkeepers It is currently 4:38 PM for Ed (Los Angeles, US Pacific)
+[16:39:01] kamythol: =rfind  -s (\w+ ){14}
+[16:39:03] kamychine: 2024-08-21:[11:38:41] kam͏yth͏ol: and the best workaround is either to restart the app or reopen the stream in a new tab
+[16:39:58] kamythol: =rfind -s (\w+ ){14}
+[16:40:00] kamychine: 2025-05-30:[12:24:21] kam͏yth͏ol: and then i have to restart every application that was playing audio to get audio back
+[16:40:11] kamythol: pipewire
+[16:40:13] kamythol: =rfind -s (\w+ ){14}
+[16:40:14] kamychine: 2025-07-12:[18:39:56] kam͏yth͏ol: another song that i didn't really like before but then i heard it the other day and it sounds so much better to me now
+[16:49:46] noelletgs: kamy why you dont write your own sound server
+[16:50:15] kamythol: kamy's media server
+[16:50:16] kamythol: kms
+[16:50:20] noelletgs: true
+[16:53:14] frumpy4: drawer is fun to type
+[16:53:41] kexiv_: inefficient
+[16:53:47] noelletgs: yeah all one hand
+[16:53:49] noelletgs: not fun at all
+[16:54:16] kexiv_: i like without
+[16:54:29] noelletgs: without
+[16:54:31] aasd2gfn: name it kms pipewire 😀
+[16:54:31] noelletgs: yeah that's not bad
+[16:54:41] noelletgs: name it pipewire 2
+[16:54:50] kexiv_: i get a crazy wpm boost on monkeytype everytime it shows up
+[16:55:00] aasd2gfn: damn what's ur peak
+[16:55:05] kamythol: drsawe
+[16:55:22] noelletgs: doctor sawe
+[16:55:31] kexiv_: for 30 seconds i think my best is 115
+[16:55:54] aasd2gfn: damn
+[16:56:36] kexiv_: i work in a warehouse and I could type 70wpm and all my coworkers would be impressed
+[16:56:53] aasd2gfn: same
+[16:57:07] kamythol: i got angry once, smoked crack, and got 155 on 15 seconds
+[16:57:18] aasd2gfn: what was bro angry at
+[16:57:20] kamythol: never again
+[16:57:23] kexiv_: i never even really did formal typing training
+[16:57:23] kamythol: life
+[16:57:35] aasd2gfn: typing in portuguese is such a hassle man
+[16:57:36] aasd2gfn: cause we got like
+[16:57:39] aasd2gfn: 300 accentuations
+[16:57:47] aasd2gfn: and ways to typ ethe same fucking thing
+[16:57:47] kexiv_: until like 2020 i was doing 60wpm cause i was basically using 4 fingers
+[16:57:49] kamythol: accents 😋
+[16:57:51] noelletgs: @kexiv_ we had classes for it in school but i hated them cuz i already learned to type years beforehand in my own way
+[16:57:53] noelletgs: home row sucks
+[16:57:54] kexiv_: it went way up after i got into keyboards
+[16:57:58] aasd2gfn: dude the programming classes SUCKED
+[16:58:02] aasd2gfn: teacher was slow as fuck
+[16:58:05] kamythol: lmao
+[16:58:11] aasd2gfn: cause people typed like they didn't ever touch a pc
+[16:58:15] kexiv_: i touch type now but i'm not really homed properly
+[16:58:26] frumpy4: drawer
+[16:58:36] kamythol: what even is properly
+[16:58:44] kamythol: i just kinda learned to type however
+[16:58:56] aasd2gfn: 1 finger for like each bit of keys?
+[16:58:57] aasd2gfn: or something
+[16:59:16] aasd2gfn: like each finger has it keys or smt
+[16:59:23] kamythol: weird
+[16:59:24] kexiv_: index on f and j and then there's technically a specific finger per key above and below home row
+[16:59:31] kexiv_: thats why f and j have the bumps
+[16:59:39] kamythol: right i learned that
+[16:59:40] kamythol: never used it though
+[16:59:53] frumpy4: i cannot use a keyboard without the f and j bumps
+[17:00:03] frumpy4: i didnt even know until i put on keycaps without them
+[17:00:11] kexiv_: for some reason a lot of GMK sets dont have them
+[17:00:15] kexiv_: the designers are brain dead
+[17:00:27] Started upload...
+[17:00:28] Your image has been uploaded tohttps://ftn.s-ul.eu/8TZtm11W(Deletion link:https://s-ul.eu/delete.php?file=8TZtm11W&key={key}).
+[17:00:33] kexiv_: i used to be really good with the numpad in like 2016
+[17:00:35] kamythol: https://ftn.s-ul.eu/8TZtm11W casual typing on 30s
+[17:00:44] noelletgs: fast
+[17:00:45] kexiv_: and then i stopped using one for like 8 years and had to relearn it
+[17:01:38] kexiv_: i do really enjoy using the numpad at work tho
+[17:01:58] kamythol: i don't think i've seen a numpad in person since like
+[17:01:59] kamythol: 2015
+[17:02:15] streamelements: Join my Discord! https://discord.gg/btmc
+[17:02:19] noelletgs: i miss my numbpad
+[17:02:21] aasd2gfn: i think i only use like 2 fingers for typing
+[17:02:21] noelletgs: numpad
+[17:02:28] aasd2gfn: just index and ring
+[17:02:33] aasd2gfn: and index is most of the time at the f and j key
+[17:02:47] aasd2gfn: and thumb for space bar ig
+[17:02:55] aasd2gfn: actually no
+[17:02:58] aasd2gfn: index middle and maybe ring
+[17:02:59] kamythol: i don't really pay attention to how i center my fingers
+[17:03:02] aasd2gfn: depending on what im pressing
+[17:03:10] aasd2gfn: now that i think about it this is fucking weird what the fucker
+[17:03:25] aasd2gfn: what is WRONG with me
+[17:04:46] kamythol: the fucker
+[17:07:19] frumpy4: Daily pattern osudle #93 🗺🟩⬜️⬜️⬜️⬜️ https://osumusicquiz.com/
+[17:07:24] frumpy4: RNGdle 🎲 266213 ⬜ COMMON • Bottom 8% ⬜ ↕️ Gap One ⬜ 👯‍♀️ Two Pair ⬜ 🎻 Quartet +9 more 2,719 EP https://rngdle.com
+[17:07:50] frumpy4: Emotedle #260 🟩 https://btmclive.github.io/emotedle
+[17:08:16] noelletgs: Daily pattern osudle #93 🗺🟩⬜️⬜️⬜️⬜️ https://osumusicquiz.com/
+[17:08:49] kamythol: cheater
+[17:08:55] noelletgs: no
+[17:08:57] noelletgs: its ez today
+[17:09:00] aasd2gfn: RNGdle 🎲 529204 ⬜ COMMON • Bottom 8% ⬜ ↕️ Gap One ⬜ 🦘 Hopscotch ⬜ 👻 Ghost +7 more 2.627 EP https://rngdle.com
+[17:09:05] noelletgs: RNGdle 🎲 446690 🟦 RARE • Top 20% 🟩 👨‍👩‍👧‍👦 Contiguous Two Pair 🟩 😏 Nice 🟩 🧼 Clean +9 more 10,558 EP https://rngdle.com
+[17:09:09] kamythol: Emotedle #260 🟥🟩 https://btmclive.github.io/emotedle
+[17:09:40] noelletgs: Emotedle #260 🟩 https://btmclive.github.io/emotedle
+[17:09:44] kamythol: cheater
+[17:09:46] noelletgs: im awesome today
+[17:09:53] kamythol: RNGdle 🎲 262309 ⬜ COMMON ⬜ 🏞️ Hills ⬜ 🦘 Hopscotch ⬜ 👻 Ghost +8 more 3,042 EP https://rngdle.com
+[17:09:55] kamythol: cheater
+[17:09:59] noelletgs: youre washed
+[17:10:11] kamythol: yeah i'm so good thanks
+[17:10:13] noelletgs: no
+[17:10:16] aasd2gfn: Daily pattern osudle #93 🗺🟩⬜️⬜️⬜️⬜️ https://osumusicquiz.com/
+[17:10:42] kamythol: you said it not me
+[17:12:05] kamythol: >markov
+[17:12:10] pogpegabot: Pogpega (Generation #1) kamythol: >markov
+[17:12:13] kamythol: alright bro
+[17:12:35] frumpy4: >markov
+[17:12:39] pogpegabot: Pogpega (Generation #1) frumpy4: heScared
+[17:13:10] oathkeepers: RNGdle 🎲 278884 🟩 UNCOMMON • Top 39% 🟩 ➖ Contiguous Trips ⬜ 🎰 Three of a Kind ⬜ 🦘 Hopscotch +12 more 6,307 EP https://rngdle.com
+[17:24:05] kamythol: my gpu hung again
+[17:24:08] kamythol: i'm gonna kill someone
+# Stop logging at 2026-06-26 17:24:22 PDT
+# Start logging at 2026-06-26 17:24:33 PDT
+[17:24:33] connected
+[17:24:34] joined channel
+# Stop logging at 2026-06-26 17:24:37 PDT
+# Start logging at 2026-06-26 17:24:44 PDT
+[17:24:44] connected
+[17:24:44] joined channel
+[17:26:05] frumpy4: kernel mode setting
+[17:26:14] mstr3: !rs
+[17:26:15] sheppsubot: Recent score for mstr3: JULI - Unholy [Burn It Down Slowly] +DTCL (_aphantasia, 6.45*) 91.88% 134/254 | (174/10/0/9) | 121.26pp (277.92 for 96.55% FC) | 7 seconds ago
+[17:26:21] kamythol: AAAAAAAAAFUHKEQHRWIOUEIBH: #ari'ow
+[17:26:54] mstr3: RNGdle 🎲 309507 ⬜ COMMON 🟩 ⚖️ Balanced 🟩 🕚 Eleven ⬜ 🔋 Lithium (3) +8 more 5,081 EP https://rngdle.com
+[17:40:54] kexiv_: RNGdle 🎲 763217 🟦 RARE • Top 22% 🟩 🏜️ Valley 🟩 🔢 Sequence (3) 🟩 🧘 Equilibrium +12 more 9,715 EP https://rngdle.com
+[17:51:33] kexiv_: TPain Shaquille O'Neal and San Holo on monstercat
+[17:51:36] kexiv_: what
+[17:55:58] mstr3: plink
+[17:57:44] getchanned: !afk buh
+[17:57:44] sheppsubot: @getChanned Your afk has been set.
+[18:11:54] enyoti: well i knew about shaq cuz he does the diesel stuff but didn't know tpain was into it too lmao
+[18:41:40] frumpy4: g!markoclv PogpegaBot
+[18:41:44] frumpy4: g!markov PogpegaBot
+[18:41:50] botterglit: @frumpy4 Generated message for PogpegaBot (try #1): @/nebuwua List of commands for the Ohio State University Rhythm Games Club grand finals bracket reset and osu! is dying and we will die Deadge For the king we will be blessed if we define our positive in the library
+[18:42:06] frumpy4: mhm
+[18:55:04] aasd2gfn: https://www.youtube.com/watch?v=_HxcZoSia98
+[18:55:08] aasd2gfn: score of the year just like that
+[18:56:52] enyoti: penis balls
+[19:18:03] zenthiusescalus2: hi enyoti!
+[19:48:35] claire_deluneee: GoodMorning
+[19:48:37] claire_deluneee: weiii
+[19:55:57] noelletgs: GoodMorning
+[20:13:07] kamythol: !synonyms hello
+[20:13:07] sheppsubot: (1/1) hello [noun]: greeting, salutation, salute, welcome
+[20:16:17] mstr3: !rs
+[20:16:17] sheppsubot: Recent score for mstr3: Various Artists - Phonk Jump Pack [Montagem Bailao] +DTHDCL (Mike Tyson, 11.11*) 50.0% 54/257 | (73/49/13/48) | 111.97pp (996.82 for 76.23% FC) | 15 seconds ago
+[20:18:38] mstr3: !rs
+[20:18:38] sheppsubot: Recent score for mstr3: lexycat - glitter *.+^ (cut ver.) [kumocha *.+^] +DTHDCL (khyda, 9.97*) 79.26% 161/846 | (404/89/4/51) | 126.12pp (897.43 for 88.56% FC) | 9 seconds ago
+[20:55:46] znxtech: GoodMorning CoffeeTime
+[20:56:06] inbqq: znx gum
+[20:56:27] znxtech: inb bubble
+[21:10:09] mstr3: !rs
+[21:10:10] sheppsubot: Recent score for mstr3: RIOT - Overkill [Massacre] +DTHDNFCL (Atalyth, 11.2*) 48.67% 229/2728 | (555/400/93/398) | 15.33pp (911.67 for 76.2% FC) | 1 minutes 32 seconds ago
+[21:12:06] enyoti: @zenthiusescalus2 that was incredible timing cuz i left like immediately after my message and just got back lmao
+[21:21:18] zenthiusescalus2: oh wow lol @Enyoti
+[22:00:25] mstr3: !rs
+[22:00:26] sheppsubot: Recent score for mstr3: Various Artists - PHONK Aim Practice Map Pack [Montagem Siliconade] +CL (shergama131, 6.72*) 90.91% 40/139 | (99/3/0/8) | 142.28pp (328.17 for 98.18% FC) | 10 seconds ago
+[22:03:04] edwardsprotection: zzzzzzzzzzzzzzzzz
+[22:06:33] mstr3: crazy name and pfp combo
+[22:06:51] frumpy4: om
+[22:12:44] kamythol: >pasta random
+[22:12:45] pogpegabot: Pogpega @stricker1 @stricker1 @stricker1 @stricker1 @stricker1 @stricker1
+[22:25:31] mstr3: >pasta random
+[22:25:31] pogpegabot: Pogpega YOU SHOULD LOVE YOURSELF NOW!!! Stare RainTime
+[22:25:35] mstr3: Okay
+[22:26:07] frumpy4: g!help
+[22:26:10] frumpy4: g!commands
+[22:26:24] frumpy4: g!markov pogpegabot Pogpega the
+[22:26:24] botterglit: @frumpy4 Invalid parameters! Usage: 'markov {username} {year from} {year to} {channel}'
+[22:26:29] defendium: >pasta random
+[22:26:29] pogpegabot: Pogpega Tasty you found pasta with tuna sauce!
+[22:27:00] frumpy4: g!markov pogpegabot
+[22:27:08] botterglit: @frumpy4 Generated message for pogpegabot (try #1): Pogpega @/Gurbzy honestly depressing. its fucking awful to have lived in order to be Consistent? My prediction is that reading this for some odd reason.
+[22:28:18] frumpy4: g!markov pogpegaBOT
+[22:28:24] botterglit: @frumpy4 Generated message for pogpegaBOT (try #1): Pogpega Tssk @/DiForsX That copypasta is already in the eyes with your account again Chatting No one chatted here in my nightmares monkaW , but wanna know what osu is and you mine it and saw you guys are just so pathetic. Later!
+[22:28:34] frumpy4: bye
+[22:28:47] defendium: >pasta  random
+[22:28:54] defendium: >pasta random
+[22:28:55] pogpegabot: Pogpega You pulled Defendium's cock ⭐⭐⭐⭐⭐⭐⭐⭐⭐. PogYou
+[22:28:58] defendium: uhm
+[22:29:04] kamythol: PogU
+[22:29:25] kamythol: 9 star cock out of 10 is pretty good
+[22:29:30] defendium: Clue
+[22:30:27] frumpy4: >pasta random
+[22:30:27] pogpegabot: Pogpega NEVER SUBBED TriHard NEVER DONATED TriHard ADBLOCK ON TriHard STOLEN LAPTOP TriHard NEIGHBOURS WIFI TriHard MOMMAS HOUSE TriHard STOLEN SOLAR PANELS TriHard STOLEN SUN TriHard SOLAR ENERGY STOLEN TriHard WATER WHEEL TriHard NEIGHBOURS RIVER TriHard STOLEN HYDROELECTRIC PLANT TriHard CHARGING PHONE WITH WORK ELECTRICITY TriHard SHOWER IN BATHROOM SINK TriHard STOLEN FOOD FROM CAFETERIA TriHard STOLEN HAMSTER TriHard STOLEN HAMSTER WHEEL TriHard KINETIC ENERGY TriHard FREE
+[22:30:37] defendium: ENTERTAINMENT
+[22:30:48] frumpy4: reeferSad my hamster
+[22:41:17] kamythol: >pasta random
+[22:41:17] pogpegabot: Pogpega FRICK er1
+[22:45:35] frumpy4: !rs -m 3
+[22:45:35] sheppsubot: Recent score for frumpy4: ke-ji feat. Nanahira - Ange du Blanc Pur [The End] (secXcscX, 5.95*) 96.2% 1629/4730 | (2299/1581/267/31/6/16) | 299.53pp (307.04 for 97.27% FC) | 11 seconds ago
+[22:46:05] defendium: >pasta random
+[22:46:05] pogpegabot: Pogpega Skibidi gyatt rizz only in ohio duke dennis did you pray today livvy dunne rizzing up baby gronk sussy imposter pibby glitch in real life sigma alpha omega male grindset andrew tate goon cave freddy fazbear colleen ballinger smurf cat vs strawberry elephant blud dawg shmlawg ishowspeed a whole bunch of turbulence ambatukam bro really thinks he's carti literally hitting the griddy the ocky way kai cenat fanum tax garten of banban no edging in class not the mosquito again bussing
+[22:46:15] frumpy4: 67
+[22:47:06] defendium: kanuii67
+[22:52:09] frumpy4: !rs -m 3
+[22:52:10] sheppsubot: Recent score for frumpy4: Sakuzyo - Cryptarithm [RE:MASTER] (Gahyeonln, 6.52*) 95.9% 1385/3332 | (1983/1299/261/26/8/12) | 361.91pp (370.02 for 96.91% FC) | 7 seconds ago
+[22:52:41] frumpy4: bro i switched to a random skin and i can read stupid long note shit
+[22:53:12] frumpy4: #2 top play
+[22:59:45] znxtech: !math 1500000/350
+[22:59:46] fossabot: @znxtech 4285.714285714285
+[23:01:39] znxtech: BELIEVERS omg https://file.znxtech.me/f/MU0xxy78.png
+[23:05:11] znxtech: i must say i kinda hate that it just gives you plat/palladium ore in the end like that, kinda ruins the fun/need to actually set up the plat line in IV
+[23:17:02] znxtech: ig it was meant to be a gate to iridium/osmium, its not like its that much harder to grind plat with nickel and a chem bath w/e
+[23:17:34] znxtech: amazing grammer
+[23:17:58] znxtech: grammar
+[23:18:02] znxtech: peepoChat
+[23:21:32] candleteacats: Tasty ZnxTech
+[23:21:35] candleteacats: Tasty frumpy4
+[23:21:47] znxtech: Tasty candle manana
+[23:22:23] candleteacats: Tasty alloooo
+[23:26:58] frumpy4: CandleTeaCats, Tasty
+[23:30:18] defendium: >pasta random
+[23:30:18] pogpegabot: Pogpega pokiW Check Stare GunL
+[23:30:20] defendium: pokiW
+[23:30:23] defendium: EZ
+[23:30:59] frumpy4: pokiW
+[23:31:07] znxtech: pokiW
+[23:38:05] kamythol: >pasta  random
+[23:38:14] kamythol: br
+[23:42:30] znxtech: !math (256*50)/3000
+[23:42:31] fossabot: @znxtech 4.266666666666667
+[23:44:04] florin1246: gm
+[23:44:05] frumpy4: >pasta random
+[23:44:05] pogpegabot: Pogpega Chatting 'I'm only gonna say this once: You guys must be trolling if you think this is unrankable. The map effectively pursues the mapper's intention in a way that expresses the intricacies of the source game by creating a concept that is justified through creative direction, which at the core is what makes for competent game/level design. To disagree with this notion in mind, is to essentially disagree with the notion of freedom and the construction of abstraction.'
+[23:44:24] florin1246: @pogpegabot is she still in business even
+[23:53:21] frumpy4: no she filed for chapter 7 bankruptcy
+[23:53:33] kamythol: whens chapter 8

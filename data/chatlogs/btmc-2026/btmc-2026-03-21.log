@@ -1,0 +1,698 @@
+# Start logging at 2026-03-21 00:24:00 PDT
+[00:24:00] getchanned: good morning
+[00:24:00] sheppsubot: @getChanned Your afk has been removed. (Afk for 7 hours 18 minutes)
+[00:24:52] defendium: mood gorning
+[00:25:05] getchanned: goon morning defender miyanoHype
+[00:25:21] getchanned: god my monitors are so fucking dusty
+[00:29:26] defendium: mood gorning chan miyanoHype
+[00:29:32] defendium: you should (un)dust them then
+[00:30:46] getchanned: true!
+[00:39:27] defendium: !scramble
+[00:39:27] sheppsubot: Unscramble this word: idae
+[00:39:29] defendium: idea
+[00:39:32] defendium: aide
+[00:39:32] sheppsubot: @Defendium You got it right! aide was the word. Drake You've won 32 Becky Bucks!
+[00:45:24] kamythol: augh
+[00:46:05] enyoti: https://www.youtube.com/watch?v=ICqb52vwgAw
+[00:46:09] enyoti: ain't no way bro Pffttt
+[00:46:44] enyoti: genshin killer Cinema
+[01:32:06] kamythol: kongregate brought back surviv.io
+[01:32:07] kamythol has been timed out for 1s. 
+[01:32:18] kamythol: they didn't even bother to keep it on that domain and just wants it on their fucking website
+[01:32:29] tapling: kongregate holy old
+[01:32:30] kamythol: i will never forgive them
+[01:32:40] kamythol: for what they fucking did to that game
+[01:33:06] kamythol: i had never heard of kongregate until they bought out that game
+[01:33:34] tapling: they were/are a site for flash games n shit
+[01:35:40] kamythol: still doing worse than the open source clone lol
+[01:36:31] tapling: they were old idk what they have now
+[01:39:08] tapling: !scramble
+[01:39:08] sheppsubot: Unscramble this word: pssmier
+[01:39:34] tapling: impress
+[01:39:35] sheppsubot: @tapLing You got it right! impress was the word. Drake You've won 42 Becky Bucks!
+[01:39:37] kamythol: were they like that one other game site back in the day
+[01:40:16] tapling: idk they just had lots of flash games Chatting and like a chat system for every game n stuff
+[01:40:22] tapling: i spent alot of time there
+[01:52:22] kamythol: dude i updated my arch in my vm and now it won't fucking boot into gui
+[01:52:37] kamythol: guys Never Update
+[01:55:43] kamythol: what am i even meant to do bruh
+[01:55:55] getchanned: fix it OfCourse
+[01:57:19] kamythol: ctrl alt space f2
+[01:57:30] florin1246: @sheppsubot pissmer
+[01:57:30] sheppsubot: @Florin1246 Your afk has been removed. (Afk for 8 hours 43 minutes)
+[01:57:37] prodchay: when tf does rdr2 give me the open world thing
+[01:57:50] Started upload...
+[01:57:52] Your image has been uploaded tohttps://ftn.s-ul.eu/0IK9VFv7(Deletion link:https://s-ul.eu/delete.php?file=0IK9VFv7&key=(key)).
+[01:58:04] frumpy4: titty 2
+[01:58:04] kamythol: bruh bruh bruh https://ftn.s-ul.eu/0IK9VFv7
+[01:58:04] kamythol has been timed out for 1s. 
+[01:59:46] kamythol: updating is truly the worst possible thing you can do
+[01:59:50] tapling: true
+[02:01:37] kamythol: guess i have to reinstall tomorrow
+[02:01:57] kamythol: probably easier than having to deal with whatever the fuck this is
+[02:03:01] lightisan: !followage
+[02:03:01] streamelements: @lightisan, lightisan has been following btmc for  5 years 2 months 4 days 14 hours
+[02:05:24] getchanned: !rs
+[02:05:24] sheppsubot: Recent score for Channed: (Failed 73%) Foreground Eclipse - From Under Cover (Caught Up In A Love Song) [I've Stopped Time and Everything is at My Mercy] +CL (Seni, 7.13*) 97.55% 515/1593 | (800/11/1/12) | 223.88pp (492.08 for 99.28% FC) | 4 minutes 41 seconds ago
+[02:05:29] getchanned: !rs ͏
+[02:05:30] sheppsubot: Recent score for Channed: (Failed 49%) Demetori - Higan Kikou ~ View of The River Styx [River Mist: Distance Becomes Strange] +CL (dicecream, 7.5*) 95.97% 599/3482 | (1282/53/4/16) | 218.36pp (664.57 for 98.61% FC) | 9 seconds ago
+[02:05:49] getchanned: washed stream player still overaims streams the old fashioned way
+[02:06:31] frumpy4: i dont remember the error but i had a similar problem when i was messing with gpu passthrough to a windows vm
+[02:07:09] frumpy4: i didnt figure out how to fix it i just went to tty2 and started my de manually
+[02:08:08] frumpy4: but it was the same thing like sddm wouldnt start
+[02:08:40] frumpy4: yeah gl
+[02:08:52] kamythol: it can't even start x lmao
+[02:09:03] kamythol: probably some driver bullshit
+[02:11:37] kamythol: seeing if downgrading packages back to when i first installed will work
+[02:11:42] kamythol: (it probably won't)
+[02:24:22] kamythol: awesome there's no scrolling in tty
+[02:25:00] kamythol: exists in filesystem 😃
+[02:29:31] frumpy4: tmux Backseating
+[02:30:26] kamythol: why would it not work lol!
+[02:30:31] kamythol: yeah downgrading works
+[02:31:03] kamythol: absolute kinema
+[02:32:56] kamythol: wheres the pacman history again
+[02:34:27] kamythol: /var/log/pacman.log
+[02:34:59] kamythol: there's almost exactly 3 months between the last time i ran pacman in that vm
+[02:35:43] kamythol: well at least i don't have to upgrade anything after the fact
+[02:38:14] kamythol: nvm librewolf broke lol
+[03:02:54] kamythol: forgot librewolf was through chaotic and not official repos
+[03:02:56] kamythol: oopsie
+[03:11:27] znxtech: why chaotic aur when theres librewolf-bin Chatting
+[03:25:05] fybakaa: @ZnxTech, catKISS
+[03:25:30] znxtech: @Fybakaa catKISS
+[04:08:40] disconnected
+[04:08:52] Server connection timed out, reconnecting
+[04:08:58] connected
+[04:09:07] joined channel
+[04:09:55] disconnected
+[04:10:11] Server connection timed out, reconnecting
+[04:10:17] connected
+[04:10:19] joined channel
+[04:10:39] disconnected
+[04:10:39] Server connection timed out, reconnecting
+[04:10:45] connected
+[04:11:02] joined channel
+[04:11:59] disconnected
+[04:12:11] Server connection timed out, reconnecting
+[04:12:16] connected
+[04:12:16] joined channel
+# Start logging at 2026-03-21 04:12:33 PDT
+[04:12:33] connected
+[04:12:33] joined channel
+[04:23:25] tapling: !scramble
+[04:23:25] sheppsubot: Unscramble this word: hwsaod
+[04:24:19] tapling: !hint
+[04:24:19] sheppsubot: Here's a hint (word): s?????
+[04:24:25] znxtech: shadow
+[04:24:25] sheppsubot: @ZnxTech You got it right! shadow was the word. Drake You've won 40 Becky Bucks!
+[04:24:31] tapling: oh its an h
+[04:24:32] znxtech: !give tapling 40
+[04:24:32] sheppsubot: @ZnxTech You have given tapling 40 Becky Bucks!
+[04:24:40] azuwureal: !scramble
+[04:24:40] sheppsubot: Unscramble this word: eacandv
+[04:24:40] tapling: i read n FeelsDankMan
+[04:24:50] azuwureal: decadence Pogpega
+[04:26:40] sheppsubot: Time is up! The word was advance
+[04:26:53] azuwureal: OfCourse
+[04:27:01] jinsei_thinking: !skin
+[04:27:01] streamelements: @jinsei_thinking Current skin: FREEDOM DiVE REiMAGINED: https://osu.ppy.sh/community/forums/topics/2019099 | Skin Archive: https://skins.btmc.live
+[04:32:53] defendium: !scramble
+[04:32:53] sheppsubot: Unscramble this word: tank
+[04:32:55] defendium: tank
+[04:32:55] sheppsubot: @Defendium You got it right! tank was the word. Drake You've won 20 Becky Bucks!
+[04:32:59] defendium: NOWAY BRO WHAT
+[04:37:42] tapling: !scramble
+[04:37:42] sheppsubot: Unscramble this word: hsonet
+[04:37:54] tapling: honest
+[04:37:55] sheppsubot: @tapLing You got it right! honest was the word. Drake You've won 54 Becky Bucks!
+[04:37:57] tapling: MyHonestReaction
+[04:55:49] mstr3: the pp rework makes no sense to me anymore
+[04:56:00] mstr3: what is the pp dev team smoking?
+[04:56:06] tapling: ez  = good
+[04:56:12] tapling: speed = bad
+[04:56:23] tapling: or whatever
+[04:56:30] znxtech: ikr wheres the rate change pp
+[04:57:19] mstr3: i was gaining 40pp a week ago now i'm losing 35pp
+[04:57:48] tapling: if (map.bpm()>200) {pp=pp*0.7}
+[04:58:08] mstr3: buh
+[04:58:46] mstr3: so they're just nerfing anything at this point
+[04:58:56] mstr3: honestly, L rework idea
+[04:58:58] znxtech: if (map->bpm > 200) pp =* 0.7F;
+[04:59:36] tapling: if ("EZ" %in% play$mods) {pp<-pp*1.4}
+[05:00:26] mstr3: so i just need to grind ez/ezdt to just gain an astronomical amount of pp
+[05:00:31] mstr3: got it
+[05:00:38] tapling: idk probably not
+[05:00:50] tapling: its just valued actually not completely terribly now
+[05:00:55] znxtech: if (strcmp(score->player.username, "chocomint") == 0) pp =* 2.0F;
+[05:00:57] tapling: speed is still probably the meta
+[05:09:00] kamythol: @znxtech i was testing chaotic in that vm and it didn't have yay yet
+[05:09:02] kamythol: gn
+[05:09:09] znxtech: gn
+[05:40:22] exersalza: gm
+[05:40:22] sheppsubot: @exersalza Your afk has been removed. (Afk for 15 hours 32 minutes)
+[05:40:40] tapling: gn
+[05:40:41] tapling: gm
+[05:40:44] znxtech: gm
+[05:54:50] znxtech: !remind 16:50 mc live
+[05:54:50] sheppsubot: @ZnxTech Set reminder to occur in 1 hours 55 minutes YIPPEE
+[05:55:00] znxtech: oopsie wrong time
+[05:56:33] znxtech: @znxtech stupid ass website https://znx.s-ul.eu/ddnlupqb
+[05:56:38] znxtech: !remind 18:50 mc live
+[05:56:38] sheppsubot: @ZnxTech Set reminder to occur in 3 hours 53 minutes YIPPEE
+[06:02:43] defendium: !scramble
+[06:02:44] sheppsubot: Unscramble this word: seaddipwer
+[06:02:56] defendium: widespread
+[06:02:56] sheppsubot: @Defendium You got it right! widespread was the word. Drake You've won 70 Becky Bucks!
+[06:18:26] 我爱 worai: g
+[06:18:43] znxtech: https://youtu.be/4Hq53bN34_w
+[06:35:56] exersalza: hell yeagh
+[06:36:04] exersalza: i go into the nls2 stream and see max
+[06:36:11] exersalza: LETSGO max CHEER
+[06:39:37] fybakaa: @exersalza, catKISS
+[06:48:44] defendium: !scramble
+[06:48:44] sheppsubot: Unscramble this word: reheit
+[06:48:49] defendium: either
+[06:48:49] sheppsubot: @Defendium You got it right! either was the word. Drake You've won 60 Becky Bucks!
+[06:54:29] inbqq: !scramble
+[06:54:29] sheppsubot: Unscramble this word: tsfri
+[06:54:37] inbqq: first
+[06:54:37] sheppsubot: @inbQq You got it right! first was the word. Drake You've won 25 Becky Bucks!
+[06:56:54] defendium: !scramble
+[06:56:54] sheppsubot: Unscramble this word: rseameu
+[06:56:56] defendium: second
+[06:56:58] defendium: nvm
+[06:57:16] defendium: !hin
+[06:57:17] defendium: !hint
+[06:57:17] sheppsubot: Here's a hint (word): m??????
+[06:57:42] inbqq: measure
+[06:57:42] sheppsubot: @inbQq You got it right! measure was the word. Drake You've won 36 Becky Bucks!
+[06:57:42] defendium: measure
+[06:57:45] inbqq: WAJAJA
+[06:57:49] defendium: kurwa jebana mać do chuja jasnego
+[06:57:52] defendium: idź się pierdol
+[06:57:53] inbqq: gasp
+[07:11:52] prodchay: pierdol
+[07:22:20] exersalza: pierdol
+[07:24:12] exersalza: !scramble
+[07:24:12] sheppsubot: Unscramble this word: oflwel
+[07:24:14] exersalza: flower
+[07:24:21] exersalza: flowel
+[07:26:12] sheppsubot: Time is up! The word was fellow
+[07:30:06] inbqq: !scramble
+[07:30:06] sheppsubot: Unscramble this word: rowngik
+[07:30:26] inbqq: working
+[07:30:26] sheppsubot: @inbQq You got it right! working was the word. Drake You've won 70 Becky Bucks!
+[07:35:12] defendium: !scramble
+[07:35:12] sheppsubot: Unscramble this word: mmm-mh
+[07:35:20] defendium: mm-hmm
+[07:35:20] sheppsubot: @Defendium You got it right! mm-hmm was the word. Drake You've won 60 Becky Bucks!
+[07:35:23] defendium: fuckass word
+[07:37:00] exersalza: tf is that word
+[07:50:00] sheppsubot: @znxtech DinkDonk Reminder! mc live
+[07:54:29] fybakaa: mc live Pogpega
+[07:54:40] znxtech: Chatting wrong time
+[07:54:59] fybakaa: Chatting
+[07:59:15] defendium: @Fybakaa DinkDonk
+[08:01:24] exersalza: fyb ReallyMad
+[08:05:27] defendium: !scramble
+[08:05:27] sheppsubot: Unscramble this word: ragyurlle
+[08:05:30] defendium: gorilla
+[08:05:36] defendium: regularly
+[08:05:36] sheppsubot: @Defendium You got it right! regularly was the word. Drake You've won 81 Becky Bucks!
+[08:07:59] fybakaa: @Defendium, asleepyDinkDonk
+[08:08:07] fybakaa: EXERSALZA ReallyGun
+[08:12:51] tapling: the wordbank has some funny things in it
+[08:13:22] tapling: !sourcecode
+[08:13:22] sheppsubot: @tapLing https://github.com/Sheppsu/offlinechatbot
+[08:13:22] sheppsubot has been timed out for 1s. 
+[08:15:36] tapling: ok i couldn't find that many but
+[08:15:40] tapling: "n't" counts
+[08:16:50] tapling: !scramble_multipliers
+[08:16:50] sheppsubot: @tapLing Difficulty multiplier for each scramble: word-1, osu-0.8, map-1.3, genshin-0.7, emote-0.7, anime-1.1, al-0.9
+[08:16:55] tapling: oh
+[08:17:00] tapling: !scramble_calc
+[08:17:00] sheppsubot: @tapLing Scramble payout is calculated by picking a random number 5-10, multiplying that by the length of the word (excluding spaces), multiplying that by hint reduction, and multiplying that by the scramble difficulty multiplier for that specific scramble. To see the difficulty multipliers, do !scramble_multiplier. Hint reduction is the length of the word minus the amount of hints used divided by the length of the word.
+[08:17:19] tapling: i thought this would be some math thing...
+[08:58:57] exersalza: ayo Defendium how hard is it to learn polish?
+[08:59:10] defendium: for a non-slav, very
+[08:59:54] defendium: pretty much the most hindersome thing for a person would be the sheer amount of different forms for a single word
+[09:00:33] defendium: the good news is that every single one of those can simply be replaced by "kurwa" and it will keep its original meaning
+[09:00:40] defendium: (true)
+[09:01:14] defendium: also we don't have "the"
+[09:01:42] defendium: !scramble_al
+[09:01:43] sheppsubot: Unscramble this azurlane ship: eegns.lailim rtanaose
+[09:01:46] defendium: fuck
+[09:02:22] tapling: learn latvian peepoChat
+[09:02:26] tapling: it's even worse peepoChat
+[09:02:38] exersalza: ima learn japanese then
+[09:02:46] exersalza: @defendium what you have?
+[09:02:46] tapling: boring
+[09:02:58] exersalza: i know that surnames are gendered
+[09:03:06] defendium: every word is gendered
+[09:03:25] defendium: ok no
+[09:03:25] tapling: words include the meaning of "the" within
+[09:03:27] defendium: most
+[09:03:28] tapling: if that makes any sense
+[09:03:40] defendium: @tapling the concept of "the" itself does not exist in polish
+[09:03:43] sheppsubot: Time is up! The azurlane ship was La Galissonniere.META
+[09:03:57] tapling: i know bro
+[09:04:05] tapling: just like any ee language
+[09:04:10] defendium: estonian true
+[09:04:18] tapling: eastern european
+[09:04:31] defendium: yes I know
+[09:04:43] exersalza: der die das
+[09:04:46] exersalza: Tomfoolery
+[09:04:55] defendium: do not remind me of those fucking shits...
+[09:04:56] tapling: ur western
+[09:04:59] enyoti: wowwww thank you soundcloud for changing my mixes halfway through the week
+[09:05:40] defendium: @defendium ok no let me correct myself, all nouns are gendered
+[09:05:59] exersalza: besides all that, incase someone would want to learn the polish tounge, are there any resources you can recommend?
+[09:06:08] defendium: I legit do not know of any
+[09:06:09] exersalza: @defendium same in german
+[09:06:34] defendium: Clue
+[09:07:10] exersalza: der baum = the tree
+[09:07:14] tapling: not verbs?
+[09:07:24] exersalza: also if you use der die das, you write the noun uppercase
+[09:07:25] defendium: verbs aren't gendered
+[09:07:36] defendium: @exersalza oh that I didn't know
+[09:07:38] exersalza: so it would be der Baum
+[09:07:40] tapling: oh i guess in latvian too Hmm
+[09:07:44] exersalza: or die Bahn
+[09:07:47] exersalza: the train
+[09:07:52] defendium: die Autobahn
+[09:07:53] defendium: true
+[09:08:01] enyoti: apparently there's a minecraft livestream today
+[09:08:07] defendium: yup
+[09:09:05] exersalza: true
+[09:10:22] defendium: wait so you're telling me that the literal meaning of the autobahn is cartrain?
+[09:11:44] exersalza: yes
+[09:11:51] exersalza: well
+[09:11:55] exersalza: bahn has mutliple meanings
+[09:12:09] exersalza: it can also be a synonym for way/flolw
+[09:12:12] defendium: oh
+[09:12:14] exersalza: like das Wasser bahnt sich ein weg
+[09:12:17] exersalza: the water finds a way
+[09:13:10] exersalza: so yes the direct translation is cartrain, but it would mean more like car flow or somtehing
+[09:13:20] exersalza: why are compound words so hard to explain
+[09:13:32] defendium: nah I was just memeing
+[09:13:47] exersalza: Tomfoolery
+[09:13:56] defendium: but I didn't know about the flow thing so
+[09:14:03] defendium: so weg is way?
+[09:14:09] exersalza: yes
+[09:14:11] defendium: NOTED
+[09:14:24] exersalza: walkway = gehweg
+[09:14:35] exersalza: tho this is a pronounciation thing
+[09:14:37] exersalza: it can also mean piss of
+[09:14:53] exersalza: like gehweg = walkway | geh weg = piss off
+[09:15:06] defendium: every single language ever be like
+[09:15:17] exersalza: i'm hungy
+[09:15:33] defendium: "yea this thing means horse but if you say it wrong it actually becomes 'go fuck yourself'"
+[09:15:51] exersalza: om
+[09:15:58] exersalza: asian languages
+[09:16:38] tapling: i think its interesting how in latvian there is basically nothing like that
+[09:16:45] tapling: family friendly language true
+[09:16:49] exersalza: om
+[09:16:55] exersalza: you dont have any curse words?
+[09:16:59] tapling: no we do
+[09:17:05] defendium: @exersalza japanese be like
+[09:17:15] tapling: i just mean like u can't like mispronounce something and have it mean something different
+[09:17:44] exersalza: i installed duolingo and logged in
+[09:17:53] exersalza: "omg am i dreaming, exersalza is this you"
+[09:18:03] defendium: FeelsStrongMan
+[09:18:08] exersalza: why tf does it have chess om
+[09:19:55] exersalza: already know polish? does kurwa and pierdol count?
+[09:20:11] defendium: basically 50% of the language
+[09:20:30] defendium: also small note, pierdol cannot really work on its own
+[09:20:40] defendium: it needs a different work for the meaning to be full
+[09:20:48] defendium: for example "pierdol się" means "go fuck yourself"
+[09:21:02] defendium: "ja pierdole" context-wise means something similar to "oh my fucking god"
+[09:21:14] exersalza: @defendium no fucking way
+[09:21:24] exersalza: i put it into google translator earlier, it just gave O
+[09:21:31] defendium: O
+[09:21:41] tapling: O
+[09:21:50] tapling: O(nlogn)
+[09:22:59] streamelements: Follow me on Twitter! https://twitter.com/btmclive
+[09:22:59] defendium: @defendium word*
+[09:23:10] exersalza: aight learning polish and chess now ig
+[09:23:16] defendium: fastest typo correction ever
+[09:23:24] exersalza: ZnxTypo
+[09:23:28] defendium: ZnxTypo
+[09:24:29] streamelements: Subscribe to my YouTube! https://www.youtube.com/c/btmclive
+[09:24:45] exersalza: duolingo asks for your consent monkaS
+[09:25:31] defendium: uhm
+[09:25:43] enyoti: would you rather it didn't
+[09:27:27] exersalza: no...
+[09:27:31] exersalza: but like...
+[09:27:42] defendium: go on
+[09:27:44] enyoti: 🤨
+[09:27:59] exersalza: i dont want give me consent to 156 service partner
+[09:40:03] tapling: @defendium goon
+[09:40:08] tapling: 🤤
+[09:40:24] defendium: true...
+[09:50:00] sheppsubot: @znxtech DinkDonk Reminder! mc live
+[09:51:05] defendium: DinkDonk
+[10:11:44] defendium: !scramble
+[10:11:44] sheppsubot: Unscramble this word: noaetlnrnaiit
+[10:11:51] defendium: alternation
+[10:12:05] defendium: international
+[10:12:06] sheppsubot: @Defendium You got it right! international was the word. Drake You've won 91 Becky Bucks!
+[10:12:27] defendium: workers of the world unite
+[10:25:48] inbqq: !scramble
+[10:25:48] sheppsubot: Unscramble this word: eeimldaitym
+[10:25:54] inbqq: immediately
+[10:25:54] sheppsubot: @inbQq You got it right! immediately was the word. Drake You've won 77 Becky Bucks!
+[10:28:41] tapling: !rs
+[10:28:42] sheppsubot: Recent score for tapLing: (Failed 88%) t+pazolite - Gumbarlzo! [MOVE TO THE FUNKY BEAT!] (Mattay, 8.47*) 72.03% 183/3417 | (1228/420/35/246) | 25.69pp (522.04 for 85.93% FC) | 9 seconds ago
+[10:28:44] tapling: frickeronis
+[10:33:26] enyoti: oh shit i forgot about the minecraft live lmao
+[10:33:29] enyoti: oopsie
+[10:33:36] enyoti: anyone watching
+[10:33:39] tapling: they added a new cube
+[10:33:43] enyoti: what i miss
+[10:33:50] tapling: honestly nothing much
+[10:33:55] tapling: i tihnk they reskinned the babies
+[10:34:00] tapling: and new mob and cave biome
+[10:34:12] tapling: and dungeons 2
+[10:34:55] tapling: like sulphur caves
+[10:35:17] enyoti: as long as it's not some crazy cave generation overhaul i'm chilling
+[10:35:21] tapling: and the mob is sulphur cube and u can make it eat blocks and it can gain effects like bouncyness or slidiness
+[10:35:22] enyoti: cuz i just got back in the game
+[10:35:27] tapling: and u can punch it
+[10:35:28] enyoti: into
+[10:37:13] enyoti: https://x.com/ErogeAreAlive/status/2035371072871104603
+[10:37:21] enyoti: damn
+[10:40:19] enyoti: so for people who play years long worlds do they just have to go out and generate new chunks every time minecraft adds some biome shit lol
+[10:40:26] tapling: eyah
+[10:40:28] tapling: yeah
+[10:40:44] enyoti: seems kinda annoying but i guess if you are that far along it's pretty easy
+[10:40:59] enyoti: cuz you probably have nether travel set up
+[10:41:02] tapling: 2 years in and no elytra Tomfoolery
+[10:41:26] enyoti: wait that's the whole thing
+[10:41:34] enyoti: just sulphur caves LULE
+[10:41:41] tapling: pretty sure
+[10:41:45] enyoti: i thought there might be more
+[10:41:46] enyoti: oh well
+[10:43:37] enyoti: feels nice to finally be invested enough in a survival world to want to come back to it for once
+[10:46:46] kexiv_: 🗣️ SPICEWOOD IS REAL
+[11:09:11] enyoti: saw another bmc license plate
+[11:19:12] prodchay: wideBmct
+[11:19:18] prodchay: question
+[11:19:26] prodchay: is a hellcat really regular traffic in america
+[11:19:36] prodchay: or is it still smth special
+[11:32:10] florin1246: its not regular traffic
+[11:32:20] enyoti: idk if i have ever seen one on the road lol
+[11:32:24] florin1246: !downtime
+[11:32:25] fossabot: 12 days, 20 hours and 8 minutes
+[11:33:07] florin1246: !roll 1000
+[11:33:07] fossabot: @florin1246 You rolled 719
+[11:33:13] enyoti: i have seen plenty of cybertrucks tho
+[11:33:13] florin1246: so close
+[11:33:22] enyoti: what a hideous vehicle Pffttt
+[11:33:32] florin1246: you notice it thi
+[11:33:34] florin1246: tho
+[11:33:41] enyoti: also true
+[11:42:53] prodchay: @enyoti not the hellcat tho i hope Madge
+[11:42:59] prodchay: cybertruck is mad ugly yea
+[11:43:07] prodchay: @florin1246 bro is not american
+[11:43:21] florin1246: ok and
+[11:43:36] florin1246: I watched a ton of videos of americans
+[11:43:44] florin1246: about cars
+[11:43:52] florin1246: it was literally watching one rn 😭
+[11:44:05] getchanned: american car crash
+[11:44:16] florin1246: western champlin
+[11:44:29] florin1246: that is deadass the most American channel I have ever seen
+[11:53:54] kamythol: gm
+[11:54:07] kamythol: keep sleeping through my damn alarm
+[11:55:48] tapling: i thankfully haven't done that in a long while
+[11:56:01] tapling: alarmy Prayge
+[11:56:21] florin1246: I can't do that
+[11:56:38] florin1246: when I hear the alarm cortisol floods my brain and I cant sleep anymore
+[11:56:58] tapling: cortisol 💔
+[11:57:05] florin1246: at least if I know I have something to do
+[11:57:38] florin1246: the thought of sleeping in and being fucked because of that is enough to stress me out
+[12:01:23] kamythol: bro what the FUCK is cortisol
+[12:01:48] tapling: real answer is Cortisol is a vital steroid hormone produced by the adrenal glands that manages the body’s stress response, metabolism, blood pressure, and immune function.
+[12:05:08] tapling: new meta is to tell how low ur cortisol is compared to someone else who is angry
+[12:05:14] tapling: in certain online communities
+[12:10:23] florin1246: yeah i knew what cortisol is
+[12:10:33] florin1246: oh kamy asked
+[12:10:35] florin1246: im blinf
+[12:10:37] florin1246: blind
+[12:10:44] florin1246: Widega '
+[12:10:53] kamythol: Chatting
+[12:11:23] kamythol: kids these days
+[12:12:08] fybakaa: !downtime
+[12:12:08] fossabot: 12 days, 20 hours and 48 minutes
+[12:28:17] tapling: 2 weeks soon
+[12:28:19] tapling: Waiting
+[12:46:53] enyoti: is there a reason to use packed ice over blue ice
+[12:47:06] enyoti: other than being cheaper cuz blue ice uses packed ice
+[12:47:15] getchanned: idek tbf
+[12:47:22] getchanned: always used packed ice
+[12:47:55] enyoti: from what i can see blue ice is the fastest for boat travel but other than that
+[12:48:46] enyoti: oh also does water over ice speed up mobs at all or is that only for items
+[12:49:05] getchanned: I think it's only for items
+[12:49:20] getchanned: I dont remember any mob farms using ice
+[12:51:31] fybakaa: chan chan man catKISS
+[12:51:35] florin1246: holy shit the new tadc episode is absolute Cinema
+[12:51:41] getchanned: fybaka catKISS
+[12:53:45] florin1246: hugo is baaack??
+[12:53:52] florin1246: hugodefrost
+[12:54:04] getchanned: hugofrog
+[12:54:15] florin1246: vro is done serving
+[12:57:28] fybakaa: who go frog Pogpega
+[13:24:27] kexiv_: @prodchay i see one every couple weeks even somewhere thats not THAT population dense
+[13:24:47] kamythol: what is a hellcat
+[13:24:54] getchanned: a car
+[13:24:54] tapling: car
+[13:24:56] kexiv_: Dodge Car Trim
+[13:25:21] kexiv_: I think people usually thing of the Charger tho
+[13:25:37] kexiv_: I also think i only really notice them because i am particularly fond of the charger and drive one myself
+[13:26:26] tapling: bro has a hellcat
+[13:26:36] kexiv_: I just have the SXT
+[13:29:09] kexiv_: I see a couple scatpacks around tho
+[13:29:25] kexiv_: theres one or two specifically i see on the road pretty often
+[13:32:23] inbqq: !scramble
+[13:32:24] sheppsubot: Unscramble this word: meerge
+[13:32:26] inbqq: emerge
+[13:32:27] sheppsubot: @inbQq You got it right! emerge was the word. Drake You've won 54 Becky Bucks!
+[13:32:29] inbqq: right here
+[13:32:31] inbqq: right now
+[13:32:33] inbqq: emerge
+[13:33:24] inbqq: !scramble
+[13:33:24] sheppsubot: Unscramble this word: nnoriamftoi
+[13:33:35] inbqq: !hint
+[13:33:36] sheppsubot: Here's a hint (word): i??????????
+[13:33:42] inbqq: !hint ͏
+[13:33:42] sheppsubot: Here's a hint (word): in?????????
+[13:33:50] inbqq: !hint
+[13:33:50] sheppsubot: Here's a hint (word): inf????????
+[13:33:54] inbqq: information
+[13:33:55] sheppsubot: @inbQq You got it right! information was the word. Drake You've won 40 Becky Bucks!
+[13:33:57] inbqq: Okay
+[13:36:31] lidmenta: !skin
+[13:36:31] streamelements: @lidmenta Current skin: FREEDOM DiVE REiMAGINED: https://osu.ppy.sh/community/forums/topics/2019099 | Skin Archive: https://skins.btmc.live
+[14:46:08] mstr3: !rs
+[14:46:09] sheppsubot: Recent score for mstr3: Travis Scott - Piss On Your Grave (feat. Kanye West) [jamesjan's Insane] +DTCL (Visionary, 5.88*) 92.02% 203/641 | (331/39/1/3) | 95.73pp (169.25 for 92.83% FC) | 15 seconds ago
+[14:46:15] mstr3: banger
+[14:51:07] inbqq: !scramble
+[14:51:07] sheppsubot: Unscramble this word: ncchike
+[14:51:13] inbqq: chicken
+[14:51:13] sheppsubot: @inbQq You got it right! chicken was the word. Drake You've won 35 Becky Bucks!
+[15:12:58] exersalza: ayo znx
+[15:34:43] znxtech: Wokege
+[15:34:46] znxtech: yes?
+[15:34:55] getchanned: gm znx!! catKISS
+[15:35:23] znxtech: anyways i missed mc live did they add what i said
+[15:35:35] tapling: what did you say
+[15:35:45] tapling: 23:29:58 ZnxTech: cant wait for the next peaceful mob that drops nothing unless you use x at time y to drop 1 z so you cant craft w and nothing else!
+[15:35:52] ddssddsd: ssssssssss
+[15:35:56] tapling: i think this is exactly what they did
+[15:36:00] znxtech: om
+[15:36:01] tapling: it has a cool interactino tho
+[15:36:06] tapling: and a new cave biome
+[15:36:42] znxtech: catKISS gm chan!!
+[15:36:54] tapling: it can pick up items
+[15:36:58] tapling: and act as like a football
+[15:37:00] tapling: n shit
+[15:37:05] znxtech: Chatting im watching rn
+[15:37:42] znxtech: sulfur PogU
+[15:37:59] znxtech: one more step towards the gregification
+[15:54:22] florin1246: cereal1 surely he doesnt stream today
+[15:54:59] kamythol: i forgot he streams
+[15:55:08] kamythol: >pasta random
+[15:55:36] kamythol: heat death of the universe and this thing will be alive
+[15:57:11] frumpy4: the last source of energy at the end of time
+[15:59:48] znxtech: fire username https://znx.s-ul.eu/R4BxBvbJ
+[16:00:26] kamythol: 4000 people are behind that account
+[16:01:14] frumpy4: buzz lightyear clone gif
+[16:09:18] tapling: which bot had username history query
+[16:10:10] getchanned: iirc kamy's bot
+[16:10:15] frumpy4: =namehistory
+[16:10:15] kamychine: Usage: -namehistory <username>
+[16:10:24] frumpy4: first try
+[16:10:25] tapling: =namehistory kanuiiii
+[16:10:33] tapling: -namehistory kanuiiii
+[16:10:36] enyoti: icypace
+[16:10:38] kamychine: [2021-01: icy͏pac͏e] [2021-07: kan͏uio͏su] [2021-12: kan͏uii͏ii]
+[16:10:48] tapling: so it was just icypace without modifiers
+[16:11:21] frumpy4: enyoti also has that command
+[16:11:31] enyoti: i actually took it out lol
+[16:13:20] tapling: enyobot
+[16:13:24] tapling: botyoti
+[16:23:59] getchanned: !afk bedddd
+[16:23:59] sheppsubot: @getChanned Your afk has been set.
+[16:24:06] tapling: gn
+[16:24:11] znxtech: gn
+[16:31:24] florin1246: gm
+[16:31:28] florin1246: gn*
+[16:47:03] enyoti: !rs
+[16:47:03] sheppsubot: Recent score for Enyoti: Let's Eat Grandma - Hot Pink [Mint's Insane] +DTEZCL (Myxo, 5.8*) 95.81% 477/743 | (424/21/1/4) | 111.71pp (172.48 for 96.7% FC) | 7 seconds ago
+[16:51:22] florin1246: !scramble_anime
+[16:51:22] sheppsubot: Unscramble this anime: ectnsilrm ydneesvedi vfaotvt oem n ed:ahens sa mlh
+[16:51:28] florin1246: nvm
+[16:51:35] inbqq: !scramble
+[16:51:35] sheppsubot: Unscramble this word: oto
+[16:51:37] inbqq: too
+[16:51:38] sheppsubot: @inbQq You got it right! too was the word. Drake You've won 15 Becky Bucks!
+[16:51:44] florin1246: !scramble
+[16:51:45] sheppsubot: Unscramble this word: iorsen
+[16:51:49] florin1246: forsen
+[16:52:10] florin1246: !hint
+[16:52:10] sheppsubot: Here's a hint (word): s?????
+[16:52:35] florin1246: FeelsDankMan
+[16:52:37] florin1246: !hint
+[16:52:38] sheppsubot: Here's a hint (word): se????
+[16:52:50] inbqq: senior
+[16:52:50] sheppsubot: @inbQq You got it right! senior was the word. Drake You've won 36 Becky Bucks!
+[16:52:54] florin1246: bruh
+[16:52:56] inbqq: elistaErmM
+[16:52:59] streamelements: Follow me on Twitter! https://twitter.com/btmclive
+[16:53:04] florin1246: !scramble
+[16:53:04] sheppsubot: Unscramble this word: euccneseoqn
+[16:53:17] florin1246: !hint
+[16:53:17] sheppsubot: Here's a hint (word): c??????????
+[16:53:22] sheppsubot: Time is up! The anime was The Seven Deadly Sins: Revival of the Commandments
+[16:53:38] inbqq: consequence
+[16:53:38] sheppsubot: @inbQq You got it right! consequence was the word. Drake You've won 60 Becky Bucks!
+[16:53:41] inbqq: elisClap
+[16:53:41] florin1246: conquest
+[16:53:50] inbqq: !scramble
+[16:53:50] sheppsubot: Unscramble this word: preewaidsd
+[16:54:04] inbqq: !hint
+[16:54:04] sheppsubot: Here's a hint (word): w?????????
+[16:54:14] inbqq: !hint ͏
+[16:54:14] sheppsubot: Here's a hint (word): wi????????
+[16:54:29] streamelements: Subscribe to my YouTube! https://www.youtube.com/c/btmclive
+[16:54:44] inbqq: elisDank
+[16:54:47] inbqq: !hint
+[16:54:47] sheppsubot: Here's a hint (word): wid???????
+[16:54:56] enyoti: !rs
+[16:54:57] sheppsubot: Recent score for Enyoti: M2U - Sandglass [Swell's Insane] +DTEZCL (Hailie, 4.8*) 99.54% 401/401 | (290/2/0/0) | 123.53pp | 6 seconds ago
+[16:54:57] inbqq: !hint ͏
+[16:54:58] sheppsubot: Here's a hint (word): wide??????
+[16:55:05] inbqq: widespread
+[16:55:05] sheppsubot: @inbQq You got it right! widespread was the word. Drake You've won 48 Becky Bucks!
+[16:55:10] inbqq: why is it one word bruh
+[16:55:15] florin1246: wideBmct
+[16:55:23] inbqq: !scramble
+[16:55:23] sheppsubot: Unscramble this word: utb
+[16:55:24] florin1246: cuz thats the word
+[16:55:26] inbqq: but
+[16:55:26] sheppsubot: @inbQq You got it right! but was the word. Drake You've won 15 Becky Bucks!
+[16:55:27] florin1246: but
+[16:56:00] florin1246: guess butt
+[16:56:04] florin1246: chicken what
+[16:56:10] florin1246: !scramble
+[16:56:10] sheppsubot: Unscramble this word: stneoin
+[16:56:20] florin1246: !hint
+[16:56:20] sheppsubot: Here's a hint (word): t??????
+[16:56:29] streamelements: Join my Discord! https://discord.gg/btmc
+[16:56:46] florin1246: tennios
+[16:57:41] florin1246: !hint
+[16:57:41] sheppsubot: Here's a hint (word): te?????
+[16:58:02] florin1246: tension
+[16:58:02] sheppsubot: @Florin1246 You got it right! tension was the word. Drake You've won 25 Becky Bucks!
+[16:58:04] florin1246: omg
+[16:58:07] florin1246: !scramble
+[16:58:07] sheppsubot: Unscramble this word: callseop
+[16:58:17] inbqq: call seop
+[16:58:19] inbqq: who's seop
+[16:58:23] inbqq: BOGGED
+[16:58:24] enyoti: !rs
+[16:58:25] sheppsubot: Recent score for Enyoti: mokona x Yosuke - Tsugai Kogarashi [Odorimasho] +DTEZCL (Pachiru, 5.6*) 99.47% 1077/1079 | (752/6/0/0) | 203.23pp | 7 seconds ago
+[16:58:26] enyoti: lol wtf
+[16:58:29] enyoti: random
+[16:58:33] florin1246: some Korean guy maybe
+[16:58:42] florin1246: mokona
+[16:58:44] florin1246: more like
+[16:58:51] florin1246: monkaW
+[16:58:53] inbqq: collapse
+[16:58:53] enyoti: 255 post-rework
+[16:58:53] sheppsubot: @inbQq You got it right! collapse was the word. Drake You've won 56 Becky Bucks!
+[16:58:55] inbqq: like galaxy
+[16:58:57] inbqq: Pogpega
+[16:59:01] florin1246: Pogpega
+[16:59:33] inbqq: !scramble
+[16:59:33] sheppsubot: Unscramble this word: qneeecus
+[16:59:39] inbqq: how many e's
+[16:59:48] inbqq: sequence
+[16:59:48] sheppsubot: @inbQq You got it right! sequence was the word. Drake You've won 64 Becky Bucks!
+[17:02:35] florin1246: !scramble
+[17:02:35] sheppsubot: Unscramble this word: sttur
+[17:02:52] florin1246: trust
+[17:02:52] sheppsubot: @Florin1246 You got it right! trust was the word. Drake You've won 30 Becky Bucks!
+[17:08:14] enyoti: !rs
+[17:08:15] sheppsubot: Recent score for Enyoti: Mr. Saturn - Saturn [Expert] +DTEZCL (Saturnalize, 6.0*) 99.31% 576/576 | (409/3/1/0) | 227.69pp | 8 seconds ago
+[17:08:16] enyoti: LETSGO
+[17:09:06] mstr3: ok now ss it
+[17:10:13] enyoti: that was a mini goal fc
+[17:10:24] enyoti: too bad there's a 50 in there but oh well Chatting
+[17:15:24] enyoti: !rs
+[17:15:25] sheppsubot: Recent score for Enyoti: (Failed 79%) The Prodigy - Smack My Bitch Up [Ass Kicking] +DTEZCL (whymeman, 7.16*) 97.09% 293/853 | (570/5/1/13) | 196.97pp (406.57 for 99.44% FC) | 7 seconds ago
+[17:15:42] enyoti: i think i can get 98 on this
+[17:15:46] enyoti: (i just quit cuz i was trolling)
+[17:18:35] enyoti: !rs
+[17:18:36] sheppsubot: Recent score for Enyoti: RUMI - Densetsu no Matsuri [Oni] +DTEZCL (Net0, 6.73*) 96.71% 592/876 | (843/12/1/20) | 163.47pp (344.21 for 98.99% FC) | 18 seconds ago
+[17:18:59] enyoti: great session already
+[17:43:27] enyoti: Online: rrtyui
+[17:43:29] enyoti: Clue
+[18:10:15] enyoti: !osu
+[18:10:16] streamelements: @enyoti osu! is a free-to-play rhythm game, you can find it here: https://osu.ppy.sh
+[18:10:16] sheppsubot: Enyoti's profile [osu!standard]: #66777 ↓1706 (US#13140) - 5804.12pp; Peak: #39021 4 years 5 months ago | 99.18% | 116064 playcount (1753 hrs) | Medal count: 142/339 (41.89%) | Followers: 159 | Mapping subs: 5
+[18:10:19] enyoti: SIX SEVEN
+[18:10:25] enyoti: BatChest
+[18:11:05] frumpy4: halki2Clap
+[18:14:09] enyoti: ok enough osu for today
+[18:14:33] enyoti: i've been xp farming on minecraft in the background
+[18:22:07] kexiv_: 🤑 777
+[18:27:00] enyoti: xqc playing dialed.gg PagMan
+[18:30:17] kexiv_: PagMan enyoti reference
+[18:36:51] aasd2gfn: Daily osudle #490 🗺🟩⬜️⬜️⬜️⬜️ https://osumusicquiz.com/
+[18:36:52] aasd2gfn has been timed out for 1s. 
+[18:37:17] aasd2gfn: Daily osudle #489 🗺🟥🟥🟥🟩⬜️ https://osumusicquiz.com/
+[18:37:17] aasd2gfn has been timed out for 1s. 
+[18:45:25] lv60risu: WAIT
+[18:45:27] lv60risu: WTF
+[18:45:30] lv60risu: SOMEONE JUST CLEARED u16
+[19:03:57] enyoti: i got the formaldehyde ad again
+[19:04:01] enyoti: worst ad ever
+[19:21:29] enyoti: damni never realized how many views hugofrost got on his youtube videos
+[19:21:32] enyoti: damn i* Chatting
+[19:25:48] kamythol: oh my christ
+[19:26:11] kamythol: my ass and legs are so sore
+[19:27:19] kamythol: @kamychine realized i never changed the prefix in these
+[19:41:47] kamythol: how long would it take for you to notice your fingernails growing if you looked at them nonstop
+[21:03:04] mans_dead: damn bruh
+[21:03:06] mans_dead: empty chat
+[21:07:53] kamythol: https://youtu.be/3BCUBBSLDOg mutahar it's not april 1st yet!
+[21:07:53] kamythol has been timed out for 1s. 
+[21:10:31] kamythol: ??>??? current windows 11 doesn't even allow you to change the taskbar position?
+[22:27:32] stricker1: https://files.catbox.moe/rlxny9.jpeg
+[22:27:32] stricker1 has been timed out for 1s. 
+[22:27:35] stricker1: genshin version 2.5 When The Sakura Bloom
+[22:30:03] kamythol: bros having fun
+[22:51:53] stricker1: so many ppl have started speaking to me in japanese and ive taken it to be that they think i look japanese enough to not default to english
+[22:52:02] stricker1: gosh i love being chinese
+[23:51:09] kexiv_: HUH stricker

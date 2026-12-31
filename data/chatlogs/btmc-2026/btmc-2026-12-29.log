@@ -1,0 +1,518 @@
+# Start logging at 2026-12-29 00:04:49 PST
+[00:04:49] kamythol: oohhhh im a chungus i'm fuckin stupid oohhhh
+[00:05:01] frumpy4: PoroSad
+[00:08:40] kamythol: why was my internet so ass bro
+[00:13:18] kamythol: maybe it wasn't mine
+[00:15:16] kamythol: =count \] #btmc
+[00:15:17] kamychine: Found 15 messages.
+[00:15:40] disconnected
+[00:15:40] Server connection timed out, reconnecting
+[00:15:42] connected
+[00:15:43] joined channel
+[00:19:21] kamythol: bro 😭
+[00:19:27] kamythol: =get 2024-04-05
+[00:19:30] kamychine: https://bin.bloat.cat/?e4eafd5741e815b0#DAg4wmz5YdT9KG8qAs8LAN9axPiMHbgomeWTuMq8SAr9
+[00:19:57] kamythol: 2 whole logged messages for that day
+[00:29:08] kamythol: entire day was only worth 1k messages
+[00:29:11] kamythol: not even that much
+[00:30:29] stricker1: are you a bug
+[00:30:31] stricker1: cuz i can fix you
+[00:30:48] kamythol: alright bro calm down now
+[00:31:18] stricker1: =get 2025-02-03
+[00:31:28] kamychine: https://bin.bloat.cat/?63ea830674254024#2EGnjEwRxvVKdNrsGBJNYChxN4inGDF23UVoZPojNFXM
+[00:32:49] kamythol: fish bloat
+[00:37:15] stricker1: =help
+[00:37:18] kamychine: https://dub.sh/kambot-help
+[00:38:02] stricker1: =randommsg stricker1
+[00:38:15] stricker1: Waiting
+[00:38:16] kamythol: broken ass bot
+[00:38:18] kamythol: just use =rfind -s
+[00:38:24] stricker1: what's the difference
+[00:38:25] kamythol: i need to change the api it uses
+[00:38:33] kamythol: one's local one's api
+[00:38:36] stricker1: =rfind -s
+[00:38:38] kamychine: 2022-02-13:[14:52:08] str͏ick͏er1: ye*h 🤮
+[00:38:45] kamythol: rfind is the one based on my logs
+[00:39:01] stricker1: so what does randommsg use
+[00:39:08] kamythol: logs.nadeko.net
+[00:39:08] kamythol has been timed out for 1s. 
+[00:39:17] stricker1: why isn't it all just based off your logs
+[00:39:32] kamythol: because i'm missing like Hella logs
+[00:40:04] stricker1: how come you dont just make both of the commands consistent then FeelsDankMan
+[00:40:11] stricker1: either both local or both api
+[00:40:55] stricker1: ok sorry for asking i gues
+[00:40:57] stricker1: s
+[00:40:57] kamythol: the reason is i'm Stupid
+[00:40:58] stricker1: oh
+[00:41:18] kamythol: i had to make two commands where one could actually support regex searching
+[00:41:40] kamythol: (rfind)
+[00:41:56] kamythol: the slight difference between random find and random message is because of that
+[00:42:18] stricker1: nadeko doesn't support regex?
+[00:42:24] kamythol: nope
+[00:42:27] kamythol: none of the online apis do
+[00:42:33] frumpy4: the header of the kamychine commands documentation is the hope pill i need to get out of bed every morning
+[00:43:00] stricker1: This document will expire in 5 months.
+[00:43:06] kamythol: genuinely the loudest notifcation sound i'll ever hear
+[00:43:20] kamythol: yeah i have 5 months to make a proper website or else the bot will DIE
+[00:43:45] stricker1: am i just not getting something then why dont you just not use nadeko period
+[00:43:52] stricker1: oh nvm
+[00:43:54] stricker1: 0:39 kamythol: because i'm missing like Hella logs
+[00:44:33] streamelements: Join my Discord! https://discord.gg/btmc
+[00:44:35] kamythol: https://bin.bloat.cat/?1a1abd429766167a#HxhzEGHhCqzcGYCWe7k7Mkc8v3LRPBe4K8Ccgrna881p Chatting
+[00:44:35] kamythol has been timed out for 1s. 
+[00:44:51] stricker1: whoa
+[00:45:03] kamythol: a lot of it is just chat being dead for that many hours so i'm just targetting the double digit ones rn
+[00:45:22] stricker1: are these log error messages
+[00:45:40] stricker1: cuz if things kinda just break with those gaps then nvm forget anything i said
+[00:45:53] kamythol: no i just made a script to detect gaps in hours
+[00:45:56] stricker1: oh
+[00:46:10] kamythol: gaps in hours greater or equal to 3
+[00:46:14] stricker1: what if you just said Whatever and didnt care about the gaps
+[00:46:17] stricker1: like lowkey
+[00:46:46] kamythol: true but like bro
+[00:47:03] streamelements: Subscribe to my YouTube! https://www.youtube.com/c/btmclive
+[00:47:07] kamythol: missing 18 hours
+[00:47:16] kamythol: i don't want to miss 18 hours of any day
+[00:47:50] stricker1: how are you going to recover the logs
+[00:48:23] kamythol: i just download it from the online api
+[00:49:05] stricker1: whats stopping you from just Doing it
+[00:49:22] stricker1: sorry idk how this stuff works im not trying to be passive agressive
+[00:49:35] kamythol: it's just a lot of manual labor
+[00:49:42] stricker1: huh
+[00:49:45] stricker1: guh *
+[00:49:54] kamythol: which could possibly be solved by making an ai do it for me in the background
+[00:51:32] kamythol: the process is basically go through the list of missing hours, open the file, see if it is actually missing hours (opposed to just chat being dead), then go to the day that was missing online, copy and paste in missing hours, reformat for consistency, repeat
+[00:51:58] frumpy4: @gpt3 help a guy out
+[00:52:44] stricker1: that sounds like the most ai-able thing to do in the background i cant even lie to u
+[00:52:47] kamythol: i do genuinely wonder if i could just yoink my friend's have claude aaccount and have it do it for me
+[00:53:47] stricker1: pay for like a month or smth it's 20 bucks
+[00:53:54] stricker1: kamythol: no
+[00:53:55] stricker1: ok
+[00:54:00] frumpy4: run a 2b model on your laptop cpu
+[00:54:15] kamythol: the only thing is idk if it even runs on linux properly
+[00:54:19] kamythol: like all the agentic stuff or whatever
+[00:54:49] kamythol: Computer Use is not yet available on Linux
+[00:54:55] stricker1: guy who uses linux
+[00:54:59] kamythol: is that what i need br
+[00:55:12] stricker1: yeah
+[00:55:19] frumpy4: i think thats like moving your mouse around and shit
+[00:55:47] frumpy4: anything should be able to write and run scripts
+[00:56:09] stricker1: the process sounds very move mouse-y
+[00:56:20] stricker1: and open different tabs-y
+[00:57:06] stricker1: =latest stricker1
+[00:57:30] stricker1: great
+[00:57:31] kamythol: Connection reset by peer (os error 104)
+[00:57:41] frumpy4: the agent that opens a file in notepad and uses ocr to read it
+[00:57:42] stricker1: so like what can i do
+[00:58:02] stricker1: =search -c cum
+[00:58:04] kamythol: anything that isn't based on the api
+[00:58:04] kamychine: Found 42658 messages.
+[00:58:13] stricker1: =search -c @stricker1
+[00:58:15] kamychine: Found 14867 messages.
+[00:58:23] stricker1: =search -c the
+[00:58:25] kamychine: Found 2458197 messages.
+[00:58:34] frumpy4: =donothingbutcompilearegex .
+[00:58:56] frumpy4: =rcolor
+[00:58:58] kamychine: something went wrong bruh
+[00:59:12] frumpy4: reeferSad no random color api
+[00:59:32] kamythol: ok that one genuinely broke for no reason
+[00:59:41] kamythol: i did Nothing
+[00:59:50] stricker1: gosh i really wish i had a twitch chatbot that could return me a color
+[00:59:58] stricker1: =color orange
+[01:00:01] kamychine: something went wrong bruh͏
+[01:00:02] kamychine: https://www.colorhexa.com/ffa500.png
+[01:00:04] stricker1: cereal2
+[01:00:21] kamythol: why does it even do that bro 😭
+[01:00:26] frumpy4: =color explosion red
+[01:00:28] kamychine: Invalid input
+[01:00:41] kamythol: =color 11efab
+[01:00:42] kamychine: Invalid input͏
+[01:00:49] kamythol: fucking dumbass bitch
+[01:01:11] frumpy4: =color random
+[01:01:12] kamychine: Invalid input
+[01:01:18] kamythol: =uptime
+[01:01:20] kamychine: 🕐 3d 18h 18m 20s
+[01:01:37] kamythol: anyways i've had enough
+[01:01:57] kamythol: =kill
+[01:02:02] frumpy4: reeferSad
+[01:02:13] kamythol: =rmsg
+[01:02:22] kamychine: [2022-02-20 18:25:04] def͏end͏ium: ninja
+[01:02:28] kamythol: it's back but slower
+[01:04:25] kamythol: =count .
+[01:04:27] kamychine: Found 24834388 messages.
+[01:04:52] kamythol: !math 24834388-24822369
+[01:04:53] fossabot: @kamythol 12019
+[01:05:04] kamythol: waow
+[01:06:22] kamythol: stricker1: strick32What
+[01:06:35] stricker1: strick32What
+[01:07:14] kamythol: https://linx.sny.sh/58al8otn.tar.xz
+[01:07:15] kamythol has been timed out for 1s. 
+[01:08:53] kamythol: zip bomb
+[01:10:31] stricker1: what if you made a command that deposited a million dollars into the user's bank account
+[01:10:47] kamythol: i'll consider it
+[01:11:25] kamythol: !bal
+[01:11:26] sheppsubot: currently has 69420 Becky Bucks.
+[01:11:31] kamythol: i don't have a million dollars
+[01:11:36] frumpy4: =minebitcoin
+[01:12:33] kamythol: am i a frog or a worm
+[01:54:20] kamythol: 17th of august this year had a grand total of 113 messages
+[01:55:42] kamythol: subtract 1
+[01:56:15] kamythol: the 19th rivalling at 114 messages
+[02:00:14] kamythol: new record lowest coming in at 110
+[02:00:33] kamythol: 2026 just the deadest year ever
+[02:02:28] kamythol: Your account is missing the following permission(s): channel:moderate, channel:read:redemptions, channel:edit:commercial, clips:edit, channel:manage:broadcast, user: blah blah blah
+[02:02:31] kamythol: that's a new one
+[02:03:23] kamythol: =count channel:moderate
+[02:03:23] kamychine: Found 3 messages.
+[02:03:28] kamythol: ok
+[02:03:39] znxtech: PagMan PBI https://file.znxtech.me/f/gXGPV0Id
+[02:04:25] znxtech: last plastic in the pack
+[02:04:34] znxtech: idk if kevlar counts tho
+[02:11:34] kamythol: paranoid feeling of autonomy
+[02:12:04] kamythol: ugh whatever worst case is the hour is wrong in some way
+[02:20:52] stricker1: @kamythol bot year
+[02:27:41] kamythol: yap cost offline chat edition
+[02:34:08] kamythol: okay so i just found one of those gaps that will never get recovered fully
+[02:36:44] kamythol: https://logs.zonian.dev/channel/btmc?from=2024-08-01T07:00:00Z&to=2024-08-11T07:00:00Z
+[02:36:44] kamythol has been timed out for 1s. 
+[02:36:48] kamythol: cooked
+[02:38:11] kamythol: missing like 18 hours from the 5th and that day just doesn't even exist
+[02:40:13] kamythol: wait
+[02:40:50] kamythol: some logs do have advanced message metadata
+[02:41:05] kamythol: bruh
+[02:42:55] kamythol: sooooo where tf do i get this data
+[02:44:41] kamythol: =count .
+[02:44:43] kamychine: Found 24860158 messages.
+[02:45:29] prodchay: b b bands in my pants told that bitch come and get the tip
+[02:46:45] kamythol: man Fuck
+[02:46:58] kamythol: =rfind -s reply
+[02:47:00] kamychine: 2026-02-03:[19:24:47] kam͏yth͏ol: i changed it earlier to not reply but idk what happened
+[02:47:10] kamythol: =latest -s reply
+[02:47:25] kamythol: great what a useful command
+[02:48:13] kamythol: if i literally just added ?raw=false then i would've gotten all of the irc data and then i could just parse that and do shit with it
+[02:48:34] kamythol: especially replies
+[02:50:18] kamythol: =count
+[02:50:20] kamychine: Requires a search pattern. (regex supported)
+[02:50:31] kamythol: i just realized i can't even look for a specific time
+[02:50:37] kamythol: bruh
+[02:53:29] kamythol: ok i lied i do not have 100% accuracy on 2026
+[02:53:40] kamythol: !math 32515/33120
+[02:53:40] fossabot: @kamythol 0.9817330917874396
+[02:54:12] kamythol: !math 15125/15173
+[02:54:12] fossabot: @kamythol 0.9968364858630462
+[02:54:55] kamythol: !math 28324/28732
+[02:54:56] fossabot: @kamythol 0.985799805095364
+[02:54:59] kamythol: it's close
+[02:57:13] kamythol: =ucount -s
+[02:57:15] kamychine: 194647
+[02:59:19] znxtech: RNGdle 🎲 763002 🟧 ANOMALY • Top 1.8% 🟪 🧮 Pronic Number 🟩 🕳️ Deep Void 🟩 🌄 Canyon +12 more 107,278 EP
+[02:59:25] znxtech: finally something
+[03:00:32] kamythol: =count .
+[03:00:34] kamychine: Found 24860185 messages.
+[03:00:57] kamythol: !match 24860185-24822313
+[03:00:58] streamelements: @kamythol [USC] Virginia vs. Texas: https://osu.ppy.sh/community/matches/121671561
+[03:01:05] kamythol: nice one dumbass
+[03:01:10] kamythol: !math 24860185-24822313
+[03:01:10] fossabot: @kamythol 37872
+[03:01:20] kamythol: Okay
+[03:05:26] kamythol: This groundbreaking PR introduces a robust, seamless, and highly scalable suite of enhancements designed to elevate the user experience to unprecedented heights.
+[03:05:37] kamythol: 😭 😭 😭 😭 😭 😭 😭 😭 😭 😭
+[03:07:42] kamythol: aughhhh so much shit to do
+[03:21:42] znxtech: another day another pointless vibecoded mc launcher https://x.com/modpotatos/status/2137510170607620545
+[03:35:37] aasd2gfn: "73 mods"
+[03:35:47] aasd2gfn: (60 not needed at all)
+[03:36:15] znxtech: most "clients" are literally just mods
+[03:36:20] znxtech: im so fucking tired of it
+[03:36:48] znxtech: just release it like normal im not buying your dogshit cosmetics
+[03:39:39] aasd2gfn: Gotta start pulling a thinkers
+[03:39:58] aasd2gfn: If launcher isnt modrinth, prism, multimc force crash
+[03:40:02] aasd2gfn: :tf:
+[03:40:23] znxtech: Tomfoolery
+[03:41:18] znxtech: @sodium @modmenu @iris get on it
+[03:41:47] aasd2gfn: I wonder if kde fixed their issues i was having monkaHmm
+[03:42:12] aasd2gfn: Where i would randomly get a 5ms input delay
+[03:42:18] aasd2gfn: And mouse would stutter a lot
+[03:44:34] znxtech: @znxtech they all have the same fuck ass trailer style bro om https://x.com/ellipog/status/2136817965169545503
+[03:45:23] znxtech: what the fuck is calx
+[03:45:49] stricker1: holy overstimulation
+[03:46:17] aasd2gfn: Bro thinks he is max0r
+[03:46:25] aasd2gfn: O ya there was a cool vid i watched
+[03:46:50] znxtech: @znxtech 200th vibecode rust like language ok
+[03:46:52] kamythol: fast to build
+[03:46:56] kamythol: we're ALL switching to this
+[03:47:27] znxtech: did rust even solve the dynamic linked issues it has
+[03:47:32] znxtech: havent touch it in a while
+[03:47:40] znxtech: linking*
+[03:48:03] aasd2gfn: Cant find it
+[03:48:19] aasd2gfn: But the guy basically remade minecraft servee
+[03:48:30] aasd2gfn: To run on a shitty pie with 256mb ram
+[03:48:48] znxtech: like cool the clanker can make -2% less mistakes but now the bin size like 4x then the same bin compiled in c
+[03:49:49] znxtech: oh i didnt read
+[03:49:51] znxtech: it generates c
+[03:49:52] znxtech: Okay
+[03:55:01] aasd2gfn: So just C
+[03:55:04] aasd2gfn: With extra steps
+[04:57:04] inbqq: znx watch ⌚
+[04:57:18] znxtech: inb clock 🕑
+[04:58:19] inbqq: znx cock
+[04:59:14] znxtech: cock is ticking... 🤬 🕑
+[04:59:20] znxtech: https://file.znxtech.me/f/t4cbHPEf
+[05:00:23] inbqq: 🐰 👉⌚
+[05:02:08] disconnected
+[05:02:08] Server connection timed out, reconnecting
+[05:02:13] connected
+[05:02:13] joined channel
+[05:02:43] disconnected
+[05:02:44] joined channel
+[05:02:44] Message history service unavailable (Error: RemoteHostClosedError)
+[05:12:53] fybakaa: ShadyCat
+[05:57:30] bbandi8: btmcLurk ͏
+[06:08:24] disconnected
+[06:08:24] Server connection timed out, reconnecting
+[06:08:26] connected
+[06:08:27] joined channel
+[06:08:49] inbqq: fybaldkaa elistaBald
+[06:12:22] florin1246: @Fybakaa catKISS
+[06:12:32] fybakaa: inbaldqq elisBaldDance
+[06:12:37] fybakaa: @Florin1246 catKISS
+[06:12:55] inbqq: fybaldkaa elisWaiting
+[06:13:33] fybakaa: inbaldqq elisWaiting
+[06:24:13] znxtech: -rfind -s dr coconut
+[06:24:17] znxtech: =rfind -s dr coconut
+[06:24:20] kamychine: 2026-11-13:[07:37:07] znx͏tec͏h: dr coconut
+[06:24:34] znxtech: =rfind -s DR COCONUT
+[06:24:36] kamychine: 2026-11-13:[07:37:07] znx͏tec͏h: dr coconut ͏ ͏
+[06:24:44] znxtech: =rfind -s bro my base
+[06:24:46] kamychine: 2026-10-19:[06:58:25] znx͏tec͏h: bro my base
+[06:24:49] znxtech: bro
+[06:24:57] znxtech: =rfind -s this is levers
+[06:24:58] kamythol: bro just has all of the individual parts
+[06:24:59] kamychine: 2026-12-09:[03:05:09] znx͏tec͏h: um. DR COCONUT! DR COCONUT!.. what's up bro. DR COCONUT. HEY, REMEMBER ME? DON'T PRESS THIS LEVER. BROO MY BASE... BRO MY BASE MY BASE. this is not your base this is levers, bro. BASE. oh you had an anvil. BRO MY BASE. uh-why would you do that? DR COC- ER- MY BASE!
+[06:33:51] aasd2gfn: =rfind half life
+[06:33:53] kamychine: 2026-01-14:[11:35:31] aas͏d2g͏fn: >pasta search half life
+[06:34:01] znxtech: =rfind -s half life
+[06:34:03] kamychine: 2026-01-05:[10:53:24] znx͏tec͏h: >pasta search half life
+[06:34:06] znxtech: om
+[06:34:10] znxtech: =rfind -s half life
+[06:34:13] kamychine: 2023-12-05:[07:58:08] znx͏tec͏h: PLEASE half life 3
+[06:34:19] znxtech: =rfind -s half life
+[06:34:21] kamychine: 2026-01-30:[00:43:32] znx͏tec͏h: I finished half life 2 on my phone!
+[06:34:30] znxtech: =rfind -s half life
+[06:34:32] kamychine: 2025-08-19:[10:25:35] znx͏tec͏h: half life 3 today
+[06:34:40] znxtech: Despairge
+[06:34:43] znxtech: =rfind -s half life
+[06:34:45] kamychine: 2026-12-10:[17:00:49] znx͏tec͏h: 30? like 3? like half life 3???
+[06:34:53] znxtech: =rfind -s half life
+[06:34:55] kamychine: 2026-01-05:[10:53:24] znx͏tec͏h: >pasta search half life
+[06:34:58] znxtech: peepoLeave
+[06:36:58] mstr3: @homies do NOT look at the number of trending emotes on the 7tv website
+[06:47:52] kamythol: =rmsg -s
+[06:47:58] kamychine: [2025-12-18 06:11:34] kam͏yth͏ol: WW bt
+[06:48:08] kamythol: =rmsg  -s
+[06:48:12] kamychine: [2023-11-29 20:07:51] kam͏yth͏ol: only 6 years away
+[06:48:37] kamythol: slow as f8uck api imj changning thatshit
+[07:11:58] znxtech: roblox rce cool
+[07:22:18] znxtech: !afk
+[07:22:19] sheppsubot: @ZnxTech Your afk has been set.
+[07:22:50] aasd2gfn: osu! But every miss makes my black dragon vibration exclusive edition 3.0 activate inside my ass
+[07:22:52] aasd2gfn: Ok sorry
+[07:22:54] aasd2gfn: Ill refrain
+[08:27:44] getchanned: good morning
+[08:27:44] sheppsubot: @getChanned Your afk has been removed. (Afk for 19 hours 42 minutes)
+[09:00:02] florin1246: gm chan catKISS
+[09:40:13] getchanned: gm florin catKISS
+[10:06:06] tapling: @aasd2gfn hot
+[10:31:17] oathkeepers: i would play a stream map
+[10:31:18] oathkeepers: easy
+[11:40:25] tapling: !scramble
+[11:40:25] sheppsubot: Unscramble this word: llib
+[11:40:28] tapling: bill
+[11:40:28] sheppsubot: @tapLing You got it right! bill was the word. Drake You've won 32 Becky Bucks!
+[11:40:34] tapling: !scramble
+[11:40:34] sheppsubot: Unscramble this word: dohmet
+[11:40:44] tapling: method
+[11:40:44] sheppsubot: @tapLing You got it right! method was the word. Drake You've won 30 Becky Bucks!
+[11:40:53] tapling: !scramble
+[11:40:53] sheppsubot: Unscramble this word: proectt
+[11:40:59] tapling: protect
+[11:40:59] sheppsubot: @tapLing You got it right! protect was the word. Drake You've won 35 Becky Bucks!
+[11:55:04] getchanned: TOUCH ME
+[11:55:06] getchanned: ICE CREAM
+[12:10:13] inbqq: this is so fucking depressing i have more god apples than normal gaps because i tookm FOURTY SIX FUCKING KEYS to get ONE heavy core
+[12:15:09] tapling: reset
+[12:16:36] getchanned: !rs
+[12:16:38] sheppsubot: Recent score for Channed: ETIA. - Claiomh Solais [Eternal] +CL (Zare, 6.35*) 98.25% 790/793 | (592/16/0/0) | 331.06pp | 13 seconds ago
+[12:16:41] getchanned: waga
+[12:16:56] inbqq: @tapling can't reset not my server
+[12:17:11] inbqq: but these 2 idiots has just been standing at spawn doing nothing for like 3 hours while i was doing shit
+[12:17:20] inbqq: couldn't even transport villagers to a hall
+[12:17:38] inbqq: i hate people who brag their knowledge about the game but can't do shit
+[12:34:27] getchanned: !rs
+[12:34:28] sheppsubot: Recent score for Channed: Streetlight Manifesto - Everything Went Numb [Extreme] +CL (pishifat, 6.35*) 94.89% 180/976 | (590/32/0/11) | 122.79pp (290.02 for 96.63% FC) | 14 seconds ago
+[12:34:30] getchanned: waga
+[12:57:26] oathkeepers: !
+[12:57:27] oathkeepers: !c
+[12:57:27] sheppsubot: Scores for Oathkeepers on Streetlight Manifesto - Everything Went Numb [Extreme] (pishifat): 1️⃣ +HRCL 95.58% 384/976 | (592/39/0/2) | 243.19pp | 2 years 10 months ago2️⃣ +CL 94.89% 197/976 | (592/26/0/15) | 119.85pp | 3 years 11 months ago
+[12:57:48] oathkeepers: !s hr
+[12:57:48] sheppsubot: @Oathkeepers Streetlight Manifesto - Everything Went Numb [Extreme] HR: 100% - 476.46 | 99% - 427.46 | 98% - 389.38 | 97% - 360.83 | 96% - 338.69 | 95% - 320.98
+[12:58:01] oathkeepers: gg
+[13:05:21] bbandi8: btmcLurk
+[13:10:05] frumpy4: !c
+[13:10:08] sheppsubot: Scores for frumpy4 on Streetlight Manifesto - Everything Went Numb [Extreme] (pishifat): 1️⃣ +CL 94.26% 269/976 | (583/41/0/9) | 135.02pp | 4 years 4 months ago
+[13:56:09] sheppsubot: @znxtech DinkDonk Reminder! nnys badge
+[14:10:47] getchanned: !afk mphfff
+[14:10:48] sheppsubot: @getChanned Your afk has been set.
+[14:21:05] frumpy4: bwuh
+[14:43:34] florin1246: @getchanned bro is getting stuffed
+[14:43:34] sheppsubot: @Florin1246 getchanned is afk (32 minutes 48 seconds ago): mphfff
+[14:56:46] disconnected
+[14:56:46] Server connection timed out, reconnecting
+[14:56:55] connected
+[14:56:56] joined channel
+[15:10:52] akavarazy: !skin
+[15:10:53] streamelements: @akavarazy Current skin: FREEDOM DiVE REiMAGINED: https://osu.ppy.sh/community/forums/topics/2019099 | Skin Archive: https://skins.btmc.live
+[15:13:11] tapling: !scramble
+[15:13:11] sheppsubot: Unscramble this word: ahwt
+[15:13:13] tapling: what
+[15:13:13] sheppsubot: @tapLing You got it right! what was the word. Drake You've won 24 Becky Bucks!
+[15:13:17] tapling: !scramble
+[15:13:17] sheppsubot: Unscramble this word: noanlniratite
+[15:13:24] tapling: international
+[15:13:24] sheppsubot: @tapLing You got it right! international was the word. Drake You've won 91 Becky Bucks!
+[15:13:27] tapling: !scramble
+[15:13:28] sheppsubot: Unscramble this word: elifd
+[15:13:39] tapling: delif
+[15:13:43] tapling: lifed
+[15:13:46] tapling: filed
+[15:14:08] tapling: fledi
+[15:14:14] tapling: flied
+[15:14:23] tapling: defil
+[15:14:26] streamelements: Follow me on Twitter! https://twitter.com/btmclive
+[15:14:55] tapling: !hint
+[15:14:56] sheppsubot: Here's a hint (word): f????
+[15:15:03] tapling: !hint ͏
+[15:15:03] sheppsubot: Here's a hint (word): fi???
+[15:15:08] tapling: filed
+[15:15:10] tapling: fidel
+[15:15:12] tapling: field
+[15:15:12] sheppsubot: @tapLing You got it right! field was the word. Drake You've won 15 Becky Bucks!
+[15:15:15] tapling: right
+[17:05:47] florin1246: im so booooored
+[17:05:58] florin1246: this shift feels so loooong
+[17:18:23] fybakaa: ShadyCat
+[17:40:59] florin1246: AAAAUUUUUUUGH
+[17:41:08] florin1246: @Fybakaa catKISS
+[17:42:16] fybakaa: @Florin1246 catKISS
+[17:42:59] kamythol: augh
+[17:51:00] kamythol: >pasta random
+[17:51:22] kamythol: =rmsg Pogpegabot
+[17:51:28] kamychine: [2023-05-06 13:39:45] pog͏peg͏abo͏t: Pogpega Chatting In professional terminology this case is referred to so called 'Somatic Delusions' where affected individual typically complains of infestation deformity or ugliness of body parts...
+[18:03:10] kamythol: =rmsg Pogpegabot
+[18:03:16] kamychine: [2023-06-26 19:51:57] pog͏peg͏abo͏t: Pogpega diforsx: any 3 digits?
+[18:21:56] kamythol: =rmsg Pogpegabot
+[18:22:02] kamychine: [2023-04-16 22:34:07] pog͏peg͏abo͏t: Pogpega Papa Murphy's is a take-and-bake pizza company based in Vancouver, Washington. It began in 1995 as the merger of two local take-and-bake pizza companies: Papa Aldo's Pizza and Murphy's Pizza. The company and its franchisees operate more than 1,300 outlets in the United States, Canada and the United Arab Emirates.
+[18:35:17] kamythol: =rfind -s
+[18:35:19] kamychine: 2025-05-01:[02:27:01] kam͏yth͏ol: yo
+[18:35:39] kamythol: febrg
+[18:53:52] fybakaa: =rfind -s
+[18:53:55] kamychine: 2024-10-09:[15:47:34] fyb͏aka͏a: Chatting
+[18:54:14] fybakaa: =rfind  -s
+[18:54:17] kamychine: 2023-07-07:[14:10:24] fyb͏aka͏a: o7
+[18:54:49] frumpy4: @kamychine Tasty
+[18:55:06] frumpy4: =rmsg Pogpegabot
+[18:55:12] kamychine: [2023-01-01 21:16:19] pog͏peg͏abo͏t: Pogpega @5͏our͏Pls You pulled on these nuts lmao gottem Chatting
+[18:57:54] kamythol: =rmsg -s
+[18:58:01] kamychine: [2025-07-16 22:15:24] kam͏yth͏ol: ogx Deadass
+[18:59:00] znxtech: https://youtu.be/dXMw4_hcWpQ
+[18:59:00] sheppsubot: @ZnxTech Your afk has been removed. (Afk for 11 hours 36 minutes)
+[18:59:00] znxtech: gm
+[18:59:07] kamythol: just clicked on it
+[18:59:22] fybakaa: gm @ZnxTech catKISS !!
+[18:59:31] znxtech: gm @Fybakaa catKISS !!
+[19:05:06] oathkeepers: lost a mapping sub geeg
+[19:26:57] florin1246: !downtime
+[19:26:58] fossabot: 11 days, 20 hours and 57 minutes
+[19:27:24] florin1246: 2 week Christmas vacation
+[19:30:04] fybakaa: will be a month cuz of new year
+[19:30:16] fybakaa: unless.. Clueless
+[19:52:25] znxtech: !remind 2h
+[19:52:27] sheppsubot: @ZnxTech Set reminder to occur in 2 hours 0 minutes YIPPEE
+[20:01:38] kamythol: =rfind -s
+[20:01:41] kamychine: 2024-12-15:[15:51:52] kam͏yth͏ol: 😃 😃 😃
+[20:01:57] znxtech: =rfind -s
+[20:02:00] kamychine: 2026-07-10:[14:55:41] znx͏tec͏h: Clue 900pp
+[20:02:27] kamythol: =rfind  -s
+[20:02:31] kamychine: 2024-06-07:[17:13:48] kam͏yth͏ol: yeah
+[20:02:35] fybakaa: =rfind -s
+[20:02:37] kamychine: 2026-04-25:[13:55:46] fyb͏aka͏a: DTMC
+[20:04:35] reader_2k: Bro wtf happened to ed? Did he die or something?
+[20:05:05] kamythol: yes he got hunted down by the person who gave him 10 years of supporter
+[20:05:20] frumpy4: last stream was his funeral check the vod
+[21:43:32] kamythol: =rfind -s
+[21:43:35] kamychine: 2025-02-09:[00:05:32] kam͏yth͏ol: short ass link
+[21:44:22] kamythol: what moon runes do i need to find the longest link i've sent
+[21:44:35] fybakaa: =rfind  -s
+[21:44:40] kamychine: 2026-04-26:[17:46:48] fyb͏aka͏a: yo @A͏she͏sOf͏AFa͏lle͏n widewawa !
+[21:47:14] frumpy4: =ucount -s http://\S{50,}
+[21:47:15] frumpy4 has been timed out for 1s.
+[21:47:20] kamythol: c
+[21:47:24] frumpy4: thats a link i guess
+[21:49:13] frumpy4: =ucount -s
+[21:50:03] frumpy4: =find -c https://
+[21:50:41] kamythol: i took down my own internet
+[21:50:46] kamythol: =ping
+[21:50:46] kamychine: pong
+[21:51:56] frumpy4: =ucount -s http\S{50,}
+[21:51:58] kamychine: 28
+[21:52:05] frumpy4: =ucount -s http\S{60,}
+[21:52:07] kamychine: 18
+[21:52:16] frumpy4: =ucount -s http\S{70,}
+[21:52:19] kamychine: 11
+[21:52:21] frumpy4: wtf
+[21:52:25] sheppsubot: @znxtech DinkDonk Reminder!
+[21:52:32] frumpy4: =ucount -s http\S{100,}
+[21:52:34] kamychine: 3
+[21:52:45] frumpy4: =ucount -s http\S{120,}
+[21:52:47] kamychine: 0
+[21:52:51] frumpy4: =ucount -s http\S{110,}
+[21:52:51] kamythol: =rfind -s http\S{100,}
+[21:52:53] kamychine: 2
+[21:52:54] kamychine: 2024-09-07:[18:24:10] kam͏yth͏ol: https://redlib.catsarch.com/r/unixporn/comments/1fal4er/kde_i_like_something_fancy/llu7mhr/?context=3#llu7mhr
+[21:53:02] frumpy4: =ucount -s http\S{115,}
+[21:53:05] kamychine: 0
+[21:53:08] frumpy4: =ucount -s http\S{112,}
+[21:53:10] kamychine: 1
+[21:53:15] frumpy4: =rfind -s http\S{112,}
+[21:53:17] kamychine: 2026-01-15:[02:03:07] fru͏mpy͏4: curl https://raw.githubusercontent.com/Serilum-Hytale/Disabled-Durability/refs/heads/early-access/src/main/java/com/natamus/disableddurability/ModMain.java
+[21:53:20] kamythol: =ucount -s http\S{100,}
+[21:53:22] kamychine: 107
+[21:53:28] kamythol: wow
+[21:53:32] kamythol: =ucount -s http\S{200,}
+[21:53:34] kamychine: 5
+[21:53:38] kamythol: =rfind -s http\S{200,}
+[21:53:40] kamychine: 2024-08-27:[14:31:51] kam͏yth͏ol: https://media.discordapp.net/attachments/1167186713584611360/1173898905868582932/FB2FCA57-C98D-4EEA-8DDC-EEC6C2F945CD.jpg?ex=66cf854d&is=66ce33cd&hm=92d1a94527e10f59d5efdcb2d2826db85b1bc9b652cd4d8ed997bf2a5a6db3c0&
+[21:53:44] kamythol: of course
+[21:53:59] kamythol: =find -a http\S{300,}
+[21:54:05] kamychine: https://bin.bloat.cat/?d27987c8ac6385d4#2y7ymPzGkPse1b3sTSTDenf2Qtwnw1EW8nLGrxUpxumy
+[21:54:14] disconnected
+[21:54:17] joined channel
+[21:54:32] frumpy4: its all tracking
+[21:55:08] kamythol: least bloated links
+[21:56:32] frumpy4: =rfind -s image/png
+[21:56:34] kamychine: 2026-01-18:[21:23:29] fru͏mpy͏4: data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYBAMAAAASWSDLAAAAJFBMVEUjFQo9LSBTQShQQzVaQDZzW1NzXUmMbl2LcmykjHq8p6Hiyb79/KvHAAAA50lEQVQY0y3OsU7DQAwGYEd9gZzSk1jbSmEuIGZATXmBHBwjGcwMqs7KiMSRa3dC/AZV+gbk5fCl+Sd/si39kLOrlucg5PyLcVpdLXMBu7VSq2tJxPcCVDahWwNAkp3xk8IkwRfcKNGEzJai2YhPHfy93I141yGU6YQPbaysktvYYFcYu99BggiX3Npg2S0iHrkzwZJ7mBuELXNpA7lKPyEULE8NuTuNI3zxTC7dCnSEbNSIN+5sQ7RBrEDN98EbQ0T4Kp1egt8YqrmNBQ+dLyzVp78W4KI/emOb+jQMMDv0xyDph2H4B9tmXYU6L2dwAAAA
+[21:56:42] kamythol: hood classic
+[21:57:00] kamythol: =count data:image
+[21:57:02] kamychine: Found 46 messages.
+[22:03:28] fybakaa: =rfind -s
+[22:03:31] kamychine: 2026-03-22:[03:00:15] fyb͏aka͏a: gm @Z͏nxT͏ech catKISS
+[23:13:59] znxtech: @kamychine gm catKISS
+[23:16:14] disconnected
+[23:16:16] joined channel
+[23:20:36] disconnected
+[23:20:39] joined channel
+[23:24:14] disconnected
+[23:24:17] joined channel
+[23:56:27] disconnected
+[23:56:27] Server connection timed out, reconnecting
+[23:56:33] connected
+[23:56:34] joined channel

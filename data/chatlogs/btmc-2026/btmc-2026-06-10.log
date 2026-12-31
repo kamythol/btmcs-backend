@@ -1,0 +1,3050 @@
+# Start logging at 2026-06-10 00:02:32 PDT
+[00:02:32] b_rekk: cannot even begin to imagine how much was lost on ed's end
+[00:05:05] druah: think only the discord server really was lost lole
+[00:05:14] druah: even then they might be able to get it back with the right connections
+[00:05:22] znxtech: mhm
+[00:05:22] druah: as discord probably has failsafes in place for things like this, maybe
+[00:05:30] druah: for partnered/big servers
+[00:05:32] tapling: @druah Clueless
+[00:05:35] kamythol: supposedly
+[00:05:36] notactuallyajames: I have some of the files, but it looks like attacker erased themselves
+[00:05:37] encryption217: do we have any details on what is saved at least?
+[00:05:38] druah: hey connections mean everything
+[00:05:43] b_rekk: im pretty sure his friends list was wiped
+[00:05:48] druah: prob a discord staff somewhere there
+[00:05:49] kamythol: @notactuallyajames damn
+[00:05:54] encryption217: he left alot of servers
+[00:06:01] druah: @notactuallyajames wym
+[00:06:05] druah: files of what Hmm
+[00:06:14] znxtech: the .mrpack?
+[00:07:07] kamythol: mr. pack
+[00:07:13] anispwyn: Oh we back
+[00:07:19] anispwyn: Finally
+[00:07:26] druah: tbh ed needed a reset of his discord friends list anyway Pffttt
+[00:07:35] kamythol: that's what i'm saying
+[00:07:38] druah: buddy was perpetually at the 1000 friends cap or whatever
+[00:07:44] anispwyn: The thing is that its too much effort for removing friendlist
+[00:07:45] kamythol: involuntary friends list cleanup
+[00:07:47] druah: call that a blessing in disguise
+[00:07:54] anispwyn: Imagine having to clean up your pc for discord friend list
+[00:08:42] b_rekk: why was he taking apart his pc
+[00:09:00] druah: if he was smart, he put a new ssd in to freshly install everything on there
+[00:09:10] druah: and then have the old one to retrieve files from later
+[00:09:21] b_rekk: ah hardware
+[00:09:31] notactuallyajames: we swapped ssds
+[00:09:31] plinkuq: btmcPat
+[00:09:35] druah: nice
+[00:09:45] frumpy4: he should pasteurize his pc
+[00:10:02] plinkuq: get him he has extra ssd's
+[00:10:04] anispwyn: Rip osu maps sadge
+[00:10:07] mstr3: kok
+[00:10:11] druah: nah he can get those back
+[00:10:23] druah: anything from old ssd he can just copy over Shrug
+[00:10:29] b_rekk: never trust a UAC
+[00:10:31] derpyfoxplayz: @Druah i wouldn't even risk plugging that shit back in ngl
+[00:11:01] anispwyn: Well it depends
+[00:11:04] druah: I think it's safe but maybe I'm just Clueless
+[00:11:09] znxtech: copying over some media with like a live linux env should be fine afaik
+[00:11:18] druah: you could play the schizo route and do what znx just said
+[00:11:26] hroldddpm: Which accounts were affected?
+[00:11:27] plinkuq: he has a macbook he can just use that
+[00:11:36] druah: I think installing windows on a fresh ssd and then just plugging in the old one and copying files in windows itself would be fine too
+[00:11:39] b_rekk: @hroldddpm nearly all i think
+[00:12:00] notactuallyajames: on a linux live env copying stuff rn lmao
+[00:12:04] b_rekk: not the twitter nor osu
+[00:12:05] znxtech: lol
+[00:12:33] derpyfoxplayz: at least once the important stuff is off the drive it can be wiped clean
+[00:13:01] derpyfoxplayz: yeah cause the hacker did everything manually
+[00:14:38] druah: @notactuallyajames what are you using btw, I didn't know there existed live distros that could read/write to NTFS
+[00:15:01] kamythol: couldn't you just download ntfs-3g on the live env
+[00:15:14] kamythol: and also isn't there a built in driver now
+[00:15:20] druah: oh is there
+[00:15:21] notactuallyajames: ntfs-3g has been around for forever
+[00:15:30] notactuallyajames: pretty much all live envs can mount ntfs
+[00:15:38] druah: NOTED
+[00:15:39] notactuallyajames: some distros can't write to ntfs, but reading is fine
+[00:15:55] b_rekk: NOTED
+[00:16:09] notactuallyajames: linux 7.1 includes in-kernel drivers for ntfs now as well
+[00:16:35] znxtech: oh damn veryPog
+[00:16:39] kamythol: ye
+[00:20:32] deltaleeds: Damn... How did the hack happen? Anyone know?
+[00:21:04] druah: "download this game I made plz" type shit
+[00:21:09] b_rekk: @deltaleeds imagine being a crewmate on the ship. red comes up to you, he's like: "yo dude can you try this thing that helps make cleaning the vents easier?" and you say yes. the thing you used to clean the vents actually was a tracker so red could follow you, then KILL you. because red was the imposter
+[00:21:36] deltaleeds: Ahhh gotcha... Damn, sorry to hear that
+[00:22:38] deltaleeds: Did it happen live?
+[00:22:56] deltaleeds: Either way, damn...
+[00:22:57] encryption217: yeah u can check the end of the vod i think
+[00:23:05] hroldddpm: ts a lot of work gl guys
+[00:23:17] hroldddpm: @encryption217 its on twitter as well
+[00:23:32] znxtech: please fucking dont 💔 https://znx.s-ul.eu/wHywG5Ap
+[00:23:38] tapling: @deltaleeds yeah
+[00:23:57] encryption217: it's on reddit too
+[00:25:07] matsuexia1: @znxtech i thought with the recent breakthrough on google ram is going down?
+[00:25:10] matsuexia1: wtf
+[00:25:32] znxtech: its basically flatlined for the past 4 months
+[00:25:38] znxtech: flatlining*
+[00:25:51] znxtech: nvm -ed was right
+[00:25:55] znxtech: ZnxTypo
+[00:25:56] druah: @znxtech bro I just want 32gb ddr for my shit server
+[00:25:59] druah: ddr4*
+[00:29:42] b_rekk: "my name is mehmed ali"
+[00:31:22] druah: they have their names and faces already
+[00:31:25] druah: SpeedLaugh
+[00:32:13] znxtech: negative opsec
+[00:32:29] anispwyn: Imagine having servers
+[00:32:33] anispwyn: Couldn't be me
+[00:33:35] druah: it's a "server" in the sense of how an a usb cable with a microcontroller in it that can play doom is technically a computer
+[00:34:23] druah: Chatting
+[00:51:02] plinkuq: Chatting
+[00:54:36] brew728: is the jobathon cooked
+[00:59:56] sgtpepega: TL;DR: Ed got hacked. All access is currently restored, we're actively working on damage control. All revelant information can be found on the discord server: https://discord.gg/btmc
+[01:00:21] gaqius: good luck o7
+[01:00:24] anispwyn: WW pin
+[01:01:58] hroldddpm: i got unable to accept invite on the dc server koiCry
+[01:02:08] sgtpepega: what's ur nickname
+[01:02:24] hroldddpm: hroldddp
+[01:02:59] sgtpepega: you were banned for spam account
+[01:03:10] hroldddpm: yeah, my dc was hacked before but I recovered it
+[01:03:24] sgtpepega: not gonna remove the ban due to security
+[01:03:31] hroldddpm: yes
+[01:03:32] sgtpepega: gotta understand big man
+[01:03:47] hroldddpm: <3
+[01:29:59] cathary_: btmcB
+[01:30:23] aleph228: WW mods
+[01:30:36] valdehuy: anyone here?
+[01:31:19] kamythol: no
+[01:31:23] hroldddpm: lol
+[01:42:16] frumpy4: btmcZzz
+[01:51:56] bbandi8: btmcZzz
+[01:54:17] oathkeepers: seems like you cant say who goonin rn
+[01:54:19] oathkeepers: mhm
+[02:05:46] atsukowuu: uuh
+[02:06:33] gaqius: Hope the staff is getting some rest after the biggest fires are put out rooC
+[02:09:06] notactuallyajames: someone better send me 2 shawarmas and a coke after this
+[02:12:05] inbqq: wait how did ed get hacked
+[02:12:15] kamythol: ratted minecraft mod
+[02:12:17] znxtech: ratted mc modpack
+[02:12:28] inbqq: ah the classic
+[02:12:42] inbqq: brings back 2012-13 memories
+[02:12:47] gaqius: @notactuallyajames wish there were any ways I could help out but figgure that onboarding would create more problems than it would solve
+[02:13:11] inbqq: that sucks tho
+[02:13:13] inbqq: o7
+[02:13:34] kamythol: very annoying
+[02:19:26] freddiiieeee: @notactuallyajames not a sprite? >:
+[02:20:12] notactuallyajames: whatever the meme was, idrm
+[02:21:40] prodchay: 💀
+[02:33:32] mstr3: sooo what's everyone up to aga
+[02:33:41] fybakaa: ShadyCat
+[02:34:00] ilsiot: Hello
+[02:34:25] znxtech: waga
+[02:34:25] claire_deluneee: @mstr3 Clueless
+[02:34:49] mstr3: waga
+[02:34:53] mstr3: wagachungus
+[02:34:58] mstr3: wtf no wagachungus
+[02:38:20] fybakaa: @ZnxTech catKISS
+[02:38:24] fybakaa: Tasty @MSTR3 ding
+[02:38:25] znxtech: @fybakaa catKISS
+[02:38:32] mstr3: Tasty @Fybakaa ding
+[02:38:46] righteous_spoon: is stream gonna start again today or probably not
+[02:38:53] righteous_spoon: also Hello chat
+[02:39:03] znxtech: Shrug prob not
+[02:43:32] claire_deluneee: @righteous_spoon depends
+[02:53:02] taiyouh: chat
+[02:53:12] taiyouh: how much ed is cooked
+[02:53:30] pillos__: @taiyouh he is ok rn
+[02:53:45] taiyouh: ok nice
+[02:57:55] claire_deluneee: !time
+[02:57:59] claire_deluneee: w
+[02:58:34] anonymoosee: sukivtLurk
+[03:07:50] glitgud: so uhhh what the situation with ed rn?
+[03:08:06] taiyouh: i think they got it all under control
+[03:08:08] kamythol: seems like most of his stuff is recovered
+[03:08:24] glitgud: oh damn that was fast
+[03:09:04] kamythol: btmc team working overtime
+[03:21:15] bomb_c4: i hope everything goes well for them
+[03:21:47] aelthorn: well that's an interesting situation to come back to after leaving to shop
+[03:22:28] aelthorn: write-up on the decomp maybe? aga
+[03:23:49] glitgud: would be cool to see this stuff decomped and deobfuscated tbf
+[03:24:09] glitgud: I'm like 80% sure it was ai generated by some ai like claude
+[03:26:19] oathkeepers: video incoming
+[03:26:21] oathkeepers: "I got hacked. . .
+[03:26:43] glitgud: ... and then the shit's got real"
+[03:27:21] aelthorn: ai nowadays (imo) puts into play the reason people begin going schizo with security with it just creating 0-days and cve 10s
+[03:27:37] aelthorn: in the span of 1 year ago too
+[03:34:57] darkdylandev: good thing they got it all under control this fast, hopefully the damage isn't too big
+[03:42:53] soword: btmcDed
+[03:43:30] anonymoosee: btmcDed
+[03:44:18] candleteacats: bro what a day
+[03:45:01] glitgud: it was funny how at the start of this we thought it was scripted
+[03:45:31] glitgud: "nice one ed" while he's shitting himself knowing how fucked he is
+[03:46:09] dashinzz: Deadge
+[03:53:23] darkdylandev: Deadge
+[03:55:46] disconnected
+[03:55:46] Server connection timed out, reconnecting
+[03:55:50] connected
+[03:55:50] joined channel
+[03:56:13] nekomegang: Despairge gm chat
+[03:56:34] soword: Deadge
+[04:07:43] acxxdx: !time
+[04:11:58] souperyosh23: hello, how is the hack situation going
+[04:12:21] itsirfan05: Despairge
+[04:12:33] inbqq: itsinbfan05
+[04:12:41] itsirfan05: barbecue catKISS
+[04:12:47] kamythol: seems like they got it under control
+[04:13:25] itsirfan05: "operation doomsday"
+[04:13:38] mezohh_: !jobathon
+[04:14:44] inbqq: @itsirfan05 catKISS
+[04:14:45] itsirfan05: omg even streamelements got killed
+[04:15:03] itsirfan05: !iq
+[04:15:09] itsirfan05: !chat
+[04:15:14] glitgud: yeah it's gone
+[04:15:43] itsirfan05: damn ggs
+[04:15:46] znxtech: @streamelements
+[04:15:58] inbqq: poor ed
+[04:16:00] darkdylandev: !streamer
+[04:16:07] notactuallyajames: wait if se is dead is my bot still running
+[04:16:08] inbqq: !royal
+[04:16:09] notactuallyajames: !regex
+[04:16:14] notactuallyajames: damn it's dead too
+[04:16:17] inbqq: !scramble
+[04:16:17] sheppsubot: Unscramble this word: evrir
+[04:16:24] inbqq: Drake shepp bot still up
+[04:16:25] kamythol: >pasta random
+[04:16:25] pogpegabot: Pogpega Tasty unscramble this word: tigtnhac
+[04:16:34] kamythol: Chatting
+[04:16:36] notactuallyajames: !stopsign
+[04:16:37] bigtimemassivecash: what oh my god 😱
+[04:16:37] bigtimemassivecash: it’s a stop sign 🛑
+[04:16:37] bigtimemassivecash: finding Nemo 🐠
+[04:16:37] bigtimemassivecash: gold fish 🐡
+[04:16:37] bigtimemassivecash: dory 🐟
+[04:16:37] bigtimemassivecash: NATIONAL GEOGRAPHIC 🟨
+[04:16:38] bigtimemassivecash: GODDAMMIT
+[04:16:45] notactuallyajames: ok just had to disable SE
+[04:16:58] inbqq: river
+[04:16:58] sheppsubot: @inbqq You got it right! river was the word. Drake You've won 50 Becky Bucks!
+[04:17:00] inbqq: Drake
+[04:17:03] sheataru: Wokege what happened
+[04:17:30] glitgud: you missed all of it
+[04:17:57] itsirfan05: $tasty
+[04:17:57] kamythol: bro missed EVERYTHING
+[04:17:58] znxmech: Tasty
+[04:18:04] sheataru: HUH
+[04:18:06] itsirfan05: znx bot works that's all that matters
+[04:18:17] znxtech: did we disable SE intentinally or is it just an issue with SE
+[04:18:32] znxtech: cuz its showing up as active fopr me
+[04:18:35] glitgud: @sheataru tl;dr: ed got hacked, the discord server is gone, but it seems it's already been under control
+[04:18:44] sheataru: FeelsBadMan
+[04:19:02] glitgud: what i mean is that most of the stuff is already fixed
+[04:19:20] itsirfan05: cereal2 wtf there is an among us tv series?
+[04:19:25] znxtech: yeah from what ik everything but the dc server is basically back
+[04:19:26] sheataru: thats good peepoHappy
+[04:19:32] znxtech: Okay
+[04:20:06] inbqq: u think there's any chance to get discord back
+[04:20:13] inbqq: like
+[04:20:15] notactuallyajames: afaik an email was sent to discord asking whether it'd be possible to restore the server back to a day ago
+[04:20:25] notactuallyajames: apparently some people have had luck getting that done
+[04:20:37] inbqq: oh so it can happen
+[04:20:46] inbqq: i'd think discord wouldn't give a fuck
+[04:20:53] itsirfan05: i mean ed should be able to since discord partner
+[04:20:56] notactuallyajames: ed is a discord partner after all
+[04:21:10] inbqq: truee
+[04:21:14] kamythol: yeah
+[04:21:34] znxtech: surely they care
+[04:21:38] inbqq: i hope they fix it
+[04:21:47] inbqq: it'd be super depressing if not
+[04:22:01] notactuallyajames: hey what if we moved everything to forums again
+[04:22:44] inbqq: im not old enough for forums
+[04:24:59] taiyouh: yeah i told utibe,, probably they forwarded to deadrote etc.
+[04:25:03] taiyouh: utiba*
+[04:25:23] taiyouh: i had similar stuff happen in the past where discord restored couple day old versions of the server
+[04:25:49] taiyouh: idk if they do it still doe, also US and EU rules are different bla bla
+[04:25:57] taiyouh: the fucking emote lmao
+[04:27:23] baswollenberg: @taiyouh ya they still do that
+[04:27:39] taiyouh: rare discord WW
+[04:28:02] itsirfan05: can we all move to skype
+[04:28:12] itsirfan05: oh wait shit
+[04:28:16] itsirfan05: i forgot that doesn't exist anymore
+[04:28:16] baswollenberg: who's gonna tell him...
+[04:28:22] baswollenberg: ya
+[04:28:33] itsirfan05: microsoft teams PepeLaugh TeaTime
+[04:28:49] inbqq: ed live on zoom
+[04:28:55] taiyouh: type shit
+[04:28:56] inbqq: 1000 people meeting
+[04:30:23] itsirfan05: god i haven't heard zoom in ages
+[04:30:27] kamythol: @BTMC go live
+[04:30:28] kamythol: on zoom
+[04:30:31] taiyouh: https://cdn.discordapp.com/attachments/1013892135298273431/1514230223221162244/image.png?ex=6a2a9c4a&is=6a294aca&hm=9accf596e214007ec94fc5ed0e48fc9f1b7fc8a68be72b576072b161da91da6d& rip wallet type shit
+[04:30:31] soword: btmcPain
+[04:32:59] soword: EvilJAM
+[04:33:06] inbqq: soword
+[04:33:09] inbqq: meow
+[04:33:14] soword: meow
+[04:33:19] taiyouh: meow
+[04:34:00] inbqq: wait i just realized
+[04:34:12] inbqq: u can't use ed's sub emotes in discord now xd
+[04:34:49] soword: waiting for my raid5 to finish it's recovery as it nearly died on me as I tried to migrate it to my new server lol
+[04:35:10] soword: @inbqq Ye most likely the twitch discord connect got nuked too
+[04:37:23] darkdylandev: waga
+[04:40:59] itsirfan05: fixed in lazer
+[04:45:08] chikusai: Where's the "information" in the discord. There's just a VC with like 30 people, 90% of them being muted
+[04:45:21] brew728: ed will probably need to factory reset hit pc
+[04:45:23] brew728: his*
+[04:45:41] kamythol: he already switched ssds
+[04:46:19] brew728: hopefully his server is fine
+[04:46:26] brew728: because it will be real bad if that was corrupted
+[04:46:47] chikusai: Can anyone in the discord server see the "relevant information" the pinned message says is there because i just see a vc
+[04:46:54] brew728: i got hacked a similar way a month ago too had to wipe everything
+[04:47:12] notactuallyajames: which server are we talking about?
+[04:47:31] brew728: the physicical server
+[04:47:37] notactuallyajames: if you mean the storage server in his garage then that one's fine
+[04:47:37] brew728: in his room
+[04:47:45] notactuallyajames: the malware was very rudimentary
+[04:47:51] brew728: ok good
+[04:48:13] notactuallyajames: and the server's backed up anyway
+[04:48:40] chikusai: @chikusai ?????
+[04:48:51] brew728: funnily enough i got hacked the same way and the hacker started messing with my discord
+[04:48:57] brew728: and now im banned from the btmc discord lol
+[04:49:15] caviaer: morning
+[04:49:21] caviaer: is things still going on?
+[04:49:26] brew728: yeah
+[04:49:34] notactuallyajames: pretty sure everyone is asleep
+[04:49:55] znxtech: fire is out house still burnt type shit
+[04:50:00] notactuallyajames: lmao
+[04:50:02] notactuallyajames: yes
+[04:50:58] caviaer: you guys managed to secure anything or still working on that. \
+[04:52:16] brew728: bro when i got hacked i made sure to change everything and reset my pc but i forgot to change the password to some random alt microsoft account and the hacker moved my copy of hytale to his account
+[04:52:27] brew728: thats literally all they did
+[04:52:33] notactuallyajames: om
+[04:54:05] soword: om
+[04:54:09] sharan120: yo
+[04:54:26] itsirfan05: ay hytale is expensive tho
+[04:54:41] brew728: its fine i think hytale is dead anyway
+[04:54:45] caviaer: when everything was happening i was just finished  making a custom stat track for my osu  then i saw eds stream ended om om and he got hacked and was like shiittt
+[04:54:55] caviaer: oh yea i have no heard about hytrale in a while
+[04:54:57] brew728: i didnt like hytale when i played it
+[04:55:05] itsirfan05: i still haven't tried it
+[04:55:24] kamythol: still haven't either
+[04:55:31] itsirfan05: it's like 30 aussie dollars
+[04:55:32] caviaer: i wont i dont think
+[04:55:57] itsirfan05: 30 kangaroos could get me a snag and a VB
+[04:56:03] brew728: its only worth playing once the game is polished
+[04:56:08] brew728: so never
+[04:56:12] caviaer: honestly i rather buy food with that 30 om om
+[04:56:53] itsirfan05: yeah a snag and a vb (a hotdog and a beer)
+[04:57:03] brew728: you could buy 6 months of supporter with that money
+[04:57:38] caviaer: if you want anything like minecraft to make it harder but not minecraft i would just go with vintage story
+[04:59:16] brew728: @caviaer vintagestory is wiki aids
+[05:00:10] caviaer: true LUL but it is an option if you into more hardcore survival
+[05:00:40] caviaer: personally i bought and only played it for like 150 hours it was painful but eh i liked it
+[05:05:58] brew728: i feel like i would lose my hair if i play it
+[05:13:56] soword: meow
+[05:15:41] taiyouh: meow ͏
+[05:16:53] luuveggo: i just watced the clip
+[05:16:57] luuveggo: scary shit
+[05:17:00] taiyouh: indeed
+[05:18:31] cityyyno: @luuveggo which
+[05:19:28] tsumepog: what did btmc do
+[05:20:29] 1e16: meow ͏
+[05:22:03] cityyyno: nvm i saw the clip too wtf monkaS
+[05:23:48] 1e16: @tsumepog i think he downloaded a modpack with a malicious mod
+[05:24:25] hroldddpm: sh scary af
+[05:29:51] aasd2gfn: Ye
+[05:30:00] aasd2gfn: Modpack with malicious mod
+[05:30:12] znxtech: https://youtu.be/5_awZ83h7BI
+[05:30:47] aelthorn: creator of malware https://i.nuuls.com/VjFxJ.png
+[05:31:14] uycactus: !roll 1000
+[05:31:14] fossabot: @uycactus You rolled 387
+[05:31:20] uycactus: !pull
+[05:31:20] sheppsubot: @UYcactus You pulled Black Tassel . 😔⭐⭐⭐ Rolls in: 53
+[05:36:01] jinpots_osu: !pull
+[05:36:01] sheppsubot: @jinpots_osu You pulled Ferrous Shadow . 😔⭐⭐⭐ Rolls in: 4
+[05:36:17] hroldddpm: !pull
+[05:36:17] sheppsubot: @hroldddpm You pulled Raven Bow . 😔⭐⭐⭐ Rolls in: 1
+[05:36:46] mstr3: !rs btmc
+[05:36:46] sheppsubot: Recent score for BTMC: (Failed 1%) Tech N9ne - Worldwide Choppers [Gangsta] (Blue Dragon, 6.86*) 41.03% 3/2254 | (5/1/0/6) | 178.13pp (486.6 for 99.96% FC) | 16 hours 58 minutes ago
+[05:41:45] cityyyno: @aasd2gfn do u know what modpack so I know what not to downlaod 😭
+[05:41:55] tapling: individually shared
+[05:42:02] reely3: was the jobathon that hard
+[05:42:10] cityyyno: @tapling wym
+[05:42:13] kamythol: yeah
+[05:42:17] tapling: like it was shared in a zip file through discord
+[05:42:18] cityyyno: like not publicly downloaded?
+[05:42:22] tapling: not downloaded form curseforge or anything
+[05:42:25] tapling: from
+[05:42:27] cityyyno: oh wow
+[05:42:32] cityyyno: that's fucked
+[05:42:37] cityyyno: so ts was personal
+[05:42:48] florin1246: huh hes offline
+[05:43:20] florin1246: !downtime
+[05:43:21] fossabot: 12 hours and 5 minutes
+[05:43:27] florin1246: !title
+[05:43:27] tapling: HACKERMANS
+[05:43:35] tapling: (he was hacked)
+[05:43:38] florin1246: !title ͏
+[05:44:21] znxtech: Chatting SE is broken (no idea why)
+[05:44:27] tapling: it was hacked Aware
+[05:44:51] znxtech: i think it was banned for a moment so maybe that fucked something but idk
+[05:45:04] tapling: it's still banned Aware
+[05:45:18] kamythol: 17:36:28 kamythol has been permanently banned.
+[05:45:25] kamythol: my record is not fucking CLEAN anymore
+[05:45:29] kamythol: fuck off
+[05:45:35] florin1246: wha
+[05:45:37] kamythol: CLEAn
+[05:45:39] florin1246: why
+[05:45:48] soword: I think StreamElements is connected to the Twitch account so it may need a relogin to work again after pw changes and so on
+[05:46:29] znxtech: i forgot about this https://znx.s-ul.eu/S4wDE52e
+[05:46:38] znxtech: (it a comment at myself)
+[05:46:54] relogado: !commands
+[05:46:55] nightbot: @Relogado -> The bot commands for this channel are available at https://nightbot.tv/t/btmc/commands
+[05:47:17] kamythol: i lost so many logs because i got banned..
+[05:50:38] relogado: !peripherals
+[05:51:03] kamythol: New PC: https://ri.nadeko.net/60quveR Old: Specs & Peripherals: https://rentry.org/btmcperipherals
+[05:51:08] kamythol: guess i'll be the fucking bot then
+[05:51:15] inbqq: @kamythol !royal
+[05:51:18] inbqq: elisWaiting
+[05:51:22] kamythol: battle
+[05:51:26] inbqq: wrong
+[05:51:27] inbqq: !royale
+[05:51:34] inbqq: !crepes
+[05:51:35] kamythol: clash
+[05:51:37] relogado: Oooo
+[05:51:44] inbqq: !isedlive
+[05:51:46] inbqq: !chat
+[05:51:47] kamythol: Widega CREPPIES? Widega CRAPPIES? Widega CREEPS? Widega CRAPS? Widega CRAPIES? Widega
+[05:51:55] kamythol: 15 minute delay
+[05:51:59] inbqq: dang
+[05:52:03] inbqq: !gamble all
+[05:52:05] kamythol: and then what 🗣️
+[05:52:06] inbqq: elisWaiting
+[05:52:06] maxvo_1: so uhh i heard he got hacked
+[05:53:01] righteous_spoon: fake news
+[05:53:03] righteous_spoon: publicity stunt
+[05:53:11] kamythol: all an arg
+[05:53:18] inbqq: it's not fake
+[05:53:22] inbqq: i was the one who hacked him Tomfoolery
+[05:53:36] kamythol: Damn
+[05:55:04] righteous_spoon: he's working with anthropic to use it as a way to promote their stock so they dont go under
+[05:55:57] aelthorn: https://i.nuuls.com/RDdmV.png
+[05:55:59] aelthorn: we're good to go
+[05:56:31] aelthorn: :tf:
+[05:57:21] notactuallyajames: make no mistakes
+[05:58:25] inbqq: opened osu first time in months, started playing a map, hand got tired in less than a minute of playing
+[05:58:29] aasd2gfn: U forgot to add another make no mistakes @aelthorn
+[05:58:35] aasd2gfn: Just to make sure
+[05:58:42] aelthorn: Too late Claude's already going
+[05:58:57] aasd2gfn: gg man
+[05:59:02] aasd2gfn: Its gonna make mistakes
+[05:59:17] aasd2gfn: But quite interesting the way it worked ngl mhm
+[05:59:33] aasd2gfn: Sending the payload when u join the server monkaHmm
+[06:03:28] aasd2gfn: Ok nvm am stupid
+[06:03:32] aasd2gfn: !vanish
+[06:03:36] aasd2gfn: Fucker
+[06:03:38] kamythol: L
+[06:04:07] aelthorn: nt
+[06:09:20] aasd2gfn: Forget this convo, make no mistakes.
+[06:09:28] aelthorn: "Found the malware. main.js is heavily obfuscated JS (obfuscator.io-style: generator dispatcher function*QJF5w4, with statements, hex-cased switch flattening). It starts right after the node binary. Let me pin the exact PAYLOAD_POSITION and validate it against multiple VFS entries before extracting." Essaying
+[06:10:18] aasd2gfn: Essaying
+[06:10:29] aasd2gfn: It made no mistakes
+[06:20:45] znxtech: im going to be so fucking rich, those villagers dont know whats coming https://znx.s-ul.eu/AIREB22H
+[06:26:45] aasd2gfn: Bro almost got AIREU at his link
+[06:27:10] aelthorn: https://i.nuuls.com/B6-N7.png um
+[06:27:50] aasd2gfn: It did make mistakes
+[06:29:45] aelthorn: maybe it'll figure out how to decode the string array
+[06:36:38] techmaster728: >pasta add Chatting something happpened in 06/09/2026
+[06:36:38] pogpegabot: Pogpega @techmaster728 Added copypasta to the library
+[06:36:40] aelthorn: https://i.nuuls.com/K0h25.png
+[06:40:31] aelthorn: ?? https://i.nuuls.com/5_TOm.png
+[06:44:24] gitz234: hey what is going on Right now why ed hacked
+[06:44:31] tapling: minecraft
+[06:44:36] aasd2gfn: Cause he clicked some funny file
+[06:46:36] str1d3: malicious program in a minecraft mod pack is generally accepted as the cause
+[06:47:46] defendium: do we know what modpack
+[06:47:56] tapling: something that was shared to him on discord
+[06:47:58] claire_deluneee: https://claire-deluneee.s-ul.eu/o7QSnxyW so close
+[06:48:09] tapling: like i said, its not smth hosted online on curseforge or whatever
+[06:48:44] str1d3: mhm
+[06:48:49] defendium: not trying to imply anything but shouldn't that be the first sign that "damn this shit kinda suspicious"
+[06:49:22] str1d3: it was through a friends account no? I would assume they were hacked first
+[06:49:27] tapling: they were
+[06:49:28] defendium: oh
+[06:49:47] tapling: it wasnt a random account Chatting
+[06:49:52] defendium: well that sucks
+[06:51:00] tapling: @defendium and i mean yeah, i guess?
+[06:53:52] kamythol: gn
+[06:54:17] 1e16: Chatting
+[06:56:09] realepicgamer810: its basically like modern day worm viruses
+[06:56:23] glitgud: yeah kinda like that
+[06:56:40] glitgud: well it's worm + social engineering to be exact
+[06:56:45] realepicgamer810: yeah
+[07:03:21] aasd2gfn: @defendium So he downloaded it cause it was supposedely for his friends birthday server thing
+[07:03:29] defendium: auh
+[07:03:31] glitgud: yeah
+[07:06:22] glitgud: it's funny though that I had an idea to host a gregtech server during next uncapped subathon and this happens
+[07:06:34] znxtech: peepoArrive gregtech?
+[07:06:48] glitgud: yeah, something like gtnh or nomifactory
+[07:06:59] glitgud: for choffline + friends though
+[07:07:47] glitgud: just to see how far can we go during the subathon
+[07:08:15] znxtech: tbh i thought of doing the same since i got my server but prob only 6 people would care
+[07:08:36] znxtech: 🔥 vesktop frozen again
+[07:08:48] claire_deluneee: https://claire-deluneee.s-ul.eu/9Vje9rA8 LMAOOOO ARE WE DEADASS
+[07:09:00] glitgud: bro
+[07:09:34] glitgud: what the fuck was claude doing
+[07:10:07] aelthorn: claude did it
+[07:10:31] aelthorn: https://i.nuuls.com/E6vDj.png
+[07:12:25] glitgud: @znxtech that's a good thing imo because I don't wanna make my server explode or have negative tps
+[07:12:49] znxtech: ig Shrug
+[07:16:25] oathkeepers: hi
+[07:18:25] saliomean: any news from ed? is everythig ok?
+[07:18:58] oathkeepers: !time
+[07:19:06] oathkeepers: gg
+[07:21:05] gitz234: !time
+[07:22:37] glitgud: @saliomean most of the stuff is fine, but the staff is still recovering the lost data
+[07:23:41] glitgud: if you know something about code, you can join the discord server vc to see the decompilation and deobfuscation process of the ai slop virus
+[07:23:42] deceitosu: @aelthorn hi chat. can you ask claude what the c2 server is / exfiltration method?
+[07:23:56] deceitosu: smells like stealer malware to me, though im curious what malware family
+[07:24:40] glitgud: seems to be a session tokens / credentials stealer
+[07:25:37] glitgud: + it's a worm as it spreads through discord messages
+[07:26:44] aelthorn: @deceitosu a webhook and it'll elevate via pwsh, then exfiltrates discord via the app asar checking for %appdata%\discord{ptb,canary,development}, taskkills a lot of common apps, looks for a lot of browsers and reads the sqlite stores to exfiltrate more shit, adds persistence, checks for wallets, then compressed via JSZIP and posted as multipart/form-data to a discord webhook which includes email, phone, mfa status, badges, and avatar
+[07:26:50] geoblinx: !pull
+[07:26:51] sheppsubot: @GeoBlinx You pulled Silvershower Heartstrings ! PogYou🌟🌟🌟🌟🌟 Rolls in: 76
+[07:26:55] geoblinx: YOOO
+[07:27:00] geoblinx: Pog
+[07:27:06] aelthorn: Pog
+[07:27:08] glitgud: soft pity pull tho
+[07:27:26] geoblinx: 5 star is still a 5 star LETSGO
+[07:28:13] glitgud: !pull
+[07:28:13] sheppsubot: @GlitGud You pulled Sharpshooter's Oath . 😔⭐⭐⭐ Rolls in: 32
+[07:28:17] deceitosu: @aelthorn thank you~!
+[07:30:26] geoblinx: Rip
+[07:30:36] geoblinx: Back to back?
+[07:30:45] geoblinx: !pull
+[07:30:45] sheppsubot: @GeoBlinx You pulled Harbinger of Dawn . 😔⭐⭐⭐ Rolls in: 1
+[07:31:23] wacombtablet: Ed got hacked???
+[07:31:25] wacombtablet: om
+[07:32:00] geoblinx: Yeah sadly
+[07:32:05] glitgud: yeah he got hacked via downloading a modpack from a hacked friend's discord dm
+[07:32:20] glitgud: it's mostly under control rn though
+[07:33:17] geoblinx: I've never heard malware or viruses being spread through minecraft modpacks
+[07:33:30] wacombtablet: Thats crazy
+[07:33:37] tapling: log4j be like
+[07:33:38] wacombtablet: L friend if it was intentional
+[07:33:41] geoblinx: I've heard some minecraft hack clients had viruses but never modpacks
+[07:33:52] geoblinx: It's crazy tbh
+[07:34:07] aasd2gfn: I mean
+[07:34:10] aasd2gfn: Its a jar file
+[07:34:14] aasd2gfn: So when u run the mod loader
+[07:34:20] aasd2gfn: It just runs the malware with it
+[07:34:36] geoblinx: Yeah makes sense
+[07:34:40] aasd2gfn: Since jar usually triggers lots of false pos its like
+[07:34:50] aasd2gfn: Can just happrm ig
+[07:34:50] glitgud: @wacombtablet he was hacked, it's 100% not intentional
+[07:34:58] aasd2gfn: Bu the thing is that he was skcial engineered
+[07:35:02] aasd2gfn: Into downloading the modpack
+[07:35:51] glitgud: also the payload isn't even in a jar file, it just downloads and runs a nodejs virus with admin privilleges
+[07:38:11] geoblinx: Wait was the hack like discovered when he was live at his pc?
+[07:38:17] geoblinx: I was asleep during all of this
+[07:38:17] aelthorn: Yeah
+[07:38:20] tapling: yes
+[07:38:25] geoblinx: Oh wtff
+[07:38:46] aelthorn: he had messages sent through his account while he was live
+[07:38:47] aasd2gfn: Ya he was live
+[07:39:07] geoblinx: WHATT
+[07:39:56] hroldddpm: !pull
+[07:39:56] sheppsubot: @hroldddpm You pulled Harbinger of Dawn . 😔⭐⭐⭐ Rolls in: 2
+[07:41:04] szago: !pull
+[07:41:04] sheppsubot: @Szago You pulled Bloodtainted Greatsword . 😔⭐⭐⭐ Rolls in: 1
+[07:41:04] pogpegabot: Pogpega @Szago You pulled on these nuts lmao gottem Chatting
+[07:41:15] glitgud: !pull
+[07:41:15] sheppsubot: @GlitGud You pulled Black Tassel . 😔⭐⭐⭐ Rolls in: 33
+[07:41:19] aelthorn: !pull
+[07:41:20] sheppsubot: @aelthorn You pulled Bloodtainted Greatsword . 😔⭐⭐⭐ Rolls in: 23
+[07:41:40] hroldddpm: !pull
+[07:41:40] sheppsubot: @hroldddpm You pulled Raven Bow . 😔⭐⭐⭐ Rolls in: 3
+[07:45:15] znxtech: got my first sillicon smooth boi https://znx.s-ul.eu/pPx01fw5
+[07:50:37] leighleighh3: !pull
+[07:50:37] sheppsubot: @leighleighh3 You pulled Raven Bow . 😔⭐⭐⭐ Rolls in: 2
+[07:50:42] leighleighh3: !pull ͏
+[07:50:42] sheppsubot: @leighleighh3 You pulled Emerald Orb . 😔⭐⭐⭐ Rolls in: 3
+[07:50:46] leighleighh3: !pull
+[07:50:46] sheppsubot: @leighleighh3 You pulled Ferrous Shadow . 😔⭐⭐⭐ Rolls in: 4
+[07:50:49] leighleighh3: !pull ͏
+[07:50:49] sheppsubot: @leighleighh3 You pulled Harbinger of Dawn . 😔⭐⭐⭐ Rolls in: 5
+[07:50:52] leighleighh3: !pull
+[07:50:52] sheppsubot: @leighleighh3 You pulled Cool Steel . 😔⭐⭐⭐ Rolls in: 6
+[07:50:55] leighleighh3: !pull ͏
+[07:50:55] sheppsubot: @leighleighh3 You pulled Raven Bow . 😔⭐⭐⭐ Rolls in: 7
+[07:50:58] leighleighh3: !pull
+[07:50:59] sheppsubot: @leighleighh3 You pulled Skyrider Sword . 😔⭐⭐⭐ Rolls in: 8
+[07:51:11] leighleighh3: !pull ͏
+[07:51:11] sheppsubot: @leighleighh3 You pulled Debate Club . 😔⭐⭐⭐ Rolls in: 9
+[07:51:13] leighleighh3: !pull
+[07:51:16] leighleighh3: !pull ͏
+[07:51:16] sheppsubot: @leighleighh3 You pulled The Bell ! Pog🌟🌟🌟🌟 Rolls in: 10
+[07:53:24] glitgud: !pull
+[07:53:24] sheppsubot: @GlitGud You pulled Harbinger of Dawn . 😔⭐⭐⭐ Rolls in: 34
+[07:53:42] nayaaaksjdk: !pull
+[07:53:42] pogpegabot: Pogpega @Nayaaaksjdk You pulled on these nuts lmao gottem Chatting
+[07:53:42] sheppsubot: @Nayaaaksjdk You pulled Skyward Spine ! PogYou🌟🌟🌟🌟🌟 Rolls in: 77
+[07:53:50] nayaaaksjdk: ig
+[07:54:29] jercyclub: !pull
+[07:54:30] sheppsubot: @jercyclub You pulled Magic Guide . 😔⭐⭐⭐ Rolls in: 27
+[07:56:45] jercyclub: !scramble
+[07:56:45] sheppsubot: Unscramble this word: holugry
+[07:57:05] jercyclub: roughly
+[07:57:05] sheppsubot: @jercyclub You got it right! roughly was the word. Drake You've won 63 Becky Bucks!
+[07:58:29] righteous_spoon: !pull
+[07:58:30] pogpegabot: Pogpega @Righteous_Spoon You pulled on these nuts lmao gottem Chatting
+[07:58:30] sheppsubot: @Righteous_Spoon You pulled Emerald Orb . 😔⭐⭐⭐ Rolls in: 2
+[07:58:37] righteous_spoon: !pull ͏
+[07:58:37] sheppsubot: @Righteous_Spoon You pulled Magic Guide . 😔⭐⭐⭐ Rolls in: 3
+[07:58:39] righteous_spoon: !pull
+[07:58:39] sheppsubot: @Righteous_Spoon You pulled Black Tassel . 😔⭐⭐⭐ Rolls in: 4
+[07:58:40] righteous_spoon: !pull ͏
+[07:58:43] righteous_spoon: !pull
+[07:58:43] sheppsubot: @Righteous_Spoon You pulled Magic Guide . 😔⭐⭐⭐ Rolls in: 5
+[07:58:46] righteous_spoon: !pull ͏
+[07:58:46] sheppsubot: @Righteous_Spoon You pulled Raven Bow . 😔⭐⭐⭐ Rolls in: 6
+[07:58:49] righteous_spoon: !pull
+[07:58:49] sheppsubot: @Righteous_Spoon You pulled Skyrider Sword . 😔⭐⭐⭐ Rolls in: 7
+[07:59:46] glitgud: !pull
+[07:59:46] sheppsubot: @GlitGud You pulled Skyrider Sword . 😔⭐⭐⭐ Rolls in: 35
+[07:59:50] hroldddpm: !pull
+[07:59:50] sheppsubot: @hroldddpm You pulled Ferrous Shadow . 😔⭐⭐⭐ Rolls in: 4
+[08:01:39] gitz234: !pull
+[08:01:40] sheppsubot: @gitz234 You pulled Noelle ! Pog🌟🌟🌟🌟 Rolls in: 1
+[08:02:14] gitz234: !pull
+[08:02:14] sheppsubot: @gitz234 You pulled Thrilling Tales of Dragon Slayers . 😔⭐⭐⭐ Rolls in: 2
+[08:02:49] gitz234: !pull
+[08:02:49] sheppsubot: @gitz234 You pulled Emerald Orb . 😔⭐⭐⭐ Rolls in: 3
+[08:03:50] gitz234: !pull
+[08:03:51] sheppsubot: @gitz234 You pulled Black Tassel . 😔⭐⭐⭐ Rolls in: 4
+[08:06:35] glitgud: !pull
+[08:06:36] sheppsubot: @GlitGud You pulled Bloodtainted Greatsword . 😔⭐⭐⭐ Rolls in: 36
+[08:10:16] glitgud: !pull
+[08:10:17] sheppsubot: @GlitGud You pulled Harbinger of Dawn . 😔⭐⭐⭐ Rolls in: 37
+[08:14:08] techmaster728: !jobathon
+[08:15:43] techmaster728: Chatting
+[08:19:46] glitgud: !pull
+[08:19:46] sheppsubot: @GlitGud You pulled Yelan ! PogYou🌟🌟🌟🌟🌟 Rolls in: 38
+[08:19:51] glitgud: wowie
+[08:22:59] darkdylandev: !pull
+[08:22:59] sheppsubot: @darkdylandev You pulled Debate Club . 😔⭐⭐⭐ Rolls in: 2
+[08:23:05] darkdylandev: !pull ͏
+[08:23:06] sheppsubot: @darkdylandev You pulled Bloodtainted Greatsword . 😔⭐⭐⭐ Rolls in: 3
+[08:23:06] pogpegabot: Pogpega @darkdylandev You pulled on these nuts lmao gottem Chatting
+[08:23:45] darkdylandev: BASED
+[08:27:59] getchanned: good morning
+[08:28:59] znxtech: gm chan!! catKISS
+[08:29:07] getchanned: gm znx!! catKISS
+[08:30:19] olefep: good morning at 6 pm😭
+[08:30:42] znxtech: its always morning somehere
+[08:30:44] znxtech: w
+[08:30:48] olefep: !pull
+[08:30:48] sheppsubot: @olefep You pulled Kirara ! Pog🌟🌟🌟🌟 Rolls in: 6
+[08:30:53] getchanned: dawg I literally just came home from work
+[08:31:02] olefep: @sheppsubot yooooo
+[08:31:07] znxtech: !pull
+[08:31:07] sheppsubot: @ZnxTech You pulled Mika ! Pog🌟🌟🌟🌟 Rolls in: 10
+[08:31:15] getchanned: !pull
+[08:31:15] sheppsubot: @getChanned You pulled Slingshot . 😔⭐⭐⭐ Rolls in: 45
+[08:31:18] znxtech: WW (no idea who that is)
+[08:31:20] getchanned: 😔
+[08:31:42] fybakaa: chan chan man catKISS
+[08:31:51] getchanned: fybaka catKISS
+[08:31:54] fybakaa: @ZnxTech catKISS !!
+[08:31:59] olefep: time to get gambiling  !pull
+[08:31:59] znxtech: @fybakaa catKISS !!
+[08:32:10] olefep: !pull
+[08:32:10] sheppsubot: @olefep You pulled Black Tassel . 😔⭐⭐⭐ Rolls in: 17
+[08:32:54] olefep: !pull
+[08:32:54] pogpegabot: Pogpega @olefep You pulled on these nuts lmao gottem Chatting
+[08:32:54] sheppsubot: @olefep You pulled Slingshot . 😔⭐⭐⭐ Rolls in: 18
+[08:51:08] hroldddpm: !pull
+[08:51:08] sheppsubot: @hroldddpm You pulled Sharpshooter's Oath . 😔⭐⭐⭐ Rolls in: 5
+[08:51:13] glitgud: g!markov
+[08:51:17] botterglit: @glitgud Generated message for glitgud (try #1): @/ZnxTech that's a good choice
+[08:51:28] znxtech: hesRight
+[08:51:34] znxtech: g!markov
+[08:51:40] botterglit: @znxtech Generated message for znxtech (try #1): @/knightbot2345 dw i have no idea why
+[08:51:45] hroldddpm: !pull
+[08:51:46] sheppsubot: @hroldddpm You pulled Thrilling Tales of Dragon Slayers . 😔⭐⭐⭐ Rolls in: 6
+[08:51:50] znxtech: g!markov
+[08:51:56] botterglit: @znxtech Generated message for znxtech (try #1): now does it work in ed's chat FeelsDankMan
+[08:52:00] glitgud: i will make it more unhinged (i hope so) and cache all the messages to not get rate limited by the backend
+[08:52:17] glitgud: eta: whatever i feel like it
+[08:52:22] glitgud: whenever*
+[09:11:58] znxtech: !rs
+[09:11:59] znxtech: burger
+[09:11:59] sheppsubot: Recent score for GregTech: t+pazolite - PSYCHED AGOSTO [BASSA NOVA] (Akali, 6.78*) 94.79% 271/2589 | (1563/81/7/34) | 147.43pp (420.01 for 96.45% FC) | 8 seconds ago
+[09:12:19] oathkeepers: howdy
+[09:12:32] znxtech: yes i still play mc
+[09:13:55] oathkeepers: Pog
+[09:14:01] oathkeepers: Mineplex opens up on June 12 mhm
+[09:14:03] getchanned: no it's not my birthday
+[09:15:59] znxtech: !rs
+[09:16:00] sheppsubot: Recent score for GregTech: (Failed 91%) Amane (Rolling Contact) - Technical Master [Techstream Junkies] (Akali, 7.41*) 83.1% 111/1071 | (571/122/10/46) | 95.23pp (379.52 for 89.07% FC) | 8 seconds ago
+[09:16:04] znxtech: stamina map
+[09:16:18] getchanned: fuck ass youtube taking 3 years to load a video
+[09:17:07] znxtech: when im in a slow ass and broken website competition and my opp is yt HUH MONKA Aware
+[09:18:05] aleph228: !time
+[09:18:11] aleph228: ah
+[09:18:16] aleph228: StreamElements banned too...
+[09:20:27] derpyfoxplayz: streamelements was already unbanned and remodded
+[09:20:42] derpyfoxplayz: but it needs to be reauthorized
+[09:21:30] aleph228: NOTED
+[09:22:42] znxtech: !rs
+[09:22:43] sheppsubot: Recent score for GregTech: Zen Nihon suppokonygo shin'eitai - Bon de Nyaago [seXxXtra] (Akali, 7.35*) 93.47% 276/2071 | (1482/78/16/49) | 122.67pp (465.91 for 95.98% FC) | 30 seconds ago
+[09:22:49] znxtech: BatChest i love akali maps
+[09:25:17] aleph228: !pull
+[09:25:17] sheppsubot: @Aleph228 You pulled Mitternachts Waltz ! Pog🌟🌟🌟🌟 Rolls in: 1
+[09:28:24] znxtech: !rs
+[09:28:25] sheppsubot: Recent score for GregTech: EmoCosine - MAGENTA POTION (short ver.) [>.<] (femboy tummy, 7.96*) 88.59% 179/1207 | (739/79/4/52) | 108.59pp (513.48 for 93.59% FC) | 23 seconds ago
+[09:28:31] znxtech: femboy tummy
+[09:35:50] tanorn: what tablet cover does Ed use
+[09:37:19] leighleighh3: !pull
+[09:37:19] sheppsubot: @leighleighh3 You pulled Sharpshooter's Oath . 😔⭐⭐⭐ Rolls in: 11
+[09:37:36] leighleighh3: !pull ͏
+[09:37:36] sheppsubot: @leighleighh3 You pulled Gorou ! Pog🌟🌟🌟🌟 Rolls in: 2
+[09:37:38] leighleighh3: !pull
+[09:37:38] sheppsubot: @leighleighh3 You pulled Shikanoin Heizou ! Pog🌟🌟🌟🌟 Rolls in: 1
+[09:37:40] leighleighh3: !pull ͏
+[09:37:41] sheppsubot: @leighleighh3 You pulled Ferrous Shadow . 😔⭐⭐⭐ Rolls in: 14
+[09:37:42] leighleighh3: !pull
+[09:37:45] leighleighh3: !pull ͏
+[09:37:45] sheppsubot: @leighleighh3 You pulled Emerald Orb . 😔⭐⭐⭐ Rolls in: 15
+[09:37:46] leighleighh3: !pull
+[09:37:47] leighleighh3: !pull ͏
+[09:37:48] sheppsubot: @leighleighh3 You pulled Black Tassel . 😔⭐⭐⭐ Rolls in: 16
+[09:42:19] tapling: !rs
+[09:42:20] sheppsubot: Recent score for tapLing: (Failed 68%) Silver Forest - Yami no Mahou Shoujo [rollpan's Extreme] +HD (Luscent, 7.15*) 89.96% 276/1285 | (618/92/0/17) | 192.17pp (383.2 for 94.24% FC) | 5 seconds ago
+[09:42:30] tapling: hd is hard Hmm
+[09:45:04] znxtech: why tf is rafis's score less score https://znx.s-ul.eu/TuxMM9JU buh
+[09:46:51] sundeiiii_: :bmc:
+[09:46:59] geoblinx: !pull
+[09:46:59] sheppsubot: @GeoBlinx You pulled Black Tassel . 😔⭐⭐⭐ Rolls in: 2
+[09:47:13] sundeiiii_: bmc
+[09:47:18] geoblinx: bmc
+[09:50:13] darkdylandev: bmc
+[09:50:34] znxtech: !rs
+[09:50:34] sheppsubot: Recent score for GregTech: (Failed 82%) BLUE ENCOUNT - HOPE [NINO'S EXTRA] (Monstrata, 6.9*) 98.46% 965/1372 | (840/7/0/7) | 323.69pp (458.19 for 99.55% FC) | 4 seconds ago
+[09:50:52] znxtech: Death nerves
+[09:51:12] oathkeepers: wait igumdrop won masterchef?
+[09:51:16] oathkeepers: lol wtf that's nuts
+[09:55:45] darkdylandev: he's almost an hour late to work LATE
+[09:55:46] darkdylandev: hopefully he'll stream today
+[09:55:51] tapling: !downtime
+[09:55:51] fossabot: 16 hours and 17 minutes
+[09:56:29] derpyfoxplayz: he probably has more stuff to do tbh cause the hacker did a lot of annoying shit discord wise
+[09:59:11] znxtech: !rs
+[09:59:11] sheppsubot: Recent score for GregTech: xi - Aragami (Short Ver.) [Transcend] (Fushia, 6.91*) 97.88% 911/949 | (645/21/0/1) | 365.8pp (400.0 for 97.9% FC) | 5 seconds ago
+[09:59:14] znxtech: Drake something
+[09:59:31] znxtech: !s
+[09:59:31] sheppsubot: @ZnxTech xi - Aragami (Short Ver.) [Transcend] NM: 100% - 471.27 | 99% - 429.53 | 98% - 395.25 | 97% - 368.03 | 96% - 342.59 | 95% - 318.01
+[10:03:42] hroldddpm: !pull
+[10:03:42] sheppsubot: @hroldddpm You pulled Thrilling Tales of Dragon Slayers . 😔⭐⭐⭐ Rolls in: 7
+[10:04:58] defendium: !scramble
+[10:04:58] sheppsubot: Unscramble this word: etdnpevmloe
+[10:05:01] defendium: development
+[10:05:02] sheppsubot: @Defendium You got it right! development was the word. Drake You've won 77 Becky Bucks!
+[10:11:58] gitz234: !scramble
+[10:11:58] sheppsubot: Unscramble this word: hdeta
+[10:12:23] gitz234: teath
+[10:12:41] gitz234: im dumb im german
+[10:12:45] sheataru: death
+[10:12:46] sheppsubot: @SheaTaru You got it right! death was the word. Drake You've won 30 Becky Bucks!
+[10:12:53] znxtech: Death
+[10:13:12] gitz234: !scramble
+[10:13:12] sheppsubot: Unscramble this word: rniegah
+[10:14:01] sheataru: hearing
+[10:14:01] sheppsubot: @SheaTaru You got it right! hearing was the word. Drake You've won 56 Becky Bucks!
+[10:14:18] gitz234: !scramble
+[10:14:18] sheppsubot: Unscramble this word: eskd
+[10:14:28] gitz234: desk
+[10:14:28] sheppsubot: @gitz234 You got it right! desk was the word. Drake You've won 20 Becky Bucks!
+[10:14:42] gitz234: !scramble
+[10:14:42] sheppsubot: Unscramble this word: telnyp
+[10:15:07] gitz234: plenty
+[10:15:07] sheppsubot: @gitz234 You got it right! plenty was the word. Drake You've won 30 Becky Bucks!
+[10:15:25] gitz234: !scramble
+[10:15:25] sheppsubot: Unscramble this word: ietd
+[10:15:29] sheataru: diet
+[10:15:30] sheppsubot: @SheaTaru You got it right! diet was the word. Drake You've won 28 Becky Bucks!
+[10:15:41] sheataru: !scramble
+[10:15:41] sheppsubot: Unscramble this word: techare
+[10:16:11] sheataru: tereach
+[10:16:18] sheataru: mhm
+[10:16:24] gitz234: teacher
+[10:16:24] sheppsubot: @gitz234 You got it right! teacher was the word. Drake You've won 56 Becky Bucks!
+[10:16:27] znxtech: new "i cant read video" 🔥 https://youtu.be/8KQFgWdiudo
+[10:16:32] znxtech: " video
+[10:17:01] sheataru: !scramble
+[10:17:01] sheppsubot: Unscramble this word: tshlyor
+[10:17:38] atrliv: o/
+[10:17:55] sheataru: shortly
+[10:17:55] sheppsubot: @SheaTaru You got it right! shortly was the word. Drake You've won 56 Becky Bucks!
+[10:18:07] gitz234: !scramble
+[10:18:07] sheppsubot: Unscramble this word: ycotrnu
+[10:18:25] gitz234: country
+[10:18:25] sheppsubot: @gitz234 You got it right! country was the word. Drake You've won 70 Becky Bucks!
+[10:20:33] gitz234: !scramble
+[10:20:34] sheppsubot: Unscramble this word: eifnbet
+[10:20:53] gitz234: benefit
+[10:20:53] sheppsubot: @gitz234 You got it right! benefit was the word. Drake You've won 42 Becky Bucks!
+[10:21:28] defendium: !scramble
+[10:21:28] sheppsubot: Unscramble this word: yga
+[10:21:30] defendium: gay
+[10:21:30] sheppsubot: @Defendium You got it right! gay was the word. Drake You've won 18 Becky Bucks!
+[10:21:33] defendium: ok man
+[10:21:39] tapling: Gayge
+[10:21:46] glitgud: happy pride month everyone
+[10:21:51] defendium: @tapLing you're looking real kissable rn
+[10:22:02] tapling: catKISS
+[10:22:22] defendium: catKISS
+[10:27:26] tapling: ok i just started a windows update and it has restarted 4 times now
+[10:27:32] tapling: Clueless not bootlooped
+[10:32:19] darkdylandev: I just hit 50k channel points, hopefully i'll afford the 727k points thing one day
+[10:34:12] defendium: yea uhh good luck with that
+[10:37:42] righteous_spoon: I got enough for it in the farmathon
+[10:37:42] glitgud: so uhh i am here for a long time but I still have 260k points
+[10:37:46] glitgud: gl tho
+[10:37:49] righteous_spoon: I have 807k rn
+[10:38:14] righteous_spoon: I thought about using it but I wanted to save to like 1m or something
+[10:42:04] defendium: !scramble
+[10:42:04] sheppsubot: Unscramble this word: cirha
+[10:42:06] defendium: chair
+[10:42:06] sheppsubot: @Defendium You got it right! chair was the word. Drake You've won 25 Becky Bucks!
+[10:42:50] fybakaa: @Defendium DinkDonk
+[10:42:55] defendium: @Fybakaa DinkDonk
+[10:51:10] techmaster728: !roll
+[10:51:10] fossabot: @techmaster728 You rolled 57
+[10:51:16] techmaster728: !help
+[10:51:16] sheppsubot: @techmaster728 sheppsubot help (do !commands for StreamElements): https://bot.sheppsu.me/
+[10:51:19] breadtoastie: !jobathon
+[10:51:25] breadtoastie: damn are the commands still dead
+[10:51:33] techmaster728: !give Defendium 57
+[10:51:34] sheppsubot: @techmaster728 You have given defendium 57 Becky Bucks!
+[10:52:04] defendium: cereal2
+[10:52:16] tapling: @breadtoastie streamelements needs re-authorization
+[10:52:33] breadtoastie: ahhhhh that makes sense
+[10:53:38] hroldddpm: !pull
+[10:53:38] sheppsubot: @hroldddpm You pulled Ferrous Shadow . 😔⭐⭐⭐ Rolls in: 8
+[10:53:38] pogpegabot: Pogpega @hroldddpm You pulled on these nuts lmao gottem Chatting
+[10:54:23] hroldddpm: !pull
+[10:54:23] sheppsubot: @hroldddpm You pulled Ferrous Shadow . 😔⭐⭐⭐ Rolls in: 9
+[10:56:20] soword: meow
+[11:06:31] sundeiiii_: !pull
+[11:06:31] pogpegabot: Pogpega @sundeiiii_ You pulled on these nuts lmao gottem Chatting
+[11:06:31] sheppsubot: @sundeiiii_ You pulled Debate Club . 😔⭐⭐⭐ Rolls in: 1
+[11:06:57] l1teowo: !pull
+[11:06:58] sheppsubot: @l1teowo You pulled Ferrous Shadow . 😔⭐⭐⭐ Rolls in: 4
+[11:08:11] teamyosh: watch me
+[11:08:12] teamyosh: !pull
+[11:08:12] sheppsubot: @TeamYosh You pulled Raven Bow . 😔⭐⭐⭐ Rolls in: 7
+[11:08:17] teamyosh: Deadge
+[11:08:18] fybakaa: Tasty @TeamYosh !
+[11:08:29] teamyosh: @Fybakaa Tasty !
+[11:09:23] darkdylandev: !pull
+[11:09:23] sheppsubot: @darkdylandev You pulled Slingshot . 😔⭐⭐⭐ Rolls in: 4
+[11:10:10] darkdylandev: !scramble
+[11:10:10] sheppsubot: Unscramble this word: rnfto
+[11:10:14] darkdylandev: front
+[11:10:14] sheppsubot: @darkdylandev You got it right! front was the word. Drake You've won 35 Becky Bucks!
+[11:14:01] hroldddpm: !pull
+[11:14:01] sheppsubot: @hroldddpm You pulled Gaming ! Pog🌟🌟🌟🌟 Rolls in: 10
+[11:19:10] darkdylandev: GAMING
+[11:19:18] noelletgs: GAMING
+[11:21:38] hontnog: !scramble
+[11:21:38] sheppsubot: Unscramble this word: wtringi
+[11:21:57] hontnog: what
+[11:21:59] hontnog: idk
+[11:22:03] tapling: writing
+[11:22:03] sheppsubot: @tapLing You got it right! writing was the word. Drake You've won 63 Becky Bucks!
+[11:30:37] whoisdiao: a
+[11:40:56] hroldddpm: we gaming
+[11:54:21] soword: meow ͏
+[11:55:14] afohtim: bmc
+[12:03:52] znxtech: !afk Bedge ThinkL Okayge hopefully everythings fine when i wake up this time ThinkR
+[12:03:53] sheppsubot: @ZnxTech Your afk has been set.
+[12:04:26] soword: have a good nap Znx btmcPat
+[12:09:38] mstr3: BALLS
+[12:14:07] darkdylandev: !scramble
+[12:14:07] sheppsubot: Unscramble this word: nreucyt
+[12:14:32] darkdylandev: huh
+[12:14:45] frumpy4: truency
+[12:15:14] frumpy4: oh that has an a
+[12:15:33] darkdylandev: century
+[12:15:33] sheppsubot: @darkdylandev You got it right! century was the word. Drake You've won 42 Becky Bucks!
+[12:15:35] darkdylandev: yay
+[12:16:02] darkdylandev: that's a bingo in scrabble w/ 7 letters, +50 points!
+[12:32:27] lucyeste: !scramble
+[12:32:27] sheppsubot: Unscramble this word: gnsatdni
+[12:32:36] lucyeste: standing
+[12:32:36] sheppsubot: @Lucyeste You got it right! standing was the word. Drake You've won 40 Becky Bucks!
+[12:51:39] defendium: !scramble
+[12:51:39] sheppsubot: Unscramble this word: eseehc
+[12:51:42] defendium: cheese
+[12:51:42] sheppsubot: @Defendium You got it right! cheese was the word. Drake You've won 48 Becky Bucks!
+[12:53:07] inbqq: defendijm
+[12:55:54] darkdylandev: !scramble
+[12:55:54] sheppsubot: Unscramble this word: eeivcd
+[12:56:11] tapling: device
+[12:56:11] sheppsubot: @tapLing You got it right! device was the word. Drake You've won 60 Becky Bucks!
+[12:56:25] darkdylandev: i thought it was deceive and got mindblocked x)
+[13:09:35] brew728: can i get unbanned now from the discord server OMEGA
+[13:10:09] brew728: i want to see updates
+[13:13:07] brew728: BAND
+[13:22:02] hroldddpm: !pull
+[13:22:02] sheppsubot: @hroldddpm You pulled Slingshot . 😔⭐⭐⭐ Rolls in: 11
+[13:22:46] hroldddpm: !scramble
+[13:22:47] sheppsubot: Unscramble this word: lsapee
+[13:24:47] sheppsubot: Time is up! The word was asleep
+[13:25:55] inbqq: !scramble
+[13:25:55] sheppsubot: Unscramble this word: yruglho
+[13:26:06] inbqq: !hint
+[13:26:07] sheppsubot: Here's a hint (word): r??????
+[13:26:11] inbqq: roughly
+[13:26:11] sheppsubot: @inbqq You got it right! roughly was the word. Drake You've won 42 Becky Bucks!
+[13:26:22] hroldddpm: @sheppsubot This mf  i thought that was i
+[13:26:41] hroldddpm: !pull
+[13:26:41] sheppsubot: @hroldddpm You pulled Emerald Orb . 😔⭐⭐⭐ Rolls in: 12
+[13:26:50] hroldddpm: !scramble
+[13:26:50] sheppsubot: Unscramble this word: wdonre
+[13:27:04] sheppsu: @brew728 what's your tag
+[13:27:32] hroldddpm: wonder
+[13:27:33] sheppsubot: @hroldddpm You got it right! wonder was the word. Drake You've won 36 Becky Bucks!
+[13:27:39] inbqq: !scramble
+[13:27:39] sheppsubot: Unscramble this word: lefs
+[13:27:42] inbqq: self
+[13:27:42] sheppsubot: @inbqq You got it right! self was the word. Drake You've won 36 Becky Bucks!
+[13:27:48] sheppsu: !scramble_osu
+[13:27:48] sheppsubot: Unscramble this player name: -iyzz
+[13:27:52] sheppsu: izzy-
+[13:27:53] sheppsu: -izzy
+[13:27:54] sheppsubot: @sheppsu You got it right! -izzy was the player name. Drake You've won 36 Becky Bucks!
+[13:27:59] inbqq: shepp
+[13:28:00] inbqq: Hello
+[13:28:03] sheppsu: Hello
+[13:28:09] inbqq: this is me
+[13:28:11] inbqq: Hello
+[13:28:13] oathkeepers: !time
+[13:28:25] sheppsu: is streamelements still purged
+[13:28:31] hroldddpm: In 1-10, hows the progress
+[13:28:35] inbqq: !chat
+[13:28:48] hroldddpm: !pull
+[13:28:48] sheppsubot: @hroldddpm You pulled Black Tassel . 😔⭐⭐⭐ Rolls in: 13
+[13:28:53] tapling: !title
+[13:28:58] hroldddpm: !scramble
+[13:28:58] sheppsubot: Unscramble this word: nssnosuce
+[13:29:14] sheppsu: streamelements is not banned, maybe it's just dead
+[13:29:21] oathkeepers: it got unlinked or something
+[13:29:23] tapling: needs authorization
+[13:29:28] tapling: or wtv
+[13:29:30] hroldddpm: Wtf
+[13:29:42] inbqq: just ban streamelements
+[13:29:44] inbqq: MODS
+[13:29:45] sheppsu: probably yeah
+[13:29:46] hroldddpm: !hint
+[13:29:46] sheppsubot: Here's a hint (word): c????????
+[13:29:58] sheppsu: though it did still work for a bit after being unbanned
+[13:30:15] fa1nt___: !area
+[13:30:21] hroldddpm: !commands
+[13:30:23] nightbot: @hroldddpm -> The bot commands for this channel are available at https://nightbot.tv/t/btmc/commands
+[13:30:38] inbqq: elisWHAT nightbot
+[13:30:58] sheppsubot: Time is up! The word was consensus
+[13:31:05] inbqq: !scramble
+[13:31:05] sheppsubot: Unscramble this word: eianetilm
+[13:31:22] mstr3: oh
+[13:31:25] hroldddpm: !scramble_osu
+[13:31:26] sheppsubot: Unscramble this player name: aenbobr
+[13:31:27] inbqq: eliminate
+[13:31:27] sheppsubot: @inbqq You got it right! eliminate was the word. Drake You've won 63 Becky Bucks!
+[13:31:33] mstr3: se is still banned
+[13:31:39] mstr3: erm
+[13:31:41] sheppsu: no it's not
+[13:31:44] inbqq: it's not
+[13:31:47] mstr3: !time
+[13:32:09] hroldddpm: !hint
+[13:32:14] oathkeepers: tapLing
+[13:32:15] oathkeepers: wyd
+[13:32:23] tapling: nothing
+[13:32:35] sheppsu: !hint_osu
+[13:32:35] sheppsubot: Here's a hint (player name): b??????
+[13:32:36] oathkeepers: lovely
+[13:32:43] inbqq: !scramble
+[13:32:43] sheppsubot: Unscramble this word: spas
+[13:32:46] inbqq: pass
+[13:32:46] sheppsubot: @inbqq You got it right! pass was the word. Drake You've won 40 Becky Bucks!
+[13:32:46] sheppsu: pass
+[13:32:50] sheppsu: !hint_osu
+[13:32:51] sheppsubot: Here's a hint (player name): ba?????
+[13:32:58] oathkeepers: https://catboy.best/beatmaps/2562768#osu/5697929
+[13:33:02] oathkeepers: very easy
+[13:33:05] hroldddpm: Yeah idk who this is lmao
+[13:33:16] oathkeepers: i remember when i could answer the osu one
+[13:33:18] oathkeepers: is it top 100
+[13:33:26] sheppsubot: Time is up! The player name was Barbone
+[13:33:26] sheppsu: 200 I think
+[13:33:31] sheppsu: yeah idk them
+[13:33:31] oathkeepers: @sheppsubot no clue
+[13:33:35] inbqq: shepp make it literally every osu username elisWaiting
+[13:33:39] hroldddpm: Lol
+[13:33:41] sheppsu: so true
+[13:33:45] sheppsu: !scramble_osu
+[13:33:45] sheppsubot: Unscramble this player name: keazq
+[13:33:51] oathkeepers: erm
+[13:33:56] inbqq: lowkey this just already looks like a username
+[13:33:57] hroldddpm: Hmm
+[13:33:57] tapling: u want me to play that or
+[13:33:59] sheppsu: !hint_osu
+[13:33:59] sheppsubot: Here's a hint (player name): z????
+[13:33:59] oathkeepers: ye
+[13:34:11] hroldddpm: osu players have dumb usernames
+[13:34:16] mstr3: !hint_osu
+[13:34:17] sheppsubot: Here's a hint (player name): ze???
+[13:34:19] tapling: zeakq
+[13:34:26] oathkeepers: zeqak
+[13:34:31] sheppsu: zeakq
+[13:34:31] oathkeepers: zekaq
+[13:34:34] sheppsu: zeaqk
+[13:34:34] sheppsubot: @sheppsu You got it right! Zeaqk was the player name. Drake You've won 17 Becky Bucks!
+[13:34:36] sheppsu: EZ
+[13:34:40] oathkeepers: !scramble_osu
+[13:34:41] sheppsubot: Unscramble this player name: slabays
+[13:34:43] inbqq: just randomly guessing
+[13:34:44] oathkeepers: abyssal
+[13:34:44] sheppsubot: @Oathkeepers You got it right! Abyssal was the player name. Drake You've won 50 Becky Bucks!
+[13:34:48] mstr3: IMDONEMAN
+[13:34:49] oathkeepers: !scramble_osu
+[13:34:49] sheppsubot: Unscramble this player name: izyz-
+[13:34:51] sheppsu: IMDONEMAN
+[13:34:53] sheppsu: -izzy
+[13:34:53] sheppsubot: @sheppsu You got it right! -izzy was the player name. Drake You've won 40 Becky Bucks!
+[13:34:57] oathkeepers: !scramble_osu ͏
+[13:34:57] sheppsubot: Unscramble this player name: juh
+[13:34:58] hroldddpm: Wtf are these namss
+[13:35:01] oathkeepers: huj
+[13:35:01] sheppsu: juh
+[13:35:01] sheppsubot: @sheppsu You got it right! Juh was the player name. Drake You've won 17 Becky Bucks!
+[13:35:02] inbqq: juh
+[13:35:03] tapling: juh
+[13:35:03] oathkeepers: o
+[13:35:04] mstr3: juh
+[13:35:04] oathkeepers: om
+[13:35:05] sheppsu: lol
+[13:35:05] hroldddpm: Juh
+[13:35:09] hroldddpm: om
+[13:35:14] inbqq: !scramble_osu
+[13:35:14] sheppsubot: Unscramble this player name: jixxi
+[13:35:18] oathkeepers: jixxi
+[13:35:18] sheppsubot: @Oathkeepers You got it right! jixxi was the player name. Drake You've won 28 Becky Bucks!
+[13:35:20] inbqq: ermm
+[13:35:22] mstr3: erm
+[13:35:22] sheppsu: damn
+[13:35:23] oathkeepers: W
+[13:35:25] hroldddpm: Wow
+[13:35:25] inbqq: two in a row
+[13:35:33] oathkeepers: !scramble_osu
+[13:35:33] sheppsubot: Unscramble this player name: rnnnoth
+[13:35:45] oathkeepers: !hint_osu
+[13:35:46] sheppsubot: Here's a hint (player name): t??????
+[13:35:53] sheppsu: thornnn
+[13:35:53] sheppsubot: @sheppsu You got it right! Thornnn was the player name. Drake You've won 38 Becky Bucks!
+[13:35:59] oathkeepers: !scramble_osu
+[13:35:59] sheppsubot: Unscramble this player name: ktyi sonem
+[13:35:59] inbqq: shit username
+[13:36:06] oathkeepers: !hint_osu
+[13:36:06] sheppsubot: Here's a hint (player name): m?????????
+[13:36:14] sheppsu: monty kite
+[13:36:27] sheppsu: monty kie
+[13:36:34] sheppsu: monty kise
+[13:36:40] sheppsu: monty sike
+[13:36:47] mstr3: mike tysaon
+[13:36:49] oathkeepers: om
+[13:36:50] mstr3: mike tyson
+[13:36:50] sheppsubot: @MSTR3 You got it right! Mike Tyson was the player name. Drake You've won 72 Becky Bucks!
+[13:37:10] sheppsu: !scramble_osu
+[13:37:10] sheppsubot: Unscramble this player name: koemynneubinyl
+[13:37:19] sheppsu: peepoLeave
+[13:37:21] hroldddpm: wtf is ts
+[13:37:31] mstr3: bunnylikemoney
+[13:37:31] sheppsubot: @MSTR3 You got it right! bunnylikemoney was the player name. Drake You've won 56 Becky Bucks!
+[13:37:32] aasd2gfn: Yeah
+[13:37:58] tapling: its ok idk
+[13:38:02] oathkeepers: w bunny
+[13:38:05] hroldddpm: !scramble_osu
+[13:38:05] sheppsubot: Unscramble this player name: miaonko
+[13:38:07] oathkeepers: !scramble_osu
+[13:38:07] tapling: diffspike is too hard for a 6*
+[13:38:13] mstr3: okinamo
+[13:38:13] sheppsubot: @MSTR3 You got it right! okinamo was the player name. Drake You've won 56 Becky Bucks!
+[13:38:35] oathkeepers: diffspike is the only reason it turned to 6*
+[13:38:41] mstr3: !scramble_osu
+[13:38:41] sheppsubot: Unscramble this player name: racnii
+[13:38:57] tapling: also the start alt-stream part is offset
+[13:38:58] runnysunny_: !scramble_osu
+[13:39:05] inbqq: gn
+[13:39:12] inbqq: elisSleep
+[13:39:14] hroldddpm: Aricin
+[13:39:14] sheppsubot: @hroldddpm You got it right! Aricin was the player name. Drake You've won 38 Becky Bucks!
+[13:39:15] frumpy4: aricin
+[13:39:21] runnysunny_: !scramble_osu ͏
+[13:39:21] sheppsubot: Unscramble this player name: xyiimvul
+[13:39:35] runnysunny_: vixylium
+[13:39:36] sheppsubot: @runnysunny_ You got it right! vixylium was the player name. Drake You've won 45 Becky Bucks!
+[13:39:50] mstr3: !scramble_osu 󠀀
+[13:39:51] sheppsubot: Unscramble this player name: blsasay
+[13:40:07] brew728: @sheppsu brew9107
+[13:40:36] runnysunny_: blassay
+[13:40:36] hroldddpm: !scramble_osu
+[13:40:53] hroldddpm: !hint_osu
+[13:40:53] sheppsubot: Here's a hint (player name): a??????
+[13:40:54] runnysunny_: damn this one is hard
+[13:40:58] runnysunny_: abyssal
+[13:40:58] sheppsubot: @runnysunny_ You got it right! Abyssal was the player name. Drake You've won 38 Becky Bucks!
+[13:40:59] runnysunny_: omg
+[13:41:01] runnysunny_: bro
+[13:41:03] sheppsu: @brew728 Okay
+[13:41:10] mstr3: !scramble_osu
+[13:41:10] sheppsubot: Unscramble this player name: yzqaq
+[13:41:12] hroldddpm: !pull
+[13:41:12] sheppsubot: @hroldddpm You pulled Thrilling Tales of Dragon Slayers . 😔⭐⭐⭐ Rolls in: 14
+[13:41:17] mstr3: zaqqy
+[13:41:17] sheppsubot: @MSTR3 You got it right! Zaqqy was the player name. Drake You've won 40 Becky Bucks!
+[13:41:20] mstr3: !scramble_osu
+[13:41:20] sheppsubot: Unscramble this player name: betannigcrmi
+[13:41:25] runnysunny_: intercambing
+[13:41:26] sheppsubot: @runnysunny_ You got it right! Intercambing was the player name. Drake You've won 77 Becky Bucks!
+[13:41:31] mstr3: !scramble_osu 󠀀
+[13:41:31] sheppsubot: Unscramble this player name: sqiw
+[13:41:34] runnysunny_: swiq
+[13:41:34] sheppsubot: @runnysunny_ You got it right! Swiq was the player name. Drake You've won 22 Becky Bucks!
+[13:41:39] mstr3: !scramble_osu
+[13:41:39] sheppsubot: Unscramble this player name: iyasuk
+[13:41:39] runnysunny_: !scramble_osu
+[13:41:50] brew728: @sheppsu thanks !!
+[13:41:50] tapling: sakiyu
+[13:42:00] hroldddpm: Saikyu
+[13:42:06] runnysunny_: saiyku
+[13:42:06] sheppsubot: @runnysunny_ You got it right! Saiyku was the player name. Drake You've won 29 Becky Bucks!
+[13:42:12] mstr3: !scramble_osu 󠀀
+[13:42:12] sheppsubot: Unscramble this player name: sslg iairese
+[13:42:59] runnysunny_: !scramble_hint
+[13:43:09] frumpy4: !hint_osu
+[13:43:09] sheppsubot: Here's a hint (player name): a???????????
+[13:43:21] runnysunny_: !hint_osu
+[13:43:21] sheppsubot: Here's a hint (player name): ai??????????
+[13:43:21] typedonsome: who could this be
+[13:43:59] hroldddpm: Stare
+[13:44:12] sheppsubot: Time is up! The player name was Ailes Grises
+[13:44:34] runnysunny_: !scramble_osu
+[13:44:34] sheppsubot: Unscramble this player name: er soebneddfni
+[13:44:43] oathkeepers: !hint_osu
+[13:44:43] sheppsubot: Here's a hint (player name): f?????????????
+[13:44:53] oathkeepers: freddie benspn
+[13:44:56] oathkeepers: freddie benson
+[13:44:56] sheppsubot: @Oathkeepers You got it right! Freddie Benson was the player name. Drake You've won 83 Becky Bucks!
+[13:44:57] runnysunny_: ohhh
+[13:45:15] mstr3: !scramble_osu
+[13:45:15] sheppsubot: Unscramble this player name: 1lai
+[13:45:22] runnysunny_: il1a
+[13:45:22] sheppsubot: @runnysunny_ You got it right! il1a was the player name. Drake You've won 32 Becky Bucks!
+[13:45:31] hroldddpm: !scramble_osu
+[13:45:31] sheppsubot: Unscramble this player name: ari-ath
+[13:46:07] runnysunny_: !hint_osu
+[13:46:07] sheppsubot: Here's a hint (player name): -??????
+[13:46:10] mstr3: -hirata
+[13:46:10] sheppsubot: @MSTR3 You got it right! -Hirata was the player name. Drake You've won 34 Becky Bucks!
+[13:46:16] mstr3: -hirata 󠀀
+[13:46:17] mstr3: !scramble_osu
+[13:46:17] sheppsubot: Unscramble this player name: cnhiyco
+[13:46:22] mstr3: chicony
+[13:46:22] sheppsubot: @MSTR3 You got it right! Chicony was the player name. Drake You've won 56 Becky Bucks!
+[13:46:22] runnysunny_: chicony
+[13:46:24] mstr3: !scramble_osu
+[13:46:24] sheppsubot: Unscramble this player name: ugansh
+[13:46:24] runnysunny_: fuck
+[13:46:33] runnysunny_: gnahus
+[13:46:33] sheppsubot: @runnysunny_ You got it right! gnahus was the player name. Drake You've won 38 Becky Bucks!
+[13:46:42] mstr3: !scramble_osu 󠀀
+[13:46:42] sheppsubot: Unscramble this player name: ykiujn
+[13:46:46] runnysunny_: kyujin
+[13:46:47] sheppsubot: @runnysunny_ You got it right! Kyujin was the player name. Drake You've won 34 Becky Bucks!
+[13:46:50] mstr3: !scramble_osu
+[13:46:50] sheppsubot: Unscramble this player name: ncirai
+[13:46:54] runnysunny_: aricin
+[13:46:54] sheppsubot: @runnysunny_ You got it right! Aricin was the player name. Drake You've won 29 Becky Bucks!
+[13:46:57] mstr3: !scramble_osu 󠀀
+[13:46:57] sheppsubot: Unscramble this player name: ee rfz ]e[
+[13:47:07] runnysunny_: wtf is this
+[13:47:09] hroldddpm: wow
+[13:47:09] ultim4_: [FREEZE]
+[13:47:12] ultim4_: what
+[13:47:14] ultim4_: [freeze]
+[13:47:16] ultim4_: huh
+[13:47:18] runnysunny_: [ FREEZE ]
+[13:47:18] sheppsubot: @runnysunny_ You got it right! [ Freeze ] was the player name. Drake You've won 72 Becky Bucks!
+[13:47:20] runnysunny_: spaces
+[13:47:21] ultim4_: WOW
+[13:47:21] runnysunny_: bro
+[13:47:23] hroldddpm: Fucking hexadecimal sh
+[13:47:24] ultim4_: LOL
+[13:47:29] runnysunny_: !scramble_osu
+[13:47:30] sheppsubot: Unscramble this player name: atobxceers
+[13:47:34] ultim4_: asecretbox
+[13:47:35] sheppsubot: @ultim4_ You got it right! ASecretBox was the player name. Drake You've won 56 Becky Bucks!
+[13:47:35] runnysunny_: xootynator
+[13:47:38] runnysunny_: bruh
+[13:47:40] ultim4_: real
+[13:47:42] mstr3: !scramble_osu
+[13:47:43] sheppsubot: Unscramble this player name: oamohdm
+[13:47:46] oathkeepers: mahmood
+[13:47:46] sheppsubot: @Oathkeepers You got it right! Mahmood was the player name. Drake You've won 28 Becky Bucks!
+[13:47:48] mstr3: !scramble_osu 󠀀
+[13:47:48] sheppsubot: Unscramble this player name: a ogngw
+[13:47:53] oathkeepers: !hint_osu
+[13:47:54] sheppsubot: Here's a hint (player name): g??????
+[13:48:02] runnysunny_: !hint_osu
+[13:48:02] sheppsubot: Here's a hint (player name): g ?????
+[13:48:11] runnysunny_: g wagon
+[13:48:11] sheppsubot: @runnysunny_ You got it right! g wagon was the player name. Drake You've won 24 Becky Bucks!
+[13:48:13] oathkeepers: g wagon
+[13:48:15] mstr3: !scramble_osu
+[13:48:15] sheppsubot: Unscramble this player name: neiptrrou
+[13:48:15] oathkeepers: o
+[13:48:52] ultim4_: !hint_osu
+[13:48:52] sheppsubot: Here's a hint (player name): r????????
+[13:49:07] ultim4_: erm
+[13:49:11] ultim4_: !hint_osu
+[13:49:11] sheppsubot: Here's a hint (player name): ru???????
+[13:49:44] mstr3: rupertion
+[13:49:45] sheppsubot: @MSTR3 You got it right! Rupertion was the player name. Drake You've won 50 Becky Bucks!
+[13:49:47] mstr3: !scramble_osu
+[13:49:47] sheppsubot: Unscramble this player name: eirn
+[13:49:53] hroldddpm: Rein
+[13:49:59] hroldddpm: Nier
+[13:50:04] mstr3: enri
+[13:50:04] sheppsubot: @MSTR3 You got it right! enri was the player name. Drake You've won 19 Becky Bucks!
+[13:50:06] mstr3: !scramble_osu
+[13:50:07] sheppsubot: Unscramble this player name: dnoloajr
+[13:50:09] hroldddpm: Holy
+[13:52:02] hroldddpm: !hint_osu
+[13:52:02] sheppsubot: Here's a hint (player name): j???????
+[13:52:07] sheppsubot: Time is up! The player name was Jorlando
+[13:52:12] mstr3: !scramble_osu 󠀀
+[13:52:12] sheppsubot: Unscramble this player name: itham
+[13:52:15] mstr3: mathi
+[13:52:16] sheppsubot: @MSTR3 You got it right! Mathi was the player name. Drake You've won 36 Becky Bucks!
+[13:52:19] mstr3: !scramble_osu
+[13:52:19] sheppsubot: Unscramble this player name: i3r3o0pmo0d
+[13:54:05] mstr3: pomidor0033
+[13:54:05] sheppsubot: @MSTR3 You got it right! pomidor0033 was the player name. Drake You've won 53 Becky Bucks!
+[13:54:21] mstr3: !scramble_osu
+[13:54:21] sheppsubot: Unscramble this player name: mcy4
+[13:54:24] mstr3: mcy4
+[13:54:24] sheppsubot: @MSTR3 You got it right! mcy4 was the player name. Drake You've won 19 Becky Bucks!
+[13:54:25] mstr3: lol
+[13:54:28] hroldddpm: Lol
+[13:54:33] mstr3: !scramble_osu
+[13:54:33] sheppsubot: Unscramble this player name: pfrsoovfso
+[13:54:41] mstr3: voprossoff
+[13:54:41] sheppsubot: @MSTR3 You got it right! VoProSSoFF was the player name. Drake You've won 80 Becky Bucks!
+[13:54:49] mstr3: !scramble_osu
+[13:54:50] sheppsubot: Unscramble this player name: 1a2
+[13:54:53] mstr3: a21
+[13:54:54] sheppsubot: @MSTR3 You got it right! A21 was the player name. Drake You've won 12 Becky Bucks!
+[13:55:03] mstr3: !scramble_osu
+[13:55:03] sheppsubot: Unscramble this player name: aaslt
+[13:55:14] mstr3: atlas
+[13:55:14] sheppsubot: @MSTR3 You got it right! atlas was the player name. Drake You've won 24 Becky Bucks!
+[13:55:16] mstr3: !scramble_osu
+[13:55:16] sheppsubot: Unscramble this player name: roovsffspo
+[13:55:24] mstr3: voprossoff
+[13:55:24] sheppsubot: @MSTR3 You got it right! VoProSSoFF was the player name. Drake You've won 80 Becky Bucks!
+[13:55:26] mstr3: !scramble_osu
+[13:55:26] sheppsubot: Unscramble this player name: ohcnyci
+[13:55:33] mstr3: chicony
+[13:55:34] sheppsubot: @MSTR3 You got it right! Chicony was the player name. Drake You've won 45 Becky Bucks!
+[13:55:35] mstr3: !scramble_osu
+[13:55:35] sheppsubot: Unscramble this player name: pppkaajaaepd
+[13:55:41] ultim4_: jappadekappa
+[13:55:41] sheppsubot: @ultim4_ You got it right! JappaDeKappa was the player name. Drake You've won 48 Becky Bucks!
+[13:55:46] mstr3: !scramble_osu 󠀀
+[13:55:46] sheppsubot: Unscramble this player name: acdnmrcdinv oo
+[13:56:02] ultim4_: gg
+[13:57:46] sheppsubot: Time is up! The player name was Connor McDavid
+[13:57:50] mstr3: !scramble_osu
+[13:57:50] sheppsubot: Unscramble this player name: hiex
+[13:57:58] mstr3: hexi
+[13:57:58] sheppsubot: @MSTR3 You got it right! hexi was the player name. Drake You've won 19 Becky Bucks!
+[13:58:00] mstr3: !scramble_osu
+[13:58:00] sheppsubot: Unscramble this player name: otir
+[13:58:06] mstr3: riot
+[13:58:06] sheppsubot: @MSTR3 You got it right! Riot was the player name. Drake You've won 16 Becky Bucks!
+[13:58:08] mstr3: !scramble_osu
+[13:58:08] sheppsubot: Unscramble this player name: iermlatu
+[13:59:38] mstr3: !hint_osu
+[13:59:38] sheppsubot: Here's a hint (player name): a???????
+[14:00:08] sheppsubot: Time is up! The player name was Alumetri
+[14:00:22] macstr0yer: Hmm
+[14:00:25] macstr0yer: !scramble_osu
+[14:00:25] sheppsubot: Unscramble this player name: cechoapfo
+[14:00:28] macstr0yer: chocopafe
+[14:00:28] sheppsubot: @Macstr0yer You got it right! ChocoPafe was the player name. Drake You've won 36 Becky Bucks!
+[14:00:49] mstr3: !scramble_osu
+[14:00:49] sheppsubot: Unscramble this player name: semc weasuoae
+[14:00:55] mstr3: awesome sauce
+[14:00:55] sheppsubot: @MSTR3 You got it right! awesome sauce was the player name. Drake You've won 73 Becky Bucks!
+[14:00:56] mstr3: !scramble_osu
+[14:00:56] sheppsubot: Unscramble this player name: maruilte
+[14:00:59] macstr0yer: alumetri
+[14:01:00] sheppsubot: @Macstr0yer You got it right! Alumetri was the player name. Drake You've won 58 Becky Bucks!
+[14:01:04] macstr0yer: bruh
+[14:01:05] mstr3: !scramble_osu 󠀀
+[14:01:05] sheppsubot: Unscramble this player name: aonnay
+[14:01:14] macstr0yer: nanoya
+[14:01:14] sheppsubot: @Macstr0yer You got it right! nanoya was the player name. Drake You've won 43 Becky Bucks!
+[14:01:20] mstr3: !scramble_osu
+[14:01:20] sheppsubot: Unscramble this player name: ntexyz
+[14:01:23] macstr0yer: zyntexz
+[14:01:27] mstr3: zyntex
+[14:01:27] sheppsubot: @MSTR3 You got it right! Zyntex was the player name. Drake You've won 29 Becky Bucks!
+[14:01:27] macstr0yer: Chatting
+[14:01:29] mstr3: !scramble_osu
+[14:01:29] sheppsubot: Unscramble this player name: uuiahorok
+[14:01:30] getchanned: !afk btmcLeave bed
+[14:01:31] sheppsubot: @getChanned Your afk has been set.
+[14:01:38] macstr0yer: !scramble_osu
+[14:01:45] macstr0yer: raikouhou
+[14:01:45] sheppsubot: @Macstr0yer You got it right! Raikouhou was the player name. Drake You've won 36 Becky Bucks!
+[14:01:52] mstr3: !scramble_osu 󠀀
+[14:01:52] sheppsubot: Unscramble this player name: ikuwiakay
+[14:02:07] macstr0yer: !hint
+[14:02:10] macstr0yer: !hint_osu
+[14:02:10] sheppsubot: Here's a hint (player name): w????????
+[14:02:16] mans_dead: omg edge i missed you linglong
+[14:02:25] macstr0yer: Hmm
+[14:02:27] macstr0yer: !hint_osu
+[14:02:27] sheppsubot: Here's a hint (player name): wa???????
+[14:02:43] mans_dead: milwauke
+[14:02:55] macstr0yer: !hint_osu ͏
+[14:02:55] sheppsubot: Here's a hint (player name): wak??????
+[14:02:55] mstr3: wakaiyuki
+[14:02:57] sheppsubot: @MSTR3 You got it right! WakaiYuki was the player name. Drake You've won 29 Becky Bucks!
+[14:02:57] mans_dead: oo player
+[14:02:59] mans_dead: haha silly me
+[14:03:01] mstr3: !scramble_osu
+[14:03:01] sheppsubot: Unscramble this player name: clbrunpa
+[14:03:14] macstr0yer: !hint_osu
+[14:03:14] sheppsubot: Here's a hint (player name): b???????
+[14:03:23] macstr0yer: blancpur
+[14:03:23] sheppsubot: @Macstr0yer You got it right! BlancPur was the player name. Drake You've won 39 Becky Bucks!
+[14:03:26] mstr3: !scramble_osu 󠀀
+[14:03:27] sheppsubot: Unscramble this player name: ucu ret
+[14:03:28] macstr0yer: osuWHO
+[14:03:37] mstr3: ur cute
+[14:03:37] sheppsubot: @MSTR3 You got it right! ur cute was the player name. Drake You've won 50 Becky Bucks!
+[14:03:45] noelletgs: aw thanks
+[14:03:49] mstr3: @macstr0yer DTFL on union guy iirc
+[14:03:51] macstr0yer: nekoNc
+[14:04:04] macstr0yer: o hold up is that jot_bab
+[14:04:07] noelletgs: yes
+[14:04:15] mstr3: !scramble_osu
+[14:04:15] sheppsubot: Unscramble this player name: inanje
+[14:04:28] macstr0yer: eninja
+[14:04:29] macstr0yer: Chatting
+[14:04:31] macstr0yer: !hint_osu
+[14:04:31] sheppsubot: Here's a hint (player name): n?????
+[14:04:34] noelletgs: ninjae
+[14:04:36] noelletgs: Chatting
+[14:04:49] macstr0yer: Bruhge
+[14:04:50] macstr0yer: !hint_osu
+[14:04:50] sheppsubot: Here's a hint (player name): ne????
+[14:05:26] macstr0yer: !hint_osu ͏
+[14:05:26] sheppsubot: Here's a hint (player name): nei???
+[14:05:31] macstr0yer: neijan
+[14:05:34] macstr0yer: guh
+[14:05:44] macstr0yer: neinaj
+[14:05:49] macstr0yer: I give up ICANT
+[14:05:57] frumpy4: neianj
+[14:06:05] noelletgs: neijna
+[14:06:07] frumpy4: neinja
+[14:06:07] sheppsubot: @frumpy4 You got it right! Neinja was the player name. Drake You've won 14 Becky Bucks!
+[14:06:11] noelletgs: bro who
+[14:06:15] macstr0yer: literally osuWHO
+[14:06:19] frumpy4: !bal
+[14:06:19] sheppsubot: frumpy4 currently has 16360 Becky Bucks.
+[14:06:22] mstr3: !scramble_osu 󠀀
+[14:06:22] sheppsubot: Unscramble this player name: s at e[mr]
+[14:06:26] macstr0yer: [master]
+[14:06:31] macstr0yer: [ master ]
+[14:06:31] sheppsubot: @Macstr0yer You got it right! [ Master ] was the player name. Drake You've won 72 Becky Bucks!
+[14:06:35] mstr3: !scramble_osu
+[14:06:35] sheppsubot: Unscramble this player name: iik sdiioohb
+[14:06:41] frumpy4: skibidi
+[14:06:41] macstr0yer: !hint_osu
+[14:06:41] sheppsubot: Here's a hint (player name): s???????????
+[14:07:10] frumpy4: skibidi ohio
+[14:07:10] sheppsubot: @frumpy4 You got it right! Skibidi Ohio was the player name. Drake You've won 88 Becky Bucks!
+[14:07:17] frumpy4: lol
+[14:07:19] macstr0yer: !scramble_osu
+[14:07:19] sheppsubot: Unscramble this player name: ankxz
+[14:07:23] macstr0yer: aknzx
+[14:07:23] sheppsubot: @Macstr0yer You got it right! aknzx was the player name. Drake You've won 32 Becky Bucks!
+[14:07:24] macstr0yer: Chatting
+[14:07:38] mstr3: !scramble_osu 󠀀
+[14:07:38] sheppsubot: Unscramble this player name: paini_i
+[14:07:38] macstr0yer: !scramble_osu
+[14:07:41] mstr3: napii_
+[14:07:48] macstr0yer: napiii_
+[14:07:48] sheppsubot: @Macstr0yer You got it right! NaPiii_ was the player name. Drake You've won 56 Becky Bucks!
+[14:07:51] noelletgs: lol
+[14:07:51] macstr0yer: 3 is guh
+[14:08:01] mstr3: buh
+[14:08:03] mstr3: !scramble_osu
+[14:08:03] sheppsubot: Unscramble this player name: hlbpoah
+[14:08:08] teamyosh: tuh
+[14:08:21] macstr0yer: pablohh
+[14:08:21] sheppsubot: @Macstr0yer You got it right! Pablohh was the player name. Drake You've won 34 Becky Bucks!
+[14:08:24] mstr3: !scramble_osu 󠀀
+[14:08:24] sheppsubot: Unscramble this player name: ctithawe
+[14:08:32] macstr0yer: !hint_osu
+[14:08:32] sheppsubot: Here's a hint (player name): w???????
+[14:08:35] macstr0yer: whitecat
+[14:08:35] sheppsubot: @Macstr0yer You got it right! WhiteCat was the player name. Drake You've won 50 Becky Bucks!
+[14:08:38] mstr3: !scramble_osu
+[14:08:39] sheppsubot: Unscramble this player name: kemneonniylbyu
+[14:08:45] macstr0yer: buh
+[14:08:47] macstr0yer: !hint_osu
+[14:08:47] sheppsubot: Here's a hint (player name): b?????????????
+[14:08:58] macstr0yer: !hint_osu ͏
+[14:08:58] sheppsubot: Here's a hint (player name): bu????????????
+[14:09:07] mstr3: bunnylikemoney
+[14:09:07] sheppsubot: @MSTR3 You got it right! bunnylikemoney was the player name. Drake You've won 77 Becky Bucks!
+[14:09:08] mstr3: !scramble_osu
+[14:09:08] sheppsubot: Unscramble this player name: dceur
+[14:09:15] macstr0yer: cedru
+[14:09:15] sheppsubot: @Macstr0yer You got it right! cedru was the player name. Drake You've won 24 Becky Bucks!
+[14:09:17] mstr3: !scramble_osu 󠀀
+[14:09:18] sheppsubot: Unscramble this player name: hhsqe
+[14:09:33] macstr0yer: !hint_osu
+[14:09:33] sheppsubot: Here's a hint (player name): h????
+[14:09:36] macstr0yer: om
+[14:09:36] hroldddpm: hhqse
+[14:09:46] noelletgs: hqshe
+[14:09:46] sheppsubot: @NoelleTGS You got it right! hqshe was the player name. Drake You've won 29 Becky Bucks!
+[14:09:53] mstr3: !scramble_osu
+[14:09:53] sheppsubot: Unscramble this player name: llwoeskr
+[14:09:57] macstr0yer: skrowell
+[14:09:58] sheppsubot: @Macstr0yer You got it right! Skrowell was the player name. Drake You've won 38 Becky Bucks!
+[14:09:59] mstr3: !scramble_osu 󠀀
+[14:09:59] sheppsubot: Unscramble this player name: gfksy
+[14:10:03] macstr0yer: fgsky
+[14:10:03] sheppsubot: @Macstr0yer You got it right! FGSky was the player name. Drake You've won 28 Becky Bucks!
+[14:10:03] mstr3: fgsky
+[14:10:04] hroldddpm: Fgsk7
+[14:10:04] macstr0yer: Pogpega
+[14:10:06] mstr3: !scramble_osu
+[14:10:06] sheppsubot: Unscramble this player name: slaelxadnl
+[14:10:13] macstr0yer: !hint_osu
+[14:10:13] sheppsubot: Here's a hint (player name): a?????????
+[14:10:39] hroldddpm: !time
+[14:10:52] macstr0yer: !hint_osu ͏
+[14:10:52] sheppsubot: Here's a hint (player name): al????????
+[14:11:01] frumpy4: alllexsander
+[14:11:21] macstr0yer: alllexsande
+[14:11:29] macstr0yer: buhFlipAlmostExplode
+[14:11:39] macstr0yer: !hint_osu
+[14:11:39] sheppsubot: Here's a hint (player name): ale???????
+[14:11:44] noelletgs: wow
+[14:11:48] hroldddpm: Huh
+[14:12:03] macstr0yer: alexllands
+[14:12:06] sheppsubot: Time is up! The player name was alexsandll
+[14:12:08] macstr0yer: 4Shrug
+[14:12:09] mstr3: !scramble_osu 󠀀
+[14:12:09] sheppsubot: Unscramble this player name: dym
+[14:12:11] macstr0yer: osuWHO
+[14:12:13] macstr0yer: ymd
+[14:12:14] sheppsubot: @Macstr0yer You got it right! YMD was the player name. Drake You've won 17 Becky Bucks!
+[14:12:14] frumpy4: alex sandal
+[14:12:17] mstr3: !scramble_osu
+[14:12:17] sheppsubot: Unscramble this player name: udciw
+[14:12:20] mstr3: wudci
+[14:12:20] noelletgs: wudciale
+[14:12:21] sheppsubot: @MSTR3 You got it right! wudci was the player name. Drake You've won 24 Becky Bucks!
+[14:12:22] noelletgs: FUCK
+[14:12:24] mstr3: wudci 󠀀
+[14:12:25] mstr3: !scramble_osu
+[14:12:26] sheppsubot: Unscramble this player name: edf
+[14:12:28] mstr3: def
+[14:12:28] sheppsubot: @MSTR3 You got it right! def was the player name. Drake You've won 24 Becky Bucks!
+[14:12:28] macstr0yer: fed
+[14:12:30] mstr3: !scramble_osu
+[14:12:31] sheppsubot: Unscramble this player name: iod iiisbhko
+[14:12:31] macstr0yer: fed om
+[14:12:31] noelletgs: i still had text in my chatbar 😭
+[14:12:34] hroldddpm: Def
+[14:12:38] macstr0yer: !hint_osu
+[14:12:38] sheppsubot: Here's a hint (player name): s???????????
+[14:12:39] hroldddpm: efd
+[14:12:44] macstr0yer: skibidi ohio
+[14:12:44] sheppsubot: @Macstr0yer You got it right! Skibidi Ohio was the player name. Drake You've won 70 Becky Bucks!
+[14:12:49] macstr0yer: I've played these games before bruh
+[14:12:56] mstr3: !scramble_osu 󠀀
+[14:12:56] sheppsubot: Unscramble this player name: apnoayontt
+[14:13:00] macstr0yer: nyanpotato
+[14:13:00] sheppsubot: @Macstr0yer You got it right! NyanPotato was the player name. Drake You've won 72 Becky Bucks!
+[14:13:02] mstr3: !scramble_osu
+[14:13:02] sheppsubot: Unscramble this player name: neebkounymnily
+[14:13:06] macstr0yer: bunnylikemoney
+[14:13:06] sheppsubot: @Macstr0yer You got it right! bunnylikemoney was the player name. Drake You've won 112 Becky Bucks!
+[14:13:08] mstr3: !scramble_osu 󠀀
+[14:13:09] sheppsubot: Unscramble this player name: umita
+[14:13:13] macstr0yer: 112 like the number
+[14:13:15] macstr0yer: Utami
+[14:13:15] sheppsubot: @Macstr0yer You got it right! Utami was the player name. Drake You've won 20 Becky Bucks!
+[14:13:16] hroldddpm: Utami
+[14:13:19] mstr3: !scramble_osu
+[14:13:19] sheppsubot: Unscramble this player name: znuatj
+[14:13:22] macstr0yer: juztan
+[14:13:23] sheppsubot: @Macstr0yer You got it right! Juztan was the player name. Drake You've won 34 Becky Bucks!
+[14:13:24] mstr3: !scramble_osu 󠀀
+[14:13:24] sheppsubot: Unscramble this player name: -idn-
+[14:13:28] macstr0yer: -din-
+[14:13:28] sheppsubot: @Macstr0yer You got it right! -Din- was the player name. Drake You've won 32 Becky Bucks!
+[14:13:31] mstr3: !scramble_osu
+[14:13:31] sheppsubot: Unscramble this player name: tposaol
+[14:13:34] macstr0yer: apostol
+[14:13:34] mstr3: apostol
+[14:13:34] sheppsubot: @Macstr0yer You got it right! Apostol was the player name. Drake You've won 45 Becky Bucks!
+[14:13:36] mstr3: !scramble_osu
+[14:13:36] sheppsubot: Unscramble this player name: ilugfaytnn
+[14:13:41] mstr3: flyingtuna
+[14:13:41] sheppsubot: @MSTR3 You got it right! FlyingTuna was the player name. Drake You've won 48 Becky Bucks!
+[14:13:43] mstr3: !scramble_osu
+[14:13:43] sheppsubot: Unscramble this player name: oactnobemi
+[14:13:51] macstr0yer: !hint_osu
+[14:13:51] sheppsubot: Here's a hint (player name): a?????????
+[14:14:02] macstr0yer: Hmm
+[14:14:05] macstr0yer: !hint_osu
+[14:14:05] sheppsubot: Here's a hint (player name): ai????????
+[14:14:06] mstr3: aimbotcone
+[14:14:07] sheppsubot: @MSTR3 You got it right! aimbotcone was the player name. Drake You've won 51 Becky Bucks!
+[14:14:09] mstr3: !scramble_osu
+[14:14:09] sheppsubot: Unscramble this player name: edebnfndor sie
+[14:14:09] macstr0yer: ⭕
+[14:14:21] macstr0yer: !hint_osu
+[14:14:21] sheppsubot: Here's a hint (player name): f?????????????
+[14:14:26] macstr0yer: freddie benson
+[14:14:26] sheppsubot: @Macstr0yer You got it right! Freddie Benson was the player name. Drake You've won 94 Becky Bucks!
+[14:14:29] mstr3: !scramble_osu 󠀀
+[14:14:29] sheppsubot: Unscramble this player name: tyo37sh
+[14:14:36] macstr0yer: shyot37
+[14:14:38] macstr0yer: shiii
+[14:14:40] macstr0yer: shyot73
+[14:14:40] sheppsubot: @Macstr0yer You got it right! Shyot73 was the player name. Drake You've won 28 Becky Bucks!
+[14:14:42] mstr3: !scramble_osu
+[14:14:42] sheppsubot: Unscramble this player name: keioktt
+[14:14:47] macstr0yer: tekkito
+[14:14:47] sheppsubot: @Macstr0yer You got it right! tekkito was the player name. Drake You've won 39 Becky Bucks!
+[14:14:49] mstr3: !scramble_osu 󠀀
+[14:14:49] sheppsubot: Unscramble this player name: tcoeoanbim
+[14:14:55] mstr3: aimbotcone
+[14:14:55] sheppsubot: @MSTR3 You got it right! aimbotcone was the player name. Drake You've won 40 Becky Bucks!
+[14:14:56] mstr3: !scramble_osu
+[14:14:56] sheppsubot: Unscramble this player name: inieflle
+[14:14:56] macstr0yer: !beckybucks
+[14:14:59] macstr0yer: lifeline
+[14:15:00] sheppsubot: @Macstr0yer You got it right! lifeline was the player name. Drake You've won 51 Becky Bucks!
+[14:15:02] mstr3: !scramble_osu 󠀀
+[14:15:02] sheppsubot: Unscramble this player name: eitefmma
+[14:15:24] macstr0yer: !hint_osu
+[14:15:24] sheppsubot: Here's a hint (player name): f???????
+[14:15:37] macstr0yer: !bal
+[14:15:37] sheppsubot: macstr0yer currently has 43229 Becky Bucks.
+[14:15:55] macstr0yer: !hint_osu
+[14:15:55] sheppsubot: Here's a hint (player name): fa??????
+[14:16:24] macstr0yer: !hint_osu ͏
+[14:16:24] sheppsubot: Here's a hint (player name): fam?????
+[14:16:37] macstr0yer: fametime
+[14:16:37] sheppsubot: @Macstr0yer You got it right! Fametime was the player name. Drake You've won 32 Becky Bucks!
+[14:16:43] macstr0yer: osuWHO
+[14:16:49] macstr0yer: !scramble_osu
+[14:16:49] sheppsubot: Unscramble this player name: elrteams
+[14:16:58] macstr0yer: !hint_osu
+[14:16:59] sheppsubot: Here's a hint (player name): m???????
+[14:16:59] darkdylandev: !bal
+[14:17:00] sheppsubot: darkdylandev currently has 77 Becky Bucks.
+[14:17:04] darkdylandev: im poor
+[14:17:08] mstr3: malteser
+[14:17:09] sheppsubot: @MSTR3 You got it right! MALTESER was the player name. Drake You've won 34 Becky Bucks!
+[14:17:11] mstr3: !scramble_osu
+[14:17:11] sheppsubot: Unscramble this player name: ecngbnatriim
+[14:17:15] macstr0yer: intercambing
+[14:17:15] sheppsubot: @Macstr0yer You got it right! Intercambing was the player name. Drake You've won 77 Becky Bucks!
+[14:17:18] mstr3: !scramble_osu 󠀀
+[14:17:18] sheppsubot: Unscramble this player name: yzqaq
+[14:17:21] mstr3: zaqqy
+[14:17:21] sheppsubot: @MSTR3 You got it right! Zaqqy was the player name. Drake You've won 40 Becky Bucks!
+[14:17:23] macstr0yer: The intercambing method monkaW
+[14:17:23] mstr3: !scramble_osu
+[14:17:23] sheppsubot: Unscramble this player name: deesqu
+[14:17:29] mstr3: desuqe
+[14:17:29] sheppsubot: @MSTR3 You got it right! desuqe was the player name. Drake You've won 48 Becky Bucks!
+[14:17:31] mstr3: !scramble_osu
+[14:17:32] sheppsubot: Unscramble this player name: i4lly2w10
+[14:17:37] macstr0yer: willy4210
+[14:17:41] macstr0yer: willy1024
+[14:17:43] mstr3: willy2410
+[14:17:43] macstr0yer: om
+[14:17:46] darkdylandev: 0214?
+[14:17:52] macstr0yer: willy0214
+[14:17:52] mstr3: willy0214
+[14:17:52] sheppsubot: @Macstr0yer You got it right! willy0214 was the player name. Drake You've won 72 Becky Bucks!
+[14:17:55] mstr3: !scramble_osu
+[14:17:55] sheppsubot: Unscramble this player name: mubre
+[14:17:55] macstr0yer: I guess Chatting
+[14:17:58] macstr0yer: umber
+[14:17:58] mstr3: umbre
+[14:17:58] sheppsubot: @MSTR3 You got it right! Umbre was the player name. Drake You've won 32 Becky Bucks!
+[14:17:59] macstr0yer: Pogpega
+[14:18:03] mstr3: !scramble_osu
+[14:18:03] sheppsubot: Unscramble this player name: tcconrae
+[14:18:14] macstr0yer: !hint_osu
+[14:18:14] sheppsubot: Here's a hint (player name): c???????
+[14:18:38] hroldddpm: Concate
+[14:18:39] macstr0yer: Hmm ThinkL ❓ ThinkR
+[14:18:42] darkdylandev: !scramble
+[14:18:42] sheppsubot: Unscramble this word: ofernlcite
+[14:18:53] macstr0yer: !hint_osu
+[14:18:53] sheppsubot: Here's a hint (player name): cr??????
+[14:19:21] macstr0yer: !hint_osu ͏
+[14:19:22] sheppsubot: Here's a hint (player name): cra?????
+[14:19:29] darkdylandev: !hint
+[14:19:29] sheppsubot: Here's a hint (word): r?????????
+[14:19:36] macstr0yer: reflection
+[14:19:36] sheppsubot: @Macstr0yer You got it right! reflection was the word. Drake You've won 45 Becky Bucks!
+[14:19:46] hroldddpm: !hint_osu
+[14:19:46] sheppsubot: Here's a hint (player name): crac????
+[14:19:52] hroldddpm: Crack
+[14:19:56] macstr0yer: one grack
+[14:19:58] mstr3: cracento
+[14:19:58] sheppsubot: @MSTR3 You got it right! Cracento was the player name. Drake You've won 19 Becky Bucks!
+[14:20:00] mstr3: !scramble_osu
+[14:20:00] sheppsubot: Unscramble this player name: xctbearose
+[14:20:05] mstr3: asecretbox
+[14:20:05] sheppsubot: @MSTR3 You got it right! ASecretBox was the player name. Drake You've won 48 Becky Bucks!
+[14:20:07] mstr3: !scramble_osu
+[14:20:07] sheppsubot: Unscramble this player name: kyusai
+[14:20:14] macstr0yer: saiyku
+[14:20:14] sheppsubot: @Macstr0yer You got it right! Saiyku was the player name. Drake You've won 43 Becky Bucks!
+[14:20:15] hroldddpm: Saiyku
+[14:20:22] mstr3: !scramble_osu 󠀀
+[14:20:22] sheppsubot: Unscramble this player name: kaxzn
+[14:20:26] mstr3: aknzx
+[14:20:27] sheppsubot: @MSTR3 You got it right! aknzx was the player name. Drake You've won 32 Becky Bucks!
+[14:20:27] macstr0yer: !scramble
+[14:20:28] sheppsubot: Unscramble this word: uxslae
+[14:20:29] mstr3: !scramble_osu
+[14:20:30] sheppsubot: Unscramble this player name: maiut
+[14:20:31] macstr0yer: sexual
+[14:20:31] sheppsubot: @Macstr0yer You got it right! sexual was the word. Drake You've won 60 Becky Bucks!
+[14:20:34] macstr0yer: Susge
+[14:20:37] macstr0yer: utami
+[14:20:37] sheppsubot: @Macstr0yer You got it right! Utami was the player name. Drake You've won 40 Becky Bucks!
+[14:20:40] mstr3: !scramble_osu 󠀀
+[14:20:40] sheppsubot: Unscramble this player name: noygloupto
+[14:20:44] mstr3: nyanpotato
+[14:20:45] frumpy4: gloup
+[14:20:48] macstr0yer: glorp
+[14:20:50] macstr0yer: !hint_osu
+[14:20:50] sheppsubot: Here's a hint (player name): l?????????
+[14:21:00] noelletgs: @sheppsubot oh it's WORD 😭 i was about to say how tf is that a valid username
+[14:21:19] noelletgs: wow nevermind it is a valid username anyways
+[14:21:25] macstr0yer: yeah the first valid thing will be considered when two quizes are going at once guh
+[14:21:26] noelletgs: my next namechange coming up
+[14:21:35] macstr0yer: !hint_osu
+[14:21:35] sheppsubot: Here's a hint (player name): lp????????
+[14:21:59] macstr0yer: !hint_osu ͏
+[14:21:59] sheppsubot: Here's a hint (player name): lpo???????
+[14:22:02] macstr0yer: osuWHO
+[14:22:40] sheppsubot: Time is up! The player name was lPogonyuto
+[14:22:48] darkdylandev: osuWHO
+[14:22:50] mstr3: !scramble_osu
+[14:22:50] sheppsubot: Unscramble this player name: rilcrle
+[14:23:02] hroldddpm: Crille
+[14:23:03] darkdylandev: criller
+[14:23:03] sheppsubot: @darkdylandev You got it right! criller was the player name. Drake You've won 50 Becky Bucks!
+[14:23:05] mstr3: !scramble_osu 󠀀
+[14:23:05] sheppsubot: Unscramble this player name: p_naiii
+[14:23:11] mstr3: napiii_
+[14:23:11] sheppsubot: @MSTR3 You got it right! NaPiii_ was the player name. Drake You've won 45 Becky Bucks!
+[14:23:13] mstr3: !scramble_osu
+[14:23:13] sheppsubot: Unscramble this player name: tcomnihoc
+[14:23:21] mstr3: chocomint
+[14:23:21] sheppsubot: @MSTR3 You got it right! chocomint was the player name. Drake You've won 50 Becky Bucks!
+[14:23:23] mstr3: !scramble_osu
+[14:23:23] sheppsubot: Unscramble this player name: hccnotiom
+[14:23:29] darkdylandev: bru
+[14:23:30] hroldddpm: Chocomint
+[14:23:30] sheppsubot: @hroldddpm You got it right! chocomint was the player name. Drake You've won 43 Becky Bucks!
+[14:23:33] mstr3: lol
+[14:23:35] mstr3: !scramble_osu
+[14:23:35] hroldddpm: Bruh twice
+[14:23:35] sheppsubot: Unscramble this player name: yilr
+[14:23:44] hroldddpm: Ilyr
+[14:24:18] hroldddpm: Iyri
+[14:24:38] hroldddpm: Ryli
+[14:24:40] brew728: liry
+[14:24:50] brew728: rily
+[14:24:58] brew728: yirl
+[14:25:04] hroldddpm: Lryi
+[14:25:09] brew728: this player isnt real
+[14:25:23] hroldddpm: Deleted user om
+[14:25:35] sheppsubot: Time is up! The player name was iryl
+[14:25:44] brew728: !scramble_osu
+[14:25:44] sheppsubot: Unscramble this player name: ylir
+[14:25:48] brew728: bruh
+[14:25:49] noelletgs: LOL
+[14:25:51] hroldddpm: Bruh
+[14:25:52] mstr3: iryl
+[14:25:53] sheppsubot: @MSTR3 You got it right! iryl was the player name. Drake You've won 29 Becky Bucks!
+[14:25:56] mstr3: !scramble_osu
+[14:25:57] sheppsubot: Unscramble this player name: noaany
+[14:26:04] brew728: nanoya
+[14:26:04] sheppsubot: @brew728 You got it right! nanoya was the player name. Drake You've won 24 Becky Bucks!
+[14:26:06] mstr3: !scramble_osu 󠀀
+[14:26:06] sheppsubot: Unscramble this player name: ylir
+[14:26:10] mstr3: iryl
+[14:26:10] sheppsubot: @MSTR3 You got it right! iryl was the player name. Drake You've won 29 Becky Bucks!
+[14:26:13] mstr3: !scramble_osu
+[14:26:13] sheppsubot: Unscramble this player name: -nved
+[14:26:25] noelletgs: @sheppsubot sheppsu fix randomness
+[14:27:28] mstr3: !hint_osu
+[14:27:28] sheppsubot: Here's a hint (player name): -????
+[14:27:36] noelletgs: -devn
+[14:27:36] sheppsubot: @NoelleTGS You got it right! -DEVN was the player name. Drake You've won 26 Becky Bucks!
+[14:27:42] mstr3: !scramble_osu
+[14:27:42] sheppsubot: Unscramble this player name: mhotincco
+[14:27:46] mstr3: chocomint
+[14:27:46] sheppsubot: @MSTR3 You got it right! chocomint was the player name. Drake You've won 72 Becky Bucks!
+[14:27:47] mstr3: !scramble_osu
+[14:27:47] sheppsubot: Unscramble this player name: ynpotoanat
+[14:27:53] mstr3: nyanpotato
+[14:27:53] sheppsubot: @MSTR3 You got it right! NyanPotato was the player name. Drake You've won 72 Becky Bucks!
+[14:27:53] hroldddpm: Nyanpotato
+[14:27:55] mstr3: !scramble_osu
+[14:27:55] sheppsubot: Unscramble this player name: fccaheopo
+[14:28:25] mstr3: chocopafe
+[14:28:26] sheppsubot: @MSTR3 You got it right! ChocoPafe was the player name. Drake You've won 36 Becky Bucks!
+[14:28:27] mstr3: !scramble_osu
+[14:28:28] sheppsubot: Unscramble this player name: rhea_
+[14:28:38] hroldddpm: _rhea
+[14:29:17] hroldddpm: Ahre_
+[14:30:28] sheppsubot: Time is up! The player name was Hera_
+[14:30:47] hroldddpm: !scramble_osu
+[14:30:47] sheppsubot: Unscramble this player name: zaa-wd
+[14:31:48] mstr3: -dawza
+[14:31:54] mstr3: dawza-
+[14:31:54] sheppsubot: @MSTR3 You got it right! dawza- was the player name. Drake You've won 24 Becky Bucks!
+[14:32:02] mstr3: !scramble_osu
+[14:32:02] sheppsubot: Unscramble this player name: awdz-a
+[14:32:05] mstr3: dawza-
+[14:32:05] sheppsubot: @MSTR3 You got it right! dawza- was the player name. Drake You've won 43 Becky Bucks!
+[14:32:07] mstr3: !scramble_osu
+[14:32:07] sheppsubot: Unscramble this player name: retm ]s [a
+[14:32:14] mstr3: [ master ]
+[14:32:15] sheppsubot: @MSTR3 You got it right! [ Master ] was the player name. Drake You've won 56 Becky Bucks!
+[14:32:16] mstr3: !scramble_osu
+[14:32:16] sheppsubot: Unscramble this player name: ry etl rwhospra
+[14:34:16] sheppsubot: Time is up! The player name was worst hr player
+[14:34:35] fakie_420: !commands
+[14:34:35] nightbot: @fakie_420 -> The bot commands for this channel are available at https://nightbot.tv/t/btmc/commands
+[14:37:06] darkdylandev: damn they're almost all gone
+[14:37:49] darkdylandev: !scramble
+[14:37:50] sheppsubot: Unscramble this word: onaec
+[14:38:28] darkdylandev: ocean
+[14:38:28] sheppsubot: @darkdylandev You got it right! ocean was the word. Drake You've won 30 Becky Bucks!
+[14:38:32] darkdylandev: !scramble
+[14:38:32] sheppsubot: Unscramble this word: slaet
+[14:38:38] darkdylandev: tales
+[14:38:43] darkdylandev: slate
+[14:39:00] darkdylandev: lates
+[14:39:21] darkdylandev: tesla
+[14:39:37] darkdylandev: salte
+[14:39:39] darkdylandev: ?
+[14:39:44] darkdylandev: etals
+[14:39:55] darkdylandev: idk man
+[14:39:56] darkdylandev: !hint
+[14:39:56] sheppsubot: Here's a hint (word): s????
+[14:40:10] darkdylandev: sealt
+[14:40:25] darkdylandev: steal
+[14:40:25] sheppsubot: @darkdylandev You got it right! steal was the word. Drake You've won 20 Becky Bucks!
+[14:40:30] darkdylandev: im so stupid
+[14:41:53] brew728: !scramble_osu
+[14:41:53] sheppsubot: Unscramble this player name: ieletfr rr
+[14:42:05] brew728: !hint
+[14:42:13] darkdylandev: !hint_osu
+[14:42:13] sheppsubot: Here's a hint (player name): f?????????
+[14:42:21] darkdylandev: ferret irl
+[14:42:22] sheppsubot: @darkdylandev You got it right! ferret irl was the player name. Drake You've won 72 Becky Bucks!
+[14:42:28] darkdylandev: !scramble_osu
+[14:42:28] sheppsubot: Unscramble this player name: matiu
+[14:43:13] darkdylandev: utiba but with an m
+[14:43:25] darkdylandev: BrainSlug
+[14:43:55] furriichan: utami
+[14:43:55] sheppsubot: @furriichan You got it right! Utami was the player name. Drake You've won 28 Becky Bucks!
+[14:44:18] darkdylandev: Drake
+[14:44:30] darkdylandev: maybe i got alzheimer who knows
+[14:44:40] darkdylandev: !scramble_osu
+[14:44:40] sheppsubot: Unscramble this player name: kcrhea[r]
+[14:44:47] darkdylandev: [karcher]
+[14:44:47] sheppsubot: @darkdylandev You got it right! [Karcher] was the player name. Drake You've won 43 Becky Bucks!
+[14:44:52] darkdylandev: !scramble_osu
+[14:44:52] sheppsubot: Unscramble this player name: qhshe
+[14:45:53] darkdylandev: !hint_osu
+[14:45:53] sheppsubot: Here's a hint (player name): h????
+[14:46:03] darthpao: !commands
+[14:46:03] nightbot: @darthpao -> The bot commands for this channel are available at https://nightbot.tv/t/btmc/commands
+[14:46:21] darthpao: !skin
+[14:46:24] darthpao: !skins
+[14:46:41] ultim4_: hshqe
+[14:46:52] sheppsubot: Time is up! The player name was hqshe
+[14:46:52] ultim4_: ?
+[14:46:54] ultim4_: bro
+[14:46:55] noelletgs: @darthpao https://skins.btmc.live/
+[14:47:07] darthpao: tyty
+[14:47:09] ultim4_: !scramble_osu
+[14:47:10] sheppsubot: Unscramble this player name: vumixily
+[14:47:41] ultim4_: !hint_osu
+[14:47:41] sheppsubot: Here's a hint (player name): v???????
+[14:49:10] sheppsubot: Time is up! The player name was vixylium
+[14:49:57] greatpandy: btmcPat
+[14:50:42] florin1246: https://x.com/ethanv1992/status/2064788528828186812 watameBob
+[14:56:10] aeonim: !scramble_anime
+[14:56:10] sheppsubot: Unscramble this anime: laiycb n:rabvmeyd
+[14:56:35] aeonim: !hint_anime
+[14:56:35] sheppsubot: Here's a hint (anime): d????????????????
+[14:56:57] aeonim: !hint_anime
+[14:56:57] sheppsubot: Here's a hint (anime): de???????????????
+[14:57:05] aeonim: !hint_anime
+[14:57:05] sheppsubot: Here's a hint (anime): dev??????????????
+[14:57:32] aeonim: Hmm
+[14:58:04] aeonim: !hint_anime
+[14:58:04] sheppsubot: Here's a hint (anime): devi?????????????
+[14:58:09] aeonim: oh
+[14:58:10] sheppsubot: Time is up! The anime was Devilman: Crybaby
+[14:58:46] aeonim: !scramble_anime
+[14:58:46] sheppsubot: Unscramble this anime: j cdzrure:euessta brrsvdadn'as aousoeji rrtt
+[14:58:56] aeonim: jojo'z bizarre adventure: stardust crusaders
+[14:59:01] aeonim: jojo'z bizarre adventure: stardust crusader
+[14:59:18] aeonim: jojo'z bizarre adventure: diamond is unbreakable
+[14:59:30] aeonim: jojo's bizarre adventure: diamond is unbreakable
+[14:59:41] aeonim: jojo's bizarre adventure: stardust crusaders
+[14:59:41] sheppsubot: @Aeonim You got it right! JoJo's Bizarre Adventure: Stardust Crusaders was the anime. Drake You've won 339 Becky Bucks!
+[14:59:44] aeonim: ICANT
+[15:00:03] kamythol: gm
+[15:00:08] darkdylandev: gm
+[15:00:09] aeonim: gm
+[15:00:17] prodchay: so
+[15:00:20] prodchay: what happened to t he jobathon
+[15:00:28] aeonim: Pinned message
+[15:00:44] darkdylandev: i haven't watched that many animes, lets try
+[15:00:46] darkdylandev: !scramble_anime
+[15:00:46] sheppsubot: Unscramble this anime: akcla amodpmag agie aiuml
+[15:00:49] prodchay: oh
+[15:00:55] kamythol: what is the pinned message
+[15:01:05] prodchay: TL;DR: Ed got hacked. All access is currently restored, we're actively working on damage control. All revelant information can be found on the discord server: https://discord.gg/btmc
+[15:01:18] darkdylandev: !hint_anime
+[15:01:19] sheppsubot: Here's a hint (anime): p????????????????????????
+[15:02:04] aeonim: !hint_anime
+[15:02:04] sheppsubot: Here's a hint (anime): pu???????????????????????
+[15:02:12] aeonim: puella magi madoka magica
+[15:02:12] sheppsubot: @Aeonim You got it right! Puella Magi Madoka Magica was the anime. Drake You've won 127 Becky Bucks!
+[15:02:17] darkdylandev: wow
+[15:02:27] aeonim: !scramble_anime
+[15:02:28] sheppsubot: Unscramble this anime: nuihaasy
+[15:02:32] aeonim: inuyasha
+[15:02:32] sheppsubot: @Aeonim You got it right! InuYasha was the anime. Drake You've won 88 Becky Bucks!
+[15:02:35] aeonim: !scramble_anime
+[15:02:35] sheppsubot: Unscramble this anime: rc a fee oo2ernfiss
+[15:02:51] aeonim: !hint_anime
+[15:02:52] sheppsubot: Here's a hint (anime): f??????????????????
+[15:03:05] aeonim: !hint_anime
+[15:03:05] sheppsubot: Here's a hint (anime): fi?????????????????
+[15:03:45] aeonim: !hint_anime
+[15:03:45] prodchay: !tablet
+[15:03:45] sheppsubot: Here's a hint (anime): fir????????????????
+[15:03:52] prodchay: !peripherals
+[15:03:54] aeonim: !hint_anime
+[15:03:54] sheppsubot: Here's a hint (anime): fire???????????????
+[15:04:00] darkdylandev: fire force smth
+[15:04:00] aeonim: fire force season 2
+[15:04:01] sheppsubot: @Aeonim You got it right! Fire Force Season 2 was the anime. Drake You've won 99 Becky Bucks!
+[15:04:06] aeonim: Fire
+[15:04:08] aeonim: !scramble_anime
+[15:04:08] sheppsubot: Unscramble this anime: sia frel2seyi ia rt
+[15:04:14] aeonim: fairy tail series 2
+[15:04:14] sheppsubot: @Aeonim You got it right! Fairy Tail Series 2 was the anime. Drake You've won 125 Becky Bucks!
+[15:04:16] aeonim: !scramble_anime
+[15:04:17] sheppsubot: Unscramble this anime: etisd yle ssndn evhae
+[15:04:29] disconnected
+[15:04:29] Server connection timed out, reconnecting
+[15:04:32] connected
+[15:04:32] joined channel
+[15:04:42] aeonim: !hint_anime
+[15:04:42] sheppsubot: Here's a hint (anime): t????????????????????
+[15:05:23] aeonim: !hint_anime
+[15:05:23] sheppsubot: Here's a hint (anime): th???????????????????
+[15:05:32] aeonim: !hint_anime
+[15:05:32] sheppsubot: Here's a hint (anime): the??????????????????
+[15:05:34] aeonim: NOWAY
+[15:05:35] aeonim: NOWAY
+[15:05:37] aeonim: !hint_anime
+[15:05:37] sheppsubot: Here's a hint (anime): the ?????????????????
+[15:05:40] aeonim: !hint_anime
+[15:05:43] aeonim: !hint_anime
+[15:05:43] sheppsubot: Here's a hint (anime): the s????????????????
+[15:05:49] aeonim: the seven deadly sins
+[15:05:49] sheppsubot: @Aeonim You got it right! The Seven Deadly Sins was the anime. Drake You've won 176 Becky Bucks!
+[15:05:53] aeonim: !scramble_anime
+[15:05:53] sheppsubot: Unscramble this anime: nrgalo blda
+[15:05:58] aeonim: dragon ball
+[15:05:58] sheppsubot: @Aeonim You got it right! Dragon Ball was the anime. Drake You've won 97 Becky Bucks!
+[15:06:00] aeonim: !scramble_anime
+[15:06:00] sheppsubot: Unscramble this anime: t r preiea hs gn epiamvfondrhee:
+[15:06:12] aeonim: !hint_anime
+[15:06:12] sheppsubot: Here's a hint (anime): s???????????????????????????????
+[15:06:34] aeonim: !hint_anime
+[15:06:34] sheppsubot: Here's a hint (anime): se??????????????????????????????
+[15:06:53] aeonim: Seraph of the end: vampire reign
+[15:06:53] sheppsubot: @Aeonim You got it right! Seraph of the End: Vampire Reign was the anime. Drake You've won 198 Becky Bucks!
+[15:07:22] aeonim: !scramble_anime
+[15:07:22] sheppsubot: Unscramble this anime: iin--rrtrdefelagn
+[15:07:40] aeonim: !hint_anime
+[15:07:40] sheppsubot: Here's a hint (anime): r????????????????
+[15:07:45] aeonim: !hint_anime
+[15:07:46] sheppsubot: Here's a hint (anime): re???????????????
+[15:07:51] aeonim: !hint_anime
+[15:07:51] sheppsubot: Here's a hint (anime): ren??????????????
+[15:07:55] aeonim: oh right
+[15:07:58] aeonim: rent-a-girlfriend
+[15:07:58] sheppsubot: @Aeonim You got it right! Rent-a-Girlfriend was the anime. Drake You've won 154 Becky Bucks!
+[15:08:06] aeonim: !scramble_anime
+[15:08:06] sheppsubot: Unscramble this anime: a dnglbloar
+[15:08:10] aeonim: dragon ball
+[15:08:11] sheppsubot: @Aeonim You got it right! Dragon Ball was the anime. Drake You've won 121 Becky Bucks!
+[15:08:12] aeonim: !scramble_anime
+[15:08:12] sheppsubot: Unscramble this anime: ak a tctitnntao
+[15:08:17] aeonim: attack on titan
+[15:08:17] sheppsubot: @Aeonim You got it right! Attack on Titan was the anime. Drake You've won 165 Becky Bucks!
+[15:08:19] aeonim: !scramble_anime
+[15:08:19] sheppsubot: Unscramble this anime: ab rvelcoclk
+[15:08:23] aeonim: black butler
+[15:08:36] darkdylandev: black clover
+[15:08:36] sheppsubot: @darkdylandev You got it right! Black Clover was the anime. Drake You've won 92 Becky Bucks!
+[15:08:44] aeonim: !scramble_anime
+[15:08:44] sheppsubot: Unscramble this anime: e e rvna dde2nhp saositseeonrlm
+[15:08:50] enyoti: i fucking hate drivers bro
+[15:09:03] aeonim: !hint_anime
+[15:09:04] sheppsubot: Here's a hint (anime): t??????????????????????????????
+[15:09:15] enyoti: we're at a stoplight and bro in the lane to the right has his left turn signal on so i make space for him to pull in
+[15:09:18] enyoti: he doesn't
+[15:09:25] enyoti: red light*
+[15:09:35] aeonim: !hint_anime
+[15:09:35] sheppsubot: Here's a hint (anime): th?????????????????????????????
+[15:09:39] enyoti: so when it turns green i start slow to let him go
+[15:09:43] enyoti: he turns his turn signal off
+[15:09:44] enyoti: ok
+[15:09:49] enyoti: i go forward
+[15:09:53] enyoti: he changes lanes anyways
+[15:09:56] enyoti: like fuck you bro
+[15:10:40] prodchay: found a used 480 on ebay for 20 euros wtf
+[15:10:42] prodchay: Hmm
+[15:10:44] sheppsubot: Time is up! The anime was The Promised Neverland Season 2
+[15:10:50] enyoti: also
+[15:10:59] enyoti: i hate people who take forever to get into turning lanes
+[15:11:04] darkdylandev: @sheppsubot worst season ive ever seen
+[15:11:28] prodchay: @enyoti what about people who slow down before signaling Hmm
+[15:12:05] aeonim: !scramble_anime
+[15:12:05] sheppsubot: Unscramble this anime: cya eiorad ehmma
+[15:12:11] enyoti: slowing down is not really a big deal if you have a reason for it but if the reason is turning
+[15:12:16] aeonim: !hint_anime
+[15:12:16] sheppsubot: Here's a hint (anime): m???????????????
+[15:12:17] enyoti: you should be using your turn signal
+[15:12:19] enyoti: cuz that's what it's for
+[15:12:23] enyoti: to signal that you're turning
+[15:12:24] aeonim: my hero academia
+[15:12:25] sheppsubot: @Aeonim You got it right! My Hero Academia was the anime. Drake You've won 99 Becky Bucks!
+[15:12:29] aeonim: !scramble_anime
+[15:12:29] sheppsubot: Unscramble this anime: zrlad o angbl
+[15:12:42] darkdylandev: dragon ball z
+[15:12:42] sheppsubot: @darkdylandev You got it right! Dragon Ball Z was the anime. Drake You've won 143 Becky Bucks!
+[15:12:44] aeonim: !scramble_anime
+[15:12:44] sheppsubot: Unscramble this anime: i aaasmd!m
+[15:12:49] aeonim: maid sama!
+[15:12:49] sheppsubot: @Aeonim You got it right! Maid Sama! was the anime. Drake You've won 66 Becky Bucks!
+[15:12:51] aeonim: !scramble_anime
+[15:12:51] sheppsubot: Unscramble this anime: khyoau
+[15:12:52] enyoti: but regardless if they used the signal or not the motherfuckers just slow down in the lane and then wait for the last second to hop into the turning lane
+[15:12:53] aeonim: hyouka
+[15:12:53] sheppsubot: @Aeonim You got it right! Hyouka was the anime. Drake You've won 59 Becky Bucks!
+[15:12:56] enyoti: bitch
+[15:12:57] aeonim: !scramble_anime
+[15:12:57] sheppsubot: Unscramble this anime: g nhhwaiewuoytt eir
+[15:13:03] enyoti: guess who's not in the turning lane
+[15:13:04] enyoti: me
+[15:13:04] enyoti: why
+[15:13:05] aeonim: weathering with you
+[15:13:05] sheppsubot: @Aeonim You got it right! Weathering with You was the anime. Drake You've won 146 Becky Bucks!
+[15:13:07] enyoti: cuz i'm not turning
+[15:13:10] aeonim: !scramble_anime
+[15:13:10] sheppsubot: Unscramble this anime: ylc dnnr barnotlefpms dr o aonsea giaeu is
+[15:13:13] enyoti: so i'm waiting for your stupid ass to get in the turning lane
+[15:13:19] enyoti: so get in the fucking turning lane already
+[15:13:23] aeonim: !hint_anime
+[15:13:23] sheppsubot: Here's a hint (anime): r?????????????????????????????????????????
+[15:13:32] enyoti: use your signal and get out of the fucking way
+[15:13:39] aeonim: rascal does not dream of bunny girl senpai
+[15:13:39] sheppsubot: @Aeonim You got it right! Rascal Does Not Dream of Bunny Girl Senpai was the anime. Drake You've won 406 Becky Bucks!
+[15:13:44] darkdylandev: dayum
+[15:14:13] darkdylandev: bro you should try scrabble
+[15:14:54] aeonim: !scramble_anime
+[15:14:54] sheppsubot: Unscramble this anime: so atasssnsa orcidesismnoocsoas nalne
+[15:14:56] enyoti: also
+[15:15:00] aeonim: assassination classrom second season
+[15:15:08] aeonim: assassination classroom second season
+[15:15:08] sheppsubot: @Aeonim You got it right! Assassination Classroom Second Season was the anime. Drake You've won 204 Becky Bucks!
+[15:15:19] aeonim: !scramble_anime
+[15:15:19] sheppsubot: Unscramble this anime: s ngsoayot gdurb
+[15:15:33] aeonim: !hint_anime
+[15:15:33] sheppsubot: Here's a hint (anime): b???????????????
+[15:15:58] aeonim: !hint_anime
+[15:15:58] sheppsubot: Here's a hint (anime): bu??????????????
+[15:16:02] enyoti: fuckton of people in the left turning lane coming off of a two lane road, so much that they reach the back end of the turning lane and are dipping into the left lane
+[15:16:13] aeonim: !hint_anime
+[15:16:13] sheppsubot: Here's a hint (anime): bun?????????????
+[15:16:22] enyoti: guys if the light is green and there's no one passing on the left lane that probably means you are in the way
+[15:16:24] aeonim: bungo stray dogs
+[15:16:24] sheppsubot: @Aeonim You got it right! Bungo Stray Dogs was the anime. Drake You've won 72 Becky Bucks!
+[15:16:31] enyoti: maybe consider doing everyone a courtesy and scooting up
+[15:16:37] aeonim: !scramble_anime
+[15:16:37] sheppsubot: Unscramble this anime: ororod
+[15:16:39] aeonim: dororo
+[15:16:39] sheppsubot: @Aeonim You got it right! Dororo was the anime. Drake You've won 53 Becky Bucks!
+[15:16:43] aeonim: !scramble_anime
+[15:16:43] sheppsubot: Unscramble this anime: oplwfei n sdac
+[15:17:00] enyoti: and yes theoretically i could switch to the right lane
+[15:17:04] aeonim: !hint_anime
+[15:17:04] sheppsubot: Here's a hint (anime): s?????????????
+[15:17:11] enyoti: right after the 70 cars in the right lane are done passing
+[15:17:21] enyoti: sure
+[15:17:35] aeonim: !hint_anime
+[15:17:35] sheppsubot: Here's a hint (anime): sp????????????
+[15:17:41] aeonim: spice and wolf
+[15:17:41] sheppsubot: @Aeonim You got it right! Spice and Wolf was the anime. Drake You've won 79 Becky Bucks!
+[15:17:44] aeonim: !scramble_anime
+[15:17:44] sheppsubot: Unscramble this anime: otnkrkoeo conc
+[15:17:48] aeonim: kokoro connect
+[15:17:48] sheppsubot: @Aeonim You got it right! Kokoro Connect was the anime. Drake You've won 77 Becky Bucks!
+[15:17:51] aeonim: !scramble_anime
+[15:17:51] sheppsubot: Unscramble this anime: kncotoeok rnco
+[15:17:53] aeonim: kokoro connect
+[15:17:54] sheppsubot: @Aeonim You got it right! Kokoro Connect was the anime. Drake You've won 77 Becky Bucks!
+[15:17:58] aeonim: !scramble_anime
+[15:17:58] sheppsubot: Unscramble this anime: ke ajn0u itujsus
+[15:18:02] aeonim: jujutsu kaisen 0
+[15:18:02] sheppsubot: @Aeonim You got it right! Jujutsu Kaisen 0 was the anime. Drake You've won 88 Becky Bucks!
+[15:18:06] aeonim: !scramble_anime
+[15:18:06] sheppsubot: Unscramble this anime: e en:ndnv is no aeniseogeloneve tolfn hagneeig
+[15:18:09] enyoti: i'm sure they will all slow to a halt to let the 50 cards in the left lane move over
+[15:18:16] aeonim: neon genesis evangelion: end of evangelion
+[15:18:21] aeonim: neon genesis evangelion: the end of evangelion
+[15:18:21] sheppsubot: @Aeonim You got it right! Neon Genesis Evangelion: The End of Evangelion was the anime. Drake You've won 506 Becky Bucks!
+[15:18:22] enyoti: cars*
+[15:18:51] enyoti: the worst part of driving is other drivers
+[15:19:00] aeonim: YEP
+[15:20:40] aeonim: !scramble_anime
+[15:20:40] sheppsubot: Unscramble this anime: eotn tr ioomrgboyh
+[15:20:49] aeonim: boyh
+[15:21:20] enyoti: there are just people out there that regularly change lanes without using their turn signal
+[15:22:40] sheppsubot: Time is up! The anime was My Neighbor Totoro
+[15:23:18] enyoti: me being forced to wait to merge onto a road because the guy coming from the left is Presumably going straight just for them to slow down and turn right
+[15:23:27] enyoti: because i am a Responsible Driver
+[15:23:52] prodchay: did anyone ever try playing osu without glasses
+[15:24:06] noelletgs: yes
+[15:24:09] enyoti: probably the people that don't need glasses
+[15:24:31] prodchay: as a glasses wearer
+[15:24:48] prodchay: enyoti why are you so funny
+[15:24:57] enyoti: i actually did do it once and it was stupid
+[15:25:04] aasd2gfn: @enyoti bmw drivers:
+[15:25:04] noelletgs: i try it occasionally
+[15:25:13] prodchay: @aasd2gfn my brother
+[15:25:21] aasd2gfn: SORRY I HAD TO
+[15:25:37] prodchay: ur right tho
+[15:25:43] prodchay: im a proud audi driver
+[15:26:11] aasd2gfn: ppL im hoping to get a bike next year
+[15:26:14] aasd2gfn: ppL and this year my license
+[15:26:35] prodchay: good luck
+[15:26:48] aasd2gfn: ty
+[15:27:28] enyoti: i also just hate unprotected left turns in general
+[15:27:54] prodchay: fax
+[15:27:54] enyoti: i will drive further just to avoid an unprotected left turn in my route
+[15:28:11] prodchay: wait what is an unprotected left turn
+[15:28:19] prodchay: maybe it is what i think it is
+[15:28:23] kaoran: aloo
+[15:28:28] prodchay: hi
+[15:28:35] enyoti: you're merging left onto a perpendicular road and there's no light
+[15:28:41] prodchay: okay same thing
+[15:28:55] prodchay: we have a traffic light with an arrow pointing to the left for that purpose
+[15:29:10] prodchay: ur the only one driving in that phase
+[15:29:18] enyoti: i mean we have those too lol
+[15:29:19] enyoti: we have both
+[15:29:25] enyoti: we also have 3-way stops
+[15:30:12] enyoti: we just happen to have unprotected left turns because i guess traffic flow management or whatever
+[15:30:21] enyoti: which i get but they still suck balls
+[15:30:38] prodchay: those exist too here
+[15:31:04] enyoti: there have been many many times where traffic from the left and right alternate for literally over two minutes and i never get a window
+[15:31:31] prodchay: sometimes i will wait for like 2mins for the ones with right of way just for the light to go red for me
+[15:31:37] prodchay: Pffttt
+[15:31:48] enyoti: true drivers are also just slow
+[15:31:50] prodchay: @enyoti just drive in india u can go whenever u want
+[15:37:51] enyoti: still into you easily could've been an ss i just trolled
+[15:37:57] enyoti: oh well it's fine
+[15:41:14] enyoti: oh wuhua almost sniped my kyoumu densen score lol
+[15:45:25] kexiv_: blud failed the internal phishing test aww hell nahh
+[15:46:12] enyoti: i forgot i'm on the clean version of my skin cuz i was thinking about screensharing me playing ez to stream lmao
+[15:46:22] enyoti: the skin is called simple+
+[15:46:26] schippiies: sup guys
+[15:46:29] enyoti: guess what i named the clean version
+[15:46:32] enyoti: you'll never believe it
+[15:46:39] kexiv_: clean as in safe for work or easier to read
+[15:46:41] schippiies: ngl i missed chatting in offline chat
+[15:46:43] enyoti: sfw
+[15:46:46] schippiies: !pull
+[15:46:46] sheppsubot: @schippiies You pulled Emerald Orb . 😔⭐⭐⭐ Rolls in: 40
+[15:46:49] enyoti: Simple+ and Clean
+[15:46:52] enyoti: NOWAY
+[15:46:52] schippiies: oh dam it still works
+[15:47:07] kexiv_: enyoti you sly dawg
+[15:47:12] enyoti: i don't modify skins to make them easier to read that's pussy shit
+[15:49:42] enyoti: !rs
+[15:49:43] sheppsubot: Recent score for Enyoti: (Failed 12%) Suara - Fuantei na Kamisama [Dawn] +DTEZCL (Kalibe, 6.29*) 96.15% 74/1177 | (99/3/0/2) | 162.5pp (306.94 for 99.76% FC) | 4 minutes 19 seconds ago
+[15:49:47] enyoti: !rs
+[15:49:48] sheppsubot: Recent score for Enyoti: (Failed 79%) Atoguru - Hana no Sadame [Insane] +DTEZCL (CSAQ, 5.84*) 99.07% 700/994 | (495/4/0/2) | 155.83pp (234.43 for 99.58% FC) | 9 seconds ago
+[15:49:53] enyoti: good for ezdt
+[15:50:02] enyoti: also a banger
+[15:55:29] enyoti: !rs
+[15:55:30] sheppsubot: Recent score for Enyoti: (Failed 40%) Rameses B - Timeless ft. Veela [Damnae's Insane] +DTEZCL (alacat, 6.78*) 89.98% 90/488 | (137/14/3/4) | 185.07pp (290.6 for 97.03% FC) | 1 minutes 2 seconds ago
+[15:55:35] enyoti: !rs
+[15:55:36] sheppsubot: Recent score for Enyoti: (Failed 86%) Rameses B - Timeless ft. Veela [Stella] +DTEZCL (alacat, 6.72*) 95.32% 183/550 | (329/10/2/8) | 153.77pp (304.91 for 97.96% FC) | 12 seconds ago
+[15:55:43] enyoti: why can i play this
+[15:57:10] kexiv_: RNGdle 🎲 494416 ⬜ COMMON ⬜ 🎰 Three of a Kind ⬜ 🦘 Hopscotch ⬜ 🎻 Quartet +9 more 3,149 EP https://rngdle.com
+[15:57:23] geoblinx: !pull
+[15:57:23] sheppsubot: @GeoBlinx You pulled Slingshot . 😔⭐⭐⭐ Rolls in: 3
+[15:57:37] geoblinx: any updates chat?
+[15:59:01] geoblinx: Chatting
+[16:01:03] enyoti: !rs
+[16:01:04] sheppsubot: Recent score for Enyoti: (Failed 82%) Rameses B - Timeless ft. Veela [Stella] +DTEZCL (alacat, 6.72*) 93.34% 204/550 | (307/11/1/14) | 117.53pp (305.46 for 98.0% FC) | 3 minutes 47 seconds ago
+[16:01:06] enyoti: !rs
+[16:01:08] enyoti: !rs
+[16:01:09] sheppsubot: Recent score for Enyoti: (Failed 78%) Nico Nico Douga - U.N. Owen Was Her? [] +DTEZCL (Reikin, 7.55*) 85.85% 366/1633 | (786/112/36/32) | 46.27pp (215.88 for 91.52% FC) | 9 seconds ago
+[16:01:12] enyoti: i have no idea why i'm playing this
+[16:04:16] iggemily: why not :tf:
+[16:08:05] andi_tafel: btmcComfy
+[16:24:01] frumpy4: RNGdle 🎲 645603 ⬜ COMMON 🟩 🔢 Sequence (3) ⬜ 🎰 Lucky Seven (Divisible) ⬜ 👻 Ghost +8 more 4,363 EP https://rngdle.com
+[16:32:42] frumpy4: VhagarChamp
+[16:34:54] enyoti: YES
+[16:35:01] enyoti: !rs
+[16:35:02] sheppsubot: Recent score for Enyoti: Block B - HER [Insane] +DTEZCL (W h i t e, 6.03*) 99.53% 885/886 | (569/4/0/0) | 243.89pp | 11 seconds ago
+[16:35:15] enyoti: bro why am i locking in recently
+[16:37:56] enyoti: barely changes in the rework at all but idc still a sick score
+[16:40:44] lotusplayv2: e
+[16:43:28] enyoti: now just to fix landscape and lots of love and viva happy and saturn
+[16:43:31] enyoti: Clueless
+[16:46:53] techmaster728: RNGdle 🎲 12327 🟦 RARE • Top 24% 🟩 ⚡ Alternator 🟩 🔢 Sequence (3) 🟩 🖐️ Five Digits +12 more 8,931 EP https://rngdle.com
+[17:04:53] frumpy4: RNGdle 🎲 525864 🟩 UNCOMMON • Top 42% 🟩 🍽️ Eighty-Six 🟩 🍩 Dozen ⬜ ↕️ Gap One +10 more 5,991 EP https://rngdle.com
+[17:10:08] kexiv_: RNGdle 🎲 68033 ⬜ COMMON 🟩 🖐️ Five Digits ⬜ 🎰 Lucky Seven (Divisible) ⬜ 👻 Ghost +7 more 3,623 EP https://rngdle.com
+[17:10:16] kexiv_: I suck at this shit
+[17:13:27] disconnected
+[17:13:28] Server connection timed out, reconnecting
+[17:13:30] connected
+[17:13:30] joined channel
+[18:02:01] derpyfoxplayz: https://x.com/PopCrave/status/2064816046213894460 thats crazy
+[18:25:39] disconnected
+[18:25:39] Server connection timed out, reconnecting
+[18:25:41] connected
+[18:25:41] joined channel
+[18:36:15] disconnected
+[18:36:15] Server connection timed out, reconnecting
+[18:36:17] connected
+[18:36:18] joined channel
+[18:38:26] candleteacats: Tasty
+[18:51:26] frumpy4: >markov
+[18:51:30] pogpegabot: Pogpega (Generation #1) frumpy4: NAILS IM NAILING
+[18:59:43] naliyh: !discord
+[19:34:42] kamythol: auuuuughhh
+[19:47:54] userseif: auuuuughhh
+[19:50:07] lv60risu: https://ri.nadeko.net/7sem3zO.png
+[19:50:09] lv60risu: yooooo
+[19:59:25] claire_deluneee: !pull
+[19:59:26] sheppsubot: @claire_deluneee You pulled Thrilling Tales of Dragon Slayers . 😔⭐⭐⭐ Rolls in: 33
+[20:18:03] bomb_c4: !pull
+[20:18:03] pogpegabot: Pogpega @Bomb_C4 You pulled on these nuts lmao gottem Chatting
+[20:18:03] sheppsubot: @Bomb_C4 You pulled Harbinger of Dawn . 😔⭐⭐⭐ Rolls in: 32
+[20:18:15] bomb_c4: uuh
+[20:20:21] claire_deluneee: >pasta random
+[20:20:22] pogpegabot: Pogpega Top osu!standard scores for xantarespeek: 🌟 Station Earth - Cold Green Eyes feat. Roos Denayer [Reform's Expert] +HDDT 98.51% (567/13/0/0): 386.34pp | 6 months 5 days ago
+[20:25:39] lv60risu: gayga
+[20:39:50] hroldddpm: !pull
+[20:39:51] sheppsubot: @hroldddpm You pulled Bloodtainted Greatsword . 😔⭐⭐⭐ Rolls in: 15
+[21:01:11] furriichan: !pull
+[21:01:12] sheppsubot: @furriichan You pulled Raven Bow . 😔⭐⭐⭐ Rolls in: 1
+[21:04:48] enyoti: https://soundcloud.com/djdogbark/poprecords2026
+[21:04:51] enyoti: https://soundcloud.com/fuluca/iceblink
+[21:04:56] enyoti: https://soundcloud.com/veermusic/etikka-veer-fiber-optic
+[21:04:58] enyoti: last week
+[21:05:05] aasd2gfn: man
+[21:05:10] aasd2gfn: i should just do osudle lobbies
+[21:05:12] aasd2gfn: while im doing uma runs
+[21:07:09] jordaan______: imagine playing the game
+[21:09:19] aasd2gfn: my club is doing a tourney bro
+[21:09:22] aasd2gfn: gotta lock in for that
+[21:09:24] aasd2gfn: URA Umas only
+[21:09:26] aasd2gfn: can't use inherits
+[21:09:32] aasd2gfn: vbourbon, xoguri and seiun are banned
+[21:09:34] aasd2gfn: literally better than cm
+[21:10:51] aasd2gfn: just faielda 2%
+[21:11:33] jordaan______: lowkey ura umas is fire
+[21:12:02] jordaan______: my 16500 ura bakushin would win true..
+[21:13:04] aasd2gfn: bro
+[21:13:05] aasd2gfn: it's tokyo 2500
+[21:13:07] aasd2gfn: om
+[21:13:12] aasd2gfn: we literally have like
+[21:13:13] aasd2gfn: no accel
+[21:13:32] aasd2gfn: when they posted today that ryan and dober would be banned as skills i just went gg
+[21:13:39] aasd2gfn: had to scrape my entire plan
+[21:15:31] jordaan______: kek
+[21:15:44] aasd2gfn: there are 2 uma rns that are broken
+[21:15:45] aasd2gfn: for this
+[21:15:47] aasd2gfn: o.g oguri
+[21:15:49] aasd2gfn: and maya
+[21:15:54] aasd2gfn: maya mainly cause she can pivot into anything
+[21:16:28] jordaan______: classic
+[21:16:32] jordaan______: is there even a prize
+[21:16:54] aasd2gfn: idk
+[21:16:56] aasd2gfn: can ego farm them
+[21:17:13] aasd2gfn: bragging rights basically :tf:
+[21:17:51] jordaan______: not worth then
+[21:17:59] aasd2gfn: should've invited u to play on it...
+[21:18:04] aasd2gfn: and wicked too
+[21:18:12] aasd2gfn: 1 uma per person
+[21:18:15] aasd2gfn: so the lobbies rae going to be something
+[21:19:39] aasd2gfn: but it's interesting
+[21:19:42] aasd2gfn: cause u have to outmidgame everyone
+[21:19:44] aasd2gfn: Clue
+[21:20:55] jordaan______: nah i cba with that
+[21:21:06] kamythol: yo discord SHUT THE FUCK UP
+[21:21:07] jordaan______: bakushin ura runs are fine for event but i'm not playing more than that
+[21:27:55] aeonim: !scramble_anime
+[21:27:56] sheppsubot: Unscramble this anime: paahc solmimroua
+[21:28:02] aeonim: plastic memories
+[21:28:21] aeonim: !hint_anime
+[21:28:21] sheppsubot: Here's a hint (anime): s???????????????
+[21:28:43] aeonim: !hint_anime
+[21:28:43] sheppsubot: Here's a hint (anime): sa??????????????
+[21:28:52] aeonim: !hint_anime
+[21:28:52] sheppsubot: Here's a hint (anime): sam?????????????
+[21:28:53] yuumi_support: samurai champloo
+[21:28:54] sheppsubot: @Yuumi_Support You got it right! Samurai Champloo was the anime. Drake You've won 86 Becky Bucks!
+[21:28:57] aeonim: !scramble_anime
+[21:28:57] sheppsubot: Unscramble this anime: a he a nmp2 sncuoonnse
+[21:29:13] aeonim: !hint_anime
+[21:29:13] sheppsubot: Here's a hint (anime): o?????????????????????
+[21:29:18] aeonim: one punch man season 2
+[21:29:18] sheppsubot: @Aeonim You got it right! One Punch Man Season 2 was the anime. Drake You've won 116 Becky Bucks!
+[21:29:20] yuumi_support: one punch man
+[21:29:21] aeonim: !scramble_anime
+[21:29:21] sheppsubot: Unscramble this anime: g;sesettani
+[21:29:24] aeonim: steins; gate
+[21:29:30] aeonim: steins;gate
+[21:29:30] sheppsubot: @Aeonim You got it right! Steins;Gate was the anime. Drake You've won 97 Becky Bucks!
+[21:29:31] yuumi_support: without the space
+[21:29:32] yuumi_support: xd
+[21:29:33] aeonim: !scramble_anime
+[21:29:34] sheppsubot: Unscramble this anime: aacbnc!o
+[21:29:36] aeonim: baccano!
+[21:29:36] sheppsubot: @Aeonim You got it right! Baccano! was the anime. Drake You've won 62 Becky Bucks!
+[21:29:39] aeonim: !scramble_anime
+[21:29:39] sheppsubot: Unscramble this anime: adtro!ora
+[21:29:43] aeonim: toradora!
+[21:29:43] sheppsubot: @Aeonim You got it right! Toradora! was the anime. Drake You've won 99 Becky Bucks!
+[21:29:44] yuumi_support: toradora
+[21:29:46] aeonim: !scramble_anime
+[21:29:46] sheppsubot: Unscramble this anime: o[ho ni sok]
+[21:29:51] aeonim: [oshi no ko]
+[21:29:51] sheppsubot: @Aeonim You got it right! [Oshi No Ko] was the anime. Drake You've won 106 Becky Bucks!
+[21:29:54] aeonim: !scramble_anime
+[21:29:55] sheppsubot: Unscramble this anime: ognbo acklal
+[21:30:08] aeonim: black lagoon
+[21:30:08] sheppsubot: @Aeonim You got it right! Black Lagoon was the anime. Drake You've won 106 Becky Bucks!
+[21:30:12] aeonim: !scramble_anime
+[21:30:12] sheppsubot: Unscramble this anime: iaastt eo on ank2 cnatts
+[21:30:16] aeonim: attack on titan season 2
+[21:30:16] sheppsubot: @Aeonim You got it right! Attack on Titan Season 2 was the anime. Drake You've won 211 Becky Bucks!
+[21:30:20] aeonim: !scramble_anime
+[21:30:20] sheppsubot: Unscramble this anime: )eut h1(n 2eh u0rnx1rt
+[21:30:25] yuumi_support: why season 2 is a thing bro
+[21:30:25] aeonim: hunter x hunter (2011)
+[21:30:25] sheppsubot: @Aeonim You got it right! Hunter x Hunter (2011) was the anime. Drake You've won 194 Becky Bucks!
+[21:30:30] yuumi_support: or this
+[21:30:31] aeonim: !scramble_anime
+[21:30:32] sheppsubot: Unscramble this anime: yeornkero vtesg
+[21:30:47] aeonim: tokyo revenger
+[21:30:50] aeonim: tokyo revengers
+[21:30:50] sheppsubot: @Aeonim You got it right! Tokyo Revengers was the anime. Drake You've won 99 Becky Bucks!
+[21:31:12] yuumi_support: !scramble_anime
+[21:31:12] sheppsubot: Unscramble this anime: maioyrhi
+[21:31:21] yuumi_support: horimiya
+[21:31:21] sheppsubot: @Yuumi_Support You got it right! Horimiya was the anime. Drake You've won 88 Becky Bucks!
+[21:31:26] yuumi_support: !scramble_anime
+[21:31:26] sheppsubot: Unscramble this anime: ef icethsr ooletlm oas
+[21:31:42] yuumi_support: sword art online
+[21:31:54] yuumi_support: there's no w 💀
+[21:32:06] yuumi_support: !hint_anime
+[21:32:06] sheppsubot: Here's a hint (anime): c?????????????????????
+[21:32:32] aeonim: classroom of the elite
+[21:32:33] sheppsubot: @Aeonim You got it right! Classroom of the Elite was the anime. Drake You've won 162 Becky Bucks!
+[21:32:37] yuumi_support: oh
+[21:32:38] aeonim: !scramble_anime
+[21:32:39] sheppsubot: Unscramble this anime: ec raesfe fisor 2no
+[21:33:04] aeonim: !hint_anime
+[21:33:04] sheppsubot: Here's a hint (anime): f??????????????????
+[21:33:19] aeonim: !hint_anime
+[21:33:19] sheppsubot: Here's a hint (anime): fi?????????????????
+[21:33:53] aeonim: fire force season 2
+[21:33:54] sheppsubot: @Aeonim You got it right! Fire Force Season 2 was the anime. Drake You've won 150 Becky Bucks!
+[21:33:59] aeonim: !scramble_anime
+[21:33:59] sheppsubot: Unscramble this anime: lrzit hamf oior afee
+[21:34:09] aeonim: the familiar of zero
+[21:34:09] sheppsubot: @Aeonim You got it right! The Familiar of Zero was the anime. Drake You've won 198 Becky Bucks!
+[21:34:12] aeonim: !scramble_anime
+[21:34:12] sheppsubot: Unscramble this anime: toer-hr:ear otf aow lrz t eiilinnsn-gedr
+[21:34:25] aeonim: re:zero -starting life in another world-
+[21:34:25] sheppsubot: @Aeonim You got it right! Re:ZERO -Starting Life in Another World- was the anime. Drake You've won 440 Becky Bucks!
+[21:34:30] aeonim: !scramble_anime
+[21:34:30] sheppsubot: Unscramble this anime: eo pncanaue s2mh o nns
+[21:34:37] aeonim: one punch man season 2
+[21:34:37] sheppsubot: @Aeonim You got it right! One Punch Man Season 2 was the anime. Drake You've won 145 Becky Bucks!
+[21:34:40] aeonim: !scramble_anime
+[21:34:40] sheppsubot: Unscramble this anime: sn;aesegitt
+[21:34:44] aeonim: steins;gate
+[21:34:44] sheppsubot: @Aeonim You got it right! Steins;Gate was the anime. Drake You've won 85 Becky Bucks!
+[21:34:47] aeonim: !scramble_anime
+[21:34:47] sheppsubot: Unscramble this anime: ntoef s ertvtddna n e:ee hcsmlal niimveysodvsm hae
+[21:34:49] aeonim: ugh
+[21:34:53] yuumi_support: damn
+[21:35:14] aeonim: demon slayer: kimetsu no yaiba entertainment district arc
+[21:35:17] aeonim: !hint_anime
+[21:35:17] sheppsubot: Here's a hint (anime): t?????????????????????????????????????????????????
+[21:35:30] aeonim: the seven deadly sins: revival of the ten commandments
+[21:35:56] aeonim: the seven deadly sins: revival of the commandments
+[21:35:56] sheppsubot: @Aeonim You got it right! The Seven Deadly Sins: Revival of the Commandments was the anime. Drake You've won 270 Becky Bucks!
+[21:36:02] aeonim: Just commandments om
+[21:36:08] aeonim: !scramble_anime
+[21:36:08] sheppsubot: Unscramble this anime: oalb rndagl
+[21:36:13] aeonim: dragon ball
+[21:36:13] sheppsubot: @Aeonim You got it right! Dragon Ball was the anime. Drake You've won 85 Becky Bucks!
+[21:36:14] yuumi_support: bro's too good for me Sadge
+[21:36:16] aeonim: !scramble_anime
+[21:36:16] sheppsubot: Unscramble this anime: pybbowboc eo
+[21:36:19] aeonim: cowboy bebop
+[21:36:19] sheppsubot: @Aeonim You got it right! Cowboy Bebop was the anime. Drake You've won 106 Becky Bucks!
+[21:36:21] yuumi_support: cowboy bebop
+[21:36:22] aeonim: !scramble_anime
+[21:36:22] sheppsubot: Unscramble this anime: aha ibannfs
+[21:36:23] yuumi_support: and types too fast
+[21:36:24] aeonim: aha
+[21:36:25] yuumi_support: smh
+[21:36:37] aeonim: banana fish
+[21:36:37] sheppsubot: @Aeonim You got it right! Banana Fish was the anime. Drake You've won 97 Becky Bucks!
+[21:36:40] aeonim: !scramble_anime
+[21:36:40] sheppsubot: Unscramble this anime: onencam imtmc ouitk'ac
+[21:37:16] aeonim: !hint_anime
+[21:37:16] sheppsubot: Here's a hint (anime): k?????????????????????
+[21:37:33] aeonim: komi can't communicate
+[21:37:33] sheppsubot: @Aeonim You got it right! Komi Can't Communicate was the anime. Drake You've won 116 Becky Bucks!
+[21:37:36] aeonim: !scramble_anime
+[21:37:37] sheppsubot: Unscramble this anime: ai dwnf sleocp
+[21:38:16] aeonim: !hint_anime
+[21:38:16] sheppsubot: Here's a hint (anime): s?????????????
+[21:38:36] aeonim: !hint_anime
+[21:38:37] sheppsubot: Here's a hint (anime): sp????????????
+[21:38:40] aeonim: spice and wolf
+[21:38:41] sheppsubot: @Aeonim You got it right! Spice and Wolf was the anime. Drake You've won 92 Becky Bucks!
+[21:38:43] aeonim: !scramble_anime
+[21:38:44] sheppsubot: Unscramble this anime: tnia eaera msa imnd tsp s2r h oeeilren aa ot2t agct ist
+[21:38:46] aeonim: ugh
+[21:39:08] aeonim: !hint_anime
+[21:39:08] sheppsubot: Here's a hint (anime): t??????????????????????????????????????????????????????
+[21:39:19] aeonim: that time I got reincarnated as a slime season 2 part 2
+[21:39:19] sheppsubot: @Aeonim You got it right! That Time I Got Reincarnated as a Slime Season 2 Part 2 was the anime. Drake You've won 535 Becky Bucks!
+[21:39:22] yuumi_support: bro
+[21:39:27] aeonim: Dumb ass shit
+[21:39:33] aeonim: !scramble_anime
+[21:39:33] sheppsubot: Unscramble this anime: isnm b htdrte'cuaan geei
+[21:39:34] noelletgs: was gonna say i think its slime lmao but i didnt know why there were two 2s
+[21:39:54] aeonim: !hint_anime
+[21:39:54] sheppsubot: Here's a hint (anime): t???????????????????????
+[21:40:01] aeonim: the ancient magus' bride
+[21:40:02] sheppsubot: @Aeonim You got it right! The Ancient Magus' Bride was the anime. Drake You've won 177 Becky Bucks!
+[21:40:08] aeonim: !scramble_anime
+[21:40:08] sheppsubot: Unscramble this anime: agrone
+[21:40:11] aeonim: agrone
+[21:40:18] yuumi_support: agrone...
+[21:40:22] yuumi_support: orange
+[21:40:22] sheppsubot: @Yuumi_Support You got it right! Orange was the anime. Drake You've won 40 Becky Bucks!
+[21:40:30] aeonim: a groan
+[21:40:31] aeonim: btmcded
+[21:40:34] aeonim: btmcDed
+[21:40:35] yuumi_support: i won one
+[21:40:36] yuumi_support: let's gooo
+[21:40:38] aeonim: !scramble_anime
+[21:40:39] sheppsubot: Unscramble this anime: aiasbnnf ha
+[21:40:43] aeonim: banana fish
+[21:40:44] sheppsubot: @Aeonim You got it right! Banana Fish was the anime. Drake You've won 97 Becky Bucks!
+[21:40:45] aeonim: !scramble_anime
+[21:40:45] sheppsubot: Unscramble this anime: pecon eei
+[21:40:49] aeonim: one piece
+[21:40:49] sheppsubot: @Aeonim You got it right! One Piece was the anime. Drake You've won 99 Becky Bucks!
+[21:40:52] aeonim: !scramble_anime
+[21:40:52] sheppsubot: Unscramble this anime: et nnirysitve
+[21:41:14] aeonim: !hint_anime
+[21:41:14] sheppsubot: Here's a hint (anime): t????????????
+[21:41:34] aeonim: !hint_anime
+[21:41:34] sheppsubot: Here's a hint (anime): tr???????????
+[21:41:39] claire_deluneee: >pasta  random
+[21:41:42] claire_deluneee: Waiting
+[21:42:03] yuumi_support: trinity seven
+[21:42:03] sheppsubot: @Yuumi_Support You got it right! Trinity Seven was the anime. Drake You've won 85 Becky Bucks!
+[21:42:08] aeonim: Oh yeah that exists
+[21:42:12] yuumi_support: KEKW
+[21:42:13] aeonim: !scramble_anime
+[21:42:13] sheppsubot: Unscramble this anime: naz lgd arlob
+[21:42:17] aeonim: dragon ball z
+[21:42:18] sheppsubot: @Aeonim You got it right! Dragon Ball Z was the anime. Drake You've won 72 Becky Bucks!
+[21:42:20] aeonim: !scramble_anime
+[21:42:20] sheppsubot: Unscramble this anime: o f dreenthrdg wosa
+[21:42:25] aeonim: the garden of words
+[21:42:25] sheppsubot: @Aeonim You got it right! The Garden of Words was the anime. Drake You've won 105 Becky Bucks!
+[21:42:27] aeonim: !scramble_anime
+[21:42:27] sheppsubot: Unscramble this anime: otaiaosnalrcs ssaoinmss
+[21:42:31] aeonim: assassination classroom
+[21:42:32] sheppsubot: @Aeonim You got it right! Assassination Classroom was the anime. Drake You've won 228 Becky Bucks!
+[21:42:34] aeonim: !scramble_anime
+[21:42:34] sheppsubot: Unscramble this anime: k !gl keaaiaml
+[21:42:48] yuumi_support: akame ga kill!
+[21:42:49] sheppsubot: @Yuumi_Support You got it right! Akame ga Kill! was the anime. Drake You've won 108 Becky Bucks!
+[21:42:52] aeonim: keaa
+[21:42:53] aeonim: !scramble_anime
+[21:42:53] sheppsubot: Unscramble this anime: n mcesfatem aoy hi odngim ekftdi
+[21:43:07] aeonim: my teen romatic comedy snafu
+[21:43:30] claire_deluneee: https://claire-deluneee.s-ul.eu/CaA3cmcM compiled timeline
+[21:43:34] aeonim: !hint_anime
+[21:43:34] sheppsubot: Here's a hint (anime): t???????????????????????????????
+[21:44:00] aeonim: !hint_anime
+[21:44:00] sheppsubot: Here's a hint (anime): th??????????????????????????????
+[21:44:03] yuumi_support: that time i got reincarnated as a slime
+[21:44:09] aeonim: NOWAY
+[21:44:10] yuumi_support: Waiting
+[21:44:11] aeonim: !hint_anime
+[21:44:11] sheppsubot: Here's a hint (anime): the?????????????????????????????
+[21:44:21] aeonim: !hint_anime
+[21:44:21] sheppsubot: Here's a hint (anime): the ????????????????????????????
+[21:44:25] aeonim: The NOWAY
+[21:44:27] aeonim: !hint_anime
+[21:44:27] sheppsubot: Here's a hint (anime): the m???????????????????????????
+[21:44:37] aeonim: the misfit at demon academy
+[21:44:47] yuumi_support: it's demon king academy i think
+[21:44:49] aeonim: the misfit of demon academy
+[21:44:53] yuumi_support: not just demon academy
+[21:44:53] sheppsubot: Time is up! The anime was The Misfit of Demon King Academy
+[21:44:57] claire_deluneee: dam
+[21:44:58] yuumi_support: KEKW
+[21:45:01] znxtech: GoodMorning CoffeeTime
+[21:45:01] sheppsubot: @ZnxTech Your afk has been removed. (Afk for 9 hours 41 minutes)
+[21:45:05] aeonim: Of and King
+[21:45:09] claire_deluneee: good morning znx
+[21:45:10] aeonim: !scramble_anime
+[21:45:10] sheppsubot: Unscramble this anime: h[koo i osn]
+[21:45:15] aeonim: [oshi no ko]
+[21:45:15] sheppsubot: @Aeonim You got it right! [Oshi No Ko] was the anime. Drake You've won 92 Becky Bucks!
+[21:45:17] aeonim: !scramble_anime
+[21:45:17] sheppsubot: Unscramble this anime: mhu-sisih
+[21:45:20] yuumi_support: i cant type man
+[21:45:21] aeonim: mhu
+[21:45:24] yuumi_support: without spelling wrong
+[21:45:44] aeonim: mushi-shi
+[21:45:44] sheppsubot: @Aeonim You got it right! Mushi-Shi was the anime. Drake You've won 79 Becky Bucks!
+[21:45:48] aeonim: !scramble_anime
+[21:45:48] sheppsubot: Unscramble this anime: ulab rlcgee h eofss: th ecoieoonldle
+[21:46:00] aeonim: code geass: lelouch of the rebellion
+[21:46:00] sheppsubot: @Aeonim You got it right! Code Geass: Lelouch of the Rebellion was the anime. Drake You've won 317 Becky Bucks!
+[21:46:06] aeonim: !scramble_anime
+[21:46:06] sheppsubot: Unscramble this anime: timsleeanaipsel ni xrre
+[21:46:38] aeonim: !hint_anime
+[21:46:39] sheppsubot: Here's a hint (anime): s??????????????????????
+[21:46:42] yuumi_support: serial experiments lain
+[21:46:42] sheppsubot: @Yuumi_Support You got it right! Serial Experiments Lain was the anime. Drake You've won 218 Becky Bucks!
+[21:46:46] aeonim: !scramble_anime
+[21:46:46] sheppsubot: Unscramble this anime: : bsjshortae oein umsinuktnsnraoielec
+[21:47:10] aeonim: !hint_anime
+[21:47:10] sheppsubot: Here's a hint (anime): m????????????????????????????????????
+[21:47:19] aeonim: mushoku tensei: jobless reincarnation
+[21:47:19] sheppsubot: @Aeonim You got it right! Mushoku Tensei: Jobless Reincarnation was the anime. Drake You've won 238 Becky Bucks!
+[21:47:24] aeonim: !scramble_anime
+[21:47:24] sheppsubot: Unscramble this anime: nysaiauh
+[21:47:27] aeonim: inuyasha
+[21:47:27] sheppsubot: @Aeonim You got it right! InuYasha was the anime. Drake You've won 79 Becky Bucks!
+[21:47:30] aeonim: !scramble_anime
+[21:47:30] sheppsubot: Unscramble this anime: aa i rtsl2 fesiryei
+[21:47:35] aeonim: fairy tail series 2
+[21:47:36] sheppsubot: @Aeonim You got it right! Fairy Tail Series 2 was the anime. Drake You've won 167 Becky Bucks!
+[21:47:39] aeonim: !scramble_anime
+[21:47:40] sheppsubot: Unscramble this anime: lsoei wa ndnrrot
+[21:48:19] yuumi_support: world trigger
+[21:48:25] yuumi_support: no g
+[21:48:27] aeonim: sword art online
+[21:48:28] sheppsubot: @Aeonim You got it right! Sword Art Online was the anime. Drake You've won 141 Becky Bucks!
+[21:48:33] aeonim: !scramble_anime
+[21:48:33] sheppsubot: Unscramble this anime: !oee copstslf awtddhoe r na
+[21:49:02] znxtech: RNGdle 🎲 503568 🟩 UNCOMMON • Top 31% 🟩 🏜️ Valley 🟩 🍩 Dozen ⬜ 👻 Ghost +8 more 7,396 EP https://rngdle.com
+[21:49:15] aeonim: !hint_anime
+[21:49:15] sheppsubot: Here's a hint (anime): f??????????????????????????
+[21:49:25] yuumi_support: food wars but idk
+[21:49:41] yuumi_support: food wars! shokugeki no soma
+[21:49:41] aeonim: food wars! the second plate
+[21:49:41] sheppsubot: @Aeonim You got it right! Food Wars! The Second Plate was the anime. Drake You've won 200 Becky Bucks!
+[21:49:47] aeonim: !scramble_anime
+[21:49:48] sheppsubot: Unscramble this anime: yowi nteagithh reuw
+[21:49:55] aeonim: yowi
+[21:50:11] aeonim: weathering with you
+[21:50:11] sheppsubot: @Aeonim You got it right! Weathering with You was the anime. Drake You've won 188 Becky Bucks!
+[21:50:13] aeonim: !scramble_anime
+[21:50:13] sheppsubot: Unscramble this anime: soyadnm'h oomttw areo ,i n gitts
+[21:50:37] aeonim: !hint_anime
+[21:50:37] sheppsubot: Here's a hint (anime): d???????????????????????????????
+[21:50:49] aeonim: don't tease me, miss nagatoro
+[21:51:00] aeonim: or something
+[21:51:01] aeonim: !hint_anime
+[21:51:02] sheppsubot: Here's a hint (anime): do??????????????????????????????
+[21:51:03] noelletgs: toy with me
+[21:51:05] noelletgs: i think
+[21:51:13] yuumi_support: ^
+[21:51:18] aeonim: don't toy with me, miss nagatoro
+[21:51:19] sheppsubot: @Aeonim You got it right! Don't Toy with Me, Miss Nagatoro was the anime. Drake You've won 264 Becky Bucks!
+[21:51:20] aeonim: i c
+[21:51:26] aeonim: !lb
+[21:51:27] sheppsubot: Top 5 richest users: 1. defendium_$598801 2. aeonim_$501486 3. florin1246_$453965 4. kingoverlorderv2_$427360 5. enyoti_$397885
+[21:51:42] aeonim: !scramble_anime
+[21:51:42] sheppsubot: Unscramble this anime: araicdeancng tme ili ax
+[21:51:53] aeonim: serial experiments lain
+[21:52:02] yuumi_support: a certain magical index
+[21:52:02] sheppsubot: @Yuumi_Support You got it right! A Certain Magical Index was the anime. Drake You've won 152 Becky Bucks!
+[21:52:11] aeonim: !scramble_anime
+[21:52:11] sheppsubot: Unscramble this anime: ar he at ttrn2 so2cgaietin oaesairtm se st n pida am el
+[21:52:13] aeonim: ugh
+[21:52:21] aeonim: that time i got reincarnated as a slime season 2 part 2
+[21:52:21] sheppsubot: @Aeonim You got it right! That Time I Got Reincarnated as a Slime Season 2 Part 2 was the anime. Drake You've won 363 Becky Bucks!
+[21:52:26] aeonim: !scramble_anime
+[21:52:26] sheppsubot: Unscramble this anime: heaei sin ftokrbe rfsrro naot
+[21:52:39] aeonim: heaei
+[21:52:45] yuumi_support: sin
+[21:52:58] claire_deluneee: !hint
+[21:53:04] aeonim: !hint_anime
+[21:53:04] sheppsubot: Here's a hint (anime): k????????????????????????????
+[21:53:17] aeonim: kingdom hearts chain of memories
+[21:53:19] aeonim: Pogpega
+[21:53:28] claire_deluneee: Pogpega
+[21:53:29] yuumi_support: kabaneri of the iron fortress
+[21:53:29] sheppsubot: @Yuumi_Support You got it right! Kabaneri of the Iron Fortress was the anime. Drake You've won 216 Becky Bucks!
+[21:53:34] aeonim: !scramble_anime
+[21:53:34] sheppsubot: Unscramble this anime: tienacfmyto e odaur ynmnc ems
+[21:53:45] aeonim: !hint_anime
+[21:53:45] sheppsubot: Here's a hint (anime): m????????????????????????????
+[21:53:52] aeonim: my teen romantic comedy snafu
+[21:53:52] sheppsubot: @Aeonim You got it right! My Teen Romantic Comedy SNAFU was the anime. Drake You've won 308 Becky Bucks!
+[21:54:00] aeonim: !scramble_anime
+[21:54:00] sheppsubot: Unscramble this anime: :se n2potkjoshn aeiiuttun rsariae eob rlsnmc
+[21:54:17] aeonim: mushoku tensei: jobless reincarnation season 2
+[21:54:21] aeonim: !hint_anime
+[21:54:21] sheppsubot: Here's a hint (anime): m???????????????????????????????????????????
+[21:54:26] aeonim: mushoku tensei: jobless reincarnation 2
+[21:54:32] yuumi_support: KEKW
+[21:54:56] aeonim: !hint_anime
+[21:54:56] sheppsubot: Here's a hint (anime): mu??????????????????????????????????????????
+[21:55:01] yuumi_support: mushoku tensei: jobless reincarnation season 2
+[21:55:04] yuumi_support: Kappa
+[21:55:06] aeonim: mushoku tensei: jobless reincarnation part 2
+[21:55:07] sheppsubot: @Aeonim You got it right! Mushoku Tensei: Jobless Reincarnation Part 2 was the anime. Drake You've won 277 Becky Bucks!
+[21:55:09] aeonim: ICANT
+[21:55:18] aeonim: !scramble_anime
+[21:55:18] sheppsubot: Unscramble this anime: uy ie orryettont
+[21:55:30] yuumi_support: to your eternity
+[21:55:31] sheppsubot: @Yuumi_Support You got it right! To Your Eternity was the anime. Drake You've won 141 Becky Bucks!
+[21:55:34] aeonim: !scramble_anime
+[21:55:34] sheppsubot: Unscramble this anime: nesrnjey:uiden e' ofnrero byd
+[21:55:46] claire_deluneee: @yuumi_support eternity
+[21:55:47] aeonim: freiren: beyond journey's end
+[21:55:57] claire_deluneee: antimatter dimensions reference Pogpega
+[21:55:59] aeonim: frieren: beyond journey's end
+[21:55:59] sheppsubot: @Aeonim You got it right! Frieren: Beyond Journey's End was the anime. Drake You've won 319 Becky Bucks!
+[21:56:08] aeonim: !scramble_anime
+[21:56:08] sheppsubot: Unscramble this anime: yi!! !or unice
+[21:56:14] aeonim: yuri!! on ice
+[21:56:19] aeonim: yuri!!! on ice
+[21:56:19] sheppsubot: @Aeonim You got it right! Yuri!!! On Ice was the anime. Drake You've won 154 Becky Bucks!
+[21:56:25] aeonim: !scramble_anime
+[21:56:25] sheppsubot: Unscramble this anime: lothnksdgu a2 er y:seonoo
+[21:56:26] yuumi_support: bro forgot an !
+[21:56:44] aeonim: !hint_anime
+[21:56:44] sheppsubot: Here's a hint (anime): t????????????????????????
+[21:56:45] yuumi_support: solo leveling season 2
+[21:56:48] yuumi_support: nvm
+[21:56:56] aeonim: !hint_anime
+[21:56:56] sheppsubot: Here's a hint (anime): to???????????????????????
+[21:57:16] aeonim: tokyo revengers: 2
+[21:57:17] aeonim: idk
+[21:57:20] aeonim: !hint_anime
+[21:57:20] sheppsubot: Here's a hint (anime): tok??????????????????????
+[21:57:25] yuumi_support: it is
+[21:57:42] aeonim: tokyo revengers: season 2
+[21:57:48] aeonim: !hint_anime
+[21:57:48] sheppsubot: Here's a hint (anime): toky?????????????????????
+[21:58:05] aeonim: tokyo revengers: 2nd season
+[21:58:25] yuumi_support: tokyo revengers: part 2
+[21:58:25] sheppsubot: Time is up! The anime was Tokyo Ghoul:re 2nd Season
+[21:58:28] aeonim: Oh lmao
+[21:58:28] yuumi_support: oh
+[21:58:33] aeonim: !scramble_anime
+[21:58:33] sheppsubot: Unscramble this anime: taroel fns cnratad:y
+[21:58:38] yuumi_support: wrong tokyo ICANT
+[21:58:43] kamythol: >pasta random
+[21:58:43] pogpegabot: Pogpega 19:50 Enzo_SuperCraftZ: COPIUMTRUCK Ed has gone live THREE DAYS in a row. This is no coincidence, BTMC is officially a full time streamer again! Expect streams everyday from now on!
+[21:58:44] aeonim: clannad: after story
+[21:58:44] sheppsubot: @Aeonim You got it right! Clannad: After Story was the anime. Drake You've won 198 Becky Bucks!
+[21:58:53] aeonim: Expect streams everyday from now on!
+[21:58:54] kamythol: >markov
+[21:58:58] aeonim: !scramble_anime
+[21:58:59] sheppsubot: Unscramble this anime: fcll
+[21:58:59] pogpegabot: Pogpega (Generation #1) kamythol: What do to something something that a simulation
+[21:59:01] aeonim: flcl
+[21:59:01] sheppsubot: @Aeonim You got it right! FLCL was the anime. Drake You've won 31 Becky Bucks!
+[21:59:06] aeonim: !scramble_anime
+[21:59:06] sheppsubot: Unscramble this anime: l asnbg!atee
+[21:59:06] yuumi_support: we for sure expecting stream everyday right now
+[21:59:07] yuumi_support: Kappa
+[21:59:18] aeonim: !scramble_anime
+[21:59:23] aeonim: !hint_anime
+[21:59:23] sheppsubot: Here's a hint (anime): a???????????
+[21:59:24] kamythol: @BTMC go live
+[21:59:34] aeonim: !hint_anime
+[21:59:35] sheppsubot: Here's a hint (anime): an??????????
+[21:59:51] aeonim: !hint_anime
+[21:59:51] sheppsubot: Here's a hint (anime): ang?????????
+[21:59:55] yuumi_support: angel beats!
+[21:59:55] sheppsubot: @Yuumi_Support You got it right! Angel Beats! was the anime. Drake You've won 99 Becky Bucks!
+[21:59:58] aeonim: oh I forgot it had an !
+[22:00:04] aeonim: !scramble_anime
+[22:00:04] sheppsubot: Unscramble this anime: csa amrioapmuohl
+[22:00:17] yuumi_support: samurai champloo
+[22:00:17] sheppsubot: @Yuumi_Support You got it right! Samurai Champloo was the anime. Drake You've won 176 Becky Bucks!
+[22:00:43] yuumi_support: !scramble_anime
+[22:00:43] sheppsubot: Unscramble this anime: eooas hmsaecimyar e d3 an
+[22:00:49] yuumi_support: d3
+[22:00:53] aeonim: my hero academia season 3
+[22:00:53] sheppsubot: @Aeonim You got it right! My Hero Academia Season 3 was the anime. Drake You've won 165 Becky Bucks!
+[22:01:10] yuumi_support: im so bad at this :c
+[22:01:28] yuumi_support: !scramble_anime
+[22:01:29] sheppsubot: Unscramble this anime: o ntac not3 akes atiatsn
+[22:01:36] aeonim: attack on titan season 3
+[22:01:36] sheppsubot: @Aeonim You got it right! Attack on Titan Season 3 was the anime. Drake You've won 185 Becky Bucks!
+[22:01:42] aeonim: !scramble_anime
+[22:01:42] sheppsubot: Unscramble this anime: ubio ead:tylsirm smn kaee nayo
+[22:02:03] aeonim: !hint_anime
+[22:02:04] sheppsubot: Here's a hint (anime): d?????????????????????????????
+[22:02:15] aeonim: !hint_anime
+[22:02:15] sheppsubot: Here's a hint (anime): de????????????????????????????
+[22:02:21] aeonim: demon slayer: kimetsu no yaiba
+[22:02:22] sheppsubot: @Aeonim You got it right! Demon Slayer: Kimetsu no Yaiba was the anime. Drake You've won 154 Becky Bucks!
+[22:02:27] aeonim: !scramble_anime
+[22:02:27] sheppsubot: Unscramble this anime: evaritsa drem lt i! pe-hit
+[22:02:38] aeonim: The devil is a part-timer!
+[22:02:38] sheppsubot: @Aeonim You got it right! The Devil is a Part-Timer! was the anime. Drake You've won 172 Becky Bucks!
+[22:02:42] aeonim: !scramble_anime
+[22:02:42] sheppsubot: Unscramble this anime: oes .dntr
+[22:03:00] aeonim: dr. stone
+[22:03:00] sheppsubot: @Aeonim You got it right! Dr. Stone was the anime. Drake You've won 89 Becky Bucks!
+[22:03:04] aeonim: !scramble_anime
+[22:03:04] sheppsubot: Unscramble this anime: 6exsihti8g -y
+[22:03:12] aeonim: 86 eighty-six
+[22:03:12] sheppsubot: @Aeonim You got it right! 86 Eighty-Six was the anime. Drake You've won 143 Becky Bucks!
+[22:03:18] aeonim: !scramble_anime
+[22:03:18] sheppsubot: Unscramble this anime: asynahui
+[22:03:19] yuumi_support: oh
+[22:03:20] yuumi_support: banger
+[22:03:22] aeonim: inuyasha
+[22:03:22] sheppsubot: @Aeonim You got it right! InuYasha was the anime. Drake You've won 70 Becky Bucks!
+[22:03:24] aeonim: !scramble_anime
+[22:03:25] sheppsubot: Unscramble this anime: epce enoi
+[22:03:27] aeonim: one piece
+[22:03:27] sheppsubot: @Aeonim You got it right! One Piece was the anime. Drake You've won 99 Becky Bucks!
+[22:03:29] aeonim: !scramble_anime
+[22:03:29] sheppsubot: Unscramble this anime: reteafo/z
+[22:03:33] aeonim: fate/zero
+[22:03:33] sheppsubot: @Aeonim You got it right! Fate/Zero was the anime. Drake You've won 69 Becky Bucks!
+[22:03:35] aeonim: !scramble_anime
+[22:03:35] yuumi_support: bro
+[22:03:35] sheppsubot: Unscramble this anime: iar urjomav dbbenr' ornje edsek ubtdaz:siloiaaen
+[22:03:41] yuumi_support: Aware
+[22:03:46] aeonim: jojo's bizarre adventure: stardust crusader
+[22:03:48] aeonim: jojo's bizarre adventure: stardust crusaders
+[22:04:08] aeonim: jojo's bizarre adventure: diamond is unbreakable
+[22:04:08] sheppsubot: @Aeonim You got it right! JoJo's Bizarre Adventure: Diamond Is Unbreakable was the anime. Drake You've won 528 Becky Bucks!
+[22:04:16] aeonim: !scramble_anime
+[22:04:17] sheppsubot: Unscramble this anime: !!uiiy n!oe rc
+[22:04:23] aeonim: yuri!!! on ice
+[22:04:23] sheppsubot: @Aeonim You got it right! Yuri!!! On Ice was the anime. Drake You've won 77 Becky Bucks!
+[22:04:26] aeonim: !scramble_anime
+[22:04:26] sheppsubot: Unscramble this anime: lehf iilanrfkg a icdhv ayot
+[22:04:44] aeonim: !hint_anime
+[22:04:44] sheppsubot: Here's a hint (anime): c??????????????????????????
+[22:05:11] aeonim: !hint_anime
+[22:05:11] sheppsubot: Here's a hint (anime): ch?????????????????????????
+[22:05:17] mstr3: >pasta random
+[22:05:17] pogpegabot: Pogpega she Pogpega on my Pogpega til i Pogpega
+[22:05:35] aeonim: !hint_anime
+[22:05:35] sheppsubot: Here's a hint (anime): chi????????????????????????
+[22:05:51] yuumi_support: chilvary of a failed knight
+[22:05:56] aeonim: chivalry of a failed knight
+[22:05:56] sheppsubot: @Aeonim You got it right! Chivalry of a Failed Knight was the anime. Drake You've won 132 Becky Bucks!
+[22:05:58] aeonim: yoink
+[22:05:58] yuumi_support: bro
+[22:06:00] yuumi_support: T_T
+[22:06:03] aeonim: !scramble_anime
+[22:06:03] sheppsubot: Unscramble this anime: dosa oubt gsynrg
+[22:06:07] aeonim: bungo stray dogs
+[22:06:07] sheppsubot: @Aeonim You got it right! Bungo Stray Dogs was the anime. Drake You've won 141 Becky Bucks!
+[22:06:09] mstr3: =rfind -s
+[22:06:10] aeonim: !scramble_anime
+[22:06:10] sheppsubot: Unscramble this anime: tye iaerraf issi 2l
+[22:06:16] aeonim: fairy tail series 2
+[22:06:16] sheppsubot: @Aeonim You got it right! Fairy Tail Series 2 was the anime. Drake You've won 209 Becky Bucks!
+[22:06:20] aeonim: !scramble_anime
+[22:06:20] sheppsubot: Unscramble this anime: sontr noabt: g f l ei ehadehyaantep
+[22:06:28] mstr3: !scramble_osu
+[22:06:29] sheppsubot: Unscramble this player name: omihpnthe ac
+[22:06:33] aeonim: !hint_anime
+[22:06:33] sheppsubot: Here's a hint (anime): s??????????????????????????????????
+[22:06:54] aeonim: !hint_anime
+[22:06:54] sheppsubot: Here's a hint (anime): se?????????????????????????????????
+[22:07:09] kamythol: oh right i need to update the tokens for that fucker too
+[22:07:11] aeonim: !hint_anime
+[22:07:11] sheppsubot: Here's a hint (anime): ser????????????????????????????????
+[22:07:35] aeonim: seraph of the end: battle in nagoya
+[22:07:35] sheppsubot: @Aeonim You got it right! Seraph of the End: Battle in Nagoya was the anime. Drake You've won 317 Becky Bucks!
+[22:07:43] kamythol: dead longer than pogpegabot
+[22:07:44] aeonim: !scramble_anime
+[22:07:44] sheppsubot: Unscramble this anime: rrdaa!u!ar
+[22:07:50] aeonim: durarara!!
+[22:07:50] sheppsubot: @Aeonim You got it right! Durarara!! was the anime. Drake You've won 110 Becky Bucks!
+[22:07:56] aeonim: !scramble_anime
+[22:07:56] sheppsubot: Unscramble this anime: tchtolrea
+[22:08:29] sheppsubot: Time is up! The player name was The Champion
+[22:08:32] kamythol: opened davinci only to fall asleep cause it takes 3 fucking minutes to play some audio
+[22:09:07] kamythol: cause of course audio is harder to play than video
+[22:09:14] disconnected
+[22:09:15] joined channel
+[22:09:18] disconnected
+[22:09:18] joined channel
+[22:09:46] kamythol: =ping
+[22:09:51] mstr3: @sheppsubot this is out of date, that's EZChamp
+[22:09:56] sheppsubot: Time is up! The anime was Charlotte
+[22:10:14] kamythol: forgot how this stupid bot works
+[22:10:43] mstr3: !scramble_osu
+[22:10:43] sheppsubot: Unscramble this player name: kaai
+[22:10:45] kamythol: =reboot
+[22:10:54] kamythol: c
+[22:10:56] kamythol: =ping
+[22:10:56] mstr3: kiai
+[22:10:57] kamychine: pong
+[22:11:00] frumpy4: akai
+[22:11:07] frumpy4: kaia
+[22:11:09] frumpy4: kaai
+[22:11:12] kamythol: hah didn't get banned didn't get unmodded
+[22:11:16] frumpy4: aaki
+[22:11:21] kamythol: i win this time stupid hackar
+[22:11:21] znxtech: iaka
+[22:11:22] frumpy4: ikaa
+[22:11:28] znxtech: aika
+[22:11:28] sheppsubot: @ZnxTech You got it right! aika was the player name. Drake You've won 29 Becky Bucks!
+[22:11:39] mstr3: !scramble_osu
+[22:11:39] sheppsubot: Unscramble this player name: aeymmoamym
+[22:11:41] znxtech: !give 29 mstr3
+[22:11:41] sheppsubot: @ZnxTech That user does not exist in the database
+[22:11:50] znxtech: !give 29 mstr3_
+[22:11:50] sheppsubot: @ZnxTech That user does not exist in the database 󠀀
+[22:11:54] znxtech: WhaT
+[22:12:03] kamythol: other way around
+[22:12:04] znxtech: !give mstr3 29
+[22:12:04] sheppsubot: @ZnxTech You have given mstr3 29 Becky Bucks!
+[22:13:39] sheppsubot: Time is up! The player name was AyameMyMom
+[22:14:11] mstr3: !scramble_osu 󠀀
+[22:14:11] sheppsubot: Unscramble this player name: rtr1baeuikrces3
+[22:14:44] kamythol: >pasta random
+[22:14:44] pogpegabot: Pogpega Pogpega 𝑀𝓎 𝒹𝑒𝒶𝓇𝑒𝓈𝓉 𝓈𝓉𝓇𝑒𝒶𝓂𝑒𝓇, 𝓌𝑜𝓊𝓁𝒹 𝓎𝑜𝓊 𝒷𝑒 𝓈𝑜 𝒾𝓃𝒸𝓁𝒾𝓃𝑒𝒹 𝓉𝑜 𝓅𝑒𝓇𝒽𝒶𝓅𝓈 𝒸𝑜𝓃𝓈𝒾𝒹𝑒𝓇 𝓅𝓁𝒶𝓎𝒾𝓃𝑔 𝓉𝒽𝑒 𝓈𝑜𝓃𝑔 𝓀𝓃𝑜𝓌𝓃 𝒶𝓈 '𝒴𝑜𝓂𝒾 𝒴𝑜𝓇𝒾' 𝓌𝒾𝓉𝒽 𝓉𝒽𝑒 𝐻𝒶𝓇𝒹 𝑅𝑜𝒸𝓀 𝓂𝑜𝒹𝒾𝒻𝒾𝒸𝒶𝓉𝒾𝑜𝓃?
+[22:15:03] frumpy4: >pasta random
+[22:15:04] pogpegabot: Pogpega you found defendiums cock Tasty glizzyL
+[22:15:09] frumpy4: WHAT
+[22:16:11] sheppsubot: Time is up! The player name was SERBIATRUCKER13
+[22:16:22] mstr3: !scramble_osu
+[22:16:22] sheppsubot: Unscramble this player name: azkxn
+[22:16:27] mstr3: aknzx
+[22:16:27] sheppsubot: @MSTR3 You got it right! aknzx was the player name. Drake You've won 32 Becky Bucks!
+[22:16:29] mstr3: !scramble_osu
+[22:16:29] sheppsubot: Unscramble this player name: skaiyu
+[22:16:33] mstr3: saikyu
+[22:16:38] mstr3: saiyku
+[22:16:38] sheppsubot: @MSTR3 You got it right! Saiyku was the player name. Drake You've won 48 Becky Bucks!
+[22:16:43] mstr3: !scramble_osu
+[22:16:43] sheppsubot: Unscramble this player name: owkllres
+[22:16:49] mstr3: skrowell
+[22:16:49] sheppsubot: @MSTR3 You got it right! Skrowell was the player name. Drake You've won 51 Becky Bucks!
+[22:16:51] mstr3: !scramble_osu
+[22:16:51] sheppsubot: Unscramble this player name: amluriet
+[22:16:55] mstr3: alumetri
+[22:16:55] sheppsubot: @MSTR3 You got it right! Alumetri was the player name. Drake You've won 38 Becky Bucks!
+[22:16:57] mstr3: !scramble_osu
+[22:16:57] sheppsubot: Unscramble this player name: gwa gno
+[22:18:17] frumpy4: wo gang
+[22:18:57] sheppsubot: Time is up! The player name was g wagon
+[22:19:12] mstr3: !scramble_osu 󠀀
+[22:19:12] sheppsubot: Unscramble this player name: emszeej
+[22:19:18] mstr3: jemzsee
+[22:19:18] sheppsubot: @MSTR3 You got it right! Jemzsee was the player name. Drake You've won 56 Becky Bucks!
+[22:19:21] mstr3: !scramble_osu
+[22:19:22] sheppsubot: Unscramble this player name: ckaaazbm
+[22:19:28] mstr3: kazamabc
+[22:19:28] sheppsubot: @MSTR3 You got it right! kazamabc was the player name. Drake You've won 58 Becky Bucks!
+[22:19:33] mstr3: !scramble_osu
+[22:19:33] sheppsubot: Unscramble this player name: 12a
+[22:19:37] mstr3: a21
+[22:19:37] sheppsubot: @MSTR3 You got it right! A21 was the player name. Drake You've won 22 Becky Bucks!
+[22:19:43] mstr3: lol the name was reversed
+[22:19:45] mstr3: !scramble_osu
+[22:19:45] sheppsubot: Unscramble this player name: erlepk
+[22:21:45] sheppsubot: Time is up! The player name was Kepler
+[22:21:55] mstr3: !scramble_osu 󠀀
+[22:21:55] sheppsubot: Unscramble this player name: olokahn cmai
+[22:22:14] mstr3: minhoca loka
+[22:22:15] sheppsubot: @MSTR3 You got it right! MINHOCA LOKA was the player name. Drake You've won 58 Becky Bucks!
+[22:22:17] mstr3: !scramble_osu
+[22:22:17] sheppsubot: Unscramble this player name: rr3rksiebeau1tc
+[22:22:26] mstr3: serbiatrucker13
+[22:22:26] sheppsubot: @MSTR3 You got it right! SERBIATRUCKER13 was the player name. Drake You've won 120 Becky Bucks!
+[22:22:28] mstr3: !scramble_osu
+[22:22:28] sheppsubot: Unscramble this player name: r aste] m[
+[22:22:32] mstr3: [ master ]
+[22:22:32] sheppsubot: @MSTR3 You got it right! [ Master ] was the player name. Drake You've won 80 Becky Bucks!
+[22:22:33] mstr3: !scramble_osu
+[22:22:33] sheppsubot: Unscramble this player name: ahbl
+[22:22:54] mstr3: blah
+[22:22:54] sheppsubot: @MSTR3 You got it right! Blah was the player name. Drake You've won 29 Becky Bucks!
+[22:22:56] mstr3: !scramble_osu
+[22:22:56] sheppsubot: Unscramble this player name: bkazacma
+[22:23:03] mstr3: kazamabc
+[22:23:03] sheppsubot: @MSTR3 You got it right! kazamabc was the player name. Drake You've won 38 Becky Bucks!
+[22:23:04] mstr3: !scramble_osu
+[22:23:05] sheppsubot: Unscramble this player name: ent
+[22:23:08] mstr3: etn
+[22:23:08] sheppsubot: @MSTR3 You got it right! etn was the player name. Drake You've won 19 Becky Bucks!
+[22:23:10] mstr3: !scramble_osu
+[22:23:10] sheppsubot: Unscramble this player name: apcfooceh
+[22:25:10] sheppsubot: Time is up! The player name was ChocoPafe
+[22:25:35] mstr3: !scramble_osu 󠀀
+[22:25:35] sheppsubot: Unscramble this player name: _aehr
+[22:27:11] mstr3: _hear
+[22:27:25] frumpy4: h_ear
+[22:27:31] znxtech: hear_
+[22:27:35] sheppsubot: Time is up! The player name was Hera_
+[22:27:39] mstr3: !scramble_osu
+[22:27:39] sheppsubot: Unscramble this player name: fsiar
+[22:27:48] frumpy4: rafis
+[22:27:48] sheppsubot: @frumpy4 You got it right! Rafis was the player name. Drake You've won 20 Becky Bucks!
+[22:27:50] mstr3: !scramble_osu 󠀀
+[22:27:50] sheppsubot: Unscramble this player name: ewkolslr
+[22:27:57] mstr3: skrowell
+[22:27:57] sheppsubot: @MSTR3 You got it right! Skrowell was the player name. Drake You've won 64 Becky Bucks!
+[22:27:59] mstr3: !scramble_osu
+[22:27:59] sheppsubot: Unscramble this player name: perlke
+[22:28:09] kamythol: =count ^!pull
+[22:28:11] kamychine: Found 0 messages.
+[22:28:16] kamythol: help
+[22:28:28] yuumi_support: !scramble_al
+[22:28:28] sheppsubot: Unscramble this azurlane ship: a jmunriani
+[22:28:56] yuumi_support: !hint_al
+[22:28:56] sheppsubot: Here's a hint (azurlane ship): i??????????
+[22:29:59] sheppsubot: Time is up! The player name was Kepler
+[22:30:03] mstr3: !scramble_osu 󠀀
+[22:30:03] sheppsubot: Unscramble this player name: rpeasie
+[22:30:08] yuumi_support: !hint_al
+[22:30:08] sheppsubot: Here's a hint (azurlane ship): ij?????????
+[22:30:28] sheppsubot: Time is up! The azurlane ship was IJN Uranami
+[22:30:45] yuumi_support: ??
+[22:31:25] yuumi_support: !scramble_al
+[22:31:25] sheppsubot: Unscramble this azurlane ship: hertxe esm
+[22:32:03] sheppsubot: Time is up! The player name was Peresia
+[22:32:05] yuumi_support: !hint_al
+[22:32:05] sheppsubot: Here's a hint (azurlane ship): h?????????
+[22:32:10] kamythol: >pasta random
+[22:32:11] pogpegabot: Pogpega You pulled Defendium's cock ⭐⭐⭐⭐⭐⭐⭐⭐⭐. PogYou
+[22:32:28] mstr3: @sheppsubot HIS NAME IS CHIPORI WDYM
+[22:32:34] yuumi_support: !hint_al\
+[22:32:37] yuumi_support: !hint_al
+[22:32:37] sheppsubot: Here's a hint (azurlane ship): hm????????
+[22:32:57] kamythol: hm
+[22:33:01] kamythol: >pasta random
+[22:33:01] pogpegabot: Pogpega cum
+[22:33:01] yuumi_support: ok but why is it like the actual name of a ship
+[22:33:03] kamythol: cum
+[22:33:12] yuumi_support: and not the name in game
+[22:33:15] yuumi_support: ICANT
+[22:33:26] sheppsubot: Time is up! The azurlane ship was HMS Exeter
+[22:33:35] kamythol: >pasta random
+[22:33:35] pogpegabot: Pogpega I have undeniable evidence that Rafis is a hacker. For the following point. First, if you look at the slow sliders at 2:47, his cursor changes direction in a very choppy manor. As someone who is a professional coder, I can guarantee that these movements are from an algorithm designed in java. He needed to design the code to fit a very fast map, as he had to make the cursor look natural while doing very fast jumps.
+[22:33:53] frumpy4: choppy manor 🏚️
+[22:33:57] noelletgs: Essaying
+[22:34:02] kamythol: 🏡
+[22:34:19] frumpy4: >pasta random
+[22:34:19] pogpegabot: Pogpega VAMOS CHILEEE ppOverheat 🇨🇱 VAMOS CHILEEE ppOverheat 🇨🇱 VAMOS CHILEEE ppOverheat 🇨🇱
+[22:34:49] kamythol: waiting for davinci to respond pepeAgony
+[22:34:55] kamythol: >pasta random
+[22:34:55] pogpegabot: Pogpega   humanity MaN never concealed ppPoof its desire PepegaCredit to control MEGALUL the heavens HandsUp and im PogMe no exception Tssk
+[22:35:11] noelletgs: @kamythol you poor soul
+[22:35:19] noelletgs: i dont wish that fucking program on anyone
+[22:35:30] mstr3: !scramble_osu
+[22:35:31] sheppsubot: Unscramble this player name: igfyultnan
+[22:35:32] kamythol: better than anything that exists
+[22:35:47] noelletgs: nearly failed an assignment in film class because that dumbass program wouldnt render my video properly
+[22:36:11] noelletgs: and it takes like 9999 terabytes of my storage for no reason
+[22:36:20] kamythol: cache 😋
+[22:36:26] noelletgs: hate that
+[22:36:32] noelletgs: my beloved vegas pro has no such thing
+[22:36:42] kamythol: my current project takes like 70gb of cache
+[22:36:50] kamythol: most of it is probably unused though
+[22:37:15] noelletgs: yeah i have a similar sized project cache, its annoying because i dont want to delete it just in case i want to change stuff with it again, but the project is pretty much finished
+[22:37:31] sheppsubot: Time is up! The player name was FlyingTuna
+[22:37:33] noelletgs: well tbf most of the storage is just the actual footage so not davincis fault. but it sure shouldnt double it
+[22:37:50] mstr3: !scramble_osu 󠀀
+[22:37:50] sheppsubot: Unscramble this player name: diliwefonw
+[22:37:59] mstr3: windowlife
+[22:37:59] sheppsubot: @MSTR3 You got it right! WindowLife was the player name. Drake You've won 72 Becky Bucks!
+[22:38:01] mstr3: !scramble_osu
+[22:38:01] sheppsubot: Unscramble this player name: naepothi hcm
+[22:38:17] noelletgs: @sheppsubot i wonder if it would have accepted windwolfie
+[22:40:01] sheppsubot: Time is up! The player name was The Champion
+[22:40:05] mstr3: bruh
+[22:40:25] mstr3: that's legit ezchamp
+[22:40:41] mstr3: be so fr
+[22:40:43] mstr3: !scramble_osu
+[22:40:43] sheppsubot: Unscramble this player name: eileinlf
+[22:42:26] noelletgs: lifeline
+[22:42:26] sheppsubot: @NoelleTGS You got it right! lifeline was the player name. Drake You've won 45 Becky Bucks!
+[22:43:13] mstr3: !scramble_osu 󠀀
+[22:43:13] sheppsubot: Unscramble this player name: oirt
+[22:43:28] mstr3: riot
+[22:43:29] sheppsubot: @MSTR3 You got it right! Riot was the player name. Drake You've won 32 Becky Bucks!
+[22:44:00] mstr3: !scramble_osu
+[22:44:00] sheppsubot: Unscramble this player name: l40l1iy2w
+[22:44:10] mstr3: willy0214
+[22:44:10] sheppsubot: @MSTR3 You got it right! willy0214 was the player name. Drake You've won 65 Becky Bucks!
+[22:44:11] mstr3: !scramble_osu
+[22:44:11] sheppsubot: Unscramble this player name: nde-v
+[22:44:46] mstr3: -devn
+[22:44:46] sheppsubot: @MSTR3 You got it right! -DEVN was the player name. Drake You've won 24 Becky Bucks!
+[22:44:47] mstr3: !scramble_osu
+[22:44:47] sheppsubot: Unscramble this player name: curi
+[22:44:54] mstr3: ciru
+[22:44:54] sheppsubot: @MSTR3 You got it right! ciru was the player name. Drake You've won 16 Becky Bucks!
+[22:44:56] mstr3: !scramble_osu
+[22:44:56] sheppsubot: Unscramble this player name: rdju
+[22:44:59] mstr3: rudj
+[22:44:59] sheppsubot: @MSTR3 You got it right! rudj was the player name. Drake You've won 22 Becky Bucks!
+[22:45:00] mstr3: !scramble_osu
+[22:45:01] sheppsubot: Unscramble this player name: ahglis_ee
+[22:47:01] sheppsubot: Time is up! The player name was Salih_Ege
+[22:47:14] mstr3: !scramble_osu 󠀀
+[22:47:14] sheppsubot: Unscramble this player name: yco
+[22:47:16] mstr3: cyo
+[22:47:17] sheppsubot: @MSTR3 You got it right! cyo was the player name. Drake You've won 24 Becky Bucks!
+[22:47:18] mstr3: !scramble_osu
+[22:47:18] sheppsubot: Unscramble this player name: foarl
+[22:48:13] mstr3: flaro
+[22:48:13] sheppsubot: @MSTR3 You got it right! Flaro was the player name. Drake You've won 28 Becky Bucks!
+[22:48:16] mstr3: !scramble_osu
+[22:48:16] sheppsubot: Unscramble this player name: ecopfcoah
+[22:48:28] mstr3: chocopafe
+[22:48:28] sheppsubot: @MSTR3 You got it right! ChocoPafe was the player name. Drake You've won 36 Becky Bucks!
+[22:48:30] mstr3: !scramble_osu
+[22:48:30] sheppsubot: Unscramble this player name: rkeeno
+[22:50:30] sheppsubot: Time is up! The player name was Nekore
+[22:50:44] mstr3: !scramble_osu 󠀀
+[22:50:44] sheppsubot: Unscramble this player name: nosin
+[22:50:50] mstr3: nosin
+[22:50:50] sheppsubot: @MSTR3 You got it right! NoSin was the player name. Drake You've won 36 Becky Bucks!
+[22:50:53] mstr3: lol
+[22:51:35] mstr3: !scramble_osu
+[22:51:35] sheppsubot: Unscramble this player name: ct rueu
+[22:51:39] mstr3: ur cute
+[22:51:39] sheppsubot: @MSTR3 You got it right! ur cute was the player name. Drake You've won 50 Becky Bucks!
+[22:53:51] znxtech: Flirt
+[22:54:44] kamythol: >marko
+[22:54:44] You are sending messages too quickly.
+[22:54:46] kamythol: >markovv
+[22:54:48] kamythol: bBRO
+[22:54:49] kamythol: >markov
+[22:54:51] pogpegabot: Pogpega (Generation #2) kamythol: What 󠀀
+[22:54:53] znxtech: LULE
+[22:54:54] kamythol: What
+[22:54:55] pogpegabot: Pogpega (Generation #3) kamythol: GIGACHAD unsigned_var GIGACHAD unsigned_var ROBLOX DEV GIGACHAD MREKKS MUM GIGACHAD OILERS EDGING GIGACHAD ZYRIZZ GIGACHAD ZYRIZZ GIGACHAD unsigned_var ROBLOX DEV GIGACHAD unsigned_var GIGACHAD JAKE GIGACHAD unsigned_var GIGACHAD JAKE GIGACHAD unsigned_var GIGACHAD HOLY ZYRIZZ GIGACHAD unsigned_var GIGACHAD unsigned_var GIGACHAD ZYRIZZ GIGACHAD
+[22:54:57] noelletgs: What
+[22:55:06] znxtech: >markovvvvv
+[22:55:09] pogpegabot: Pogpega (Generation #1) znxtech: he suddenly fc stuff now its working now Joe wari da
+[22:55:10] kamythol: bruh
+[22:55:18] znxtech: sick parsing man
+[22:55:28] kamythol: =pingaieorglajgrsgi
+[22:55:43] znxtech: $heythisshouldntwork
+[22:55:47] kamythol: >markovdeez
+[22:55:48] znxtech: $hey
+[22:55:49] znxmech: FeelsOkayMan Hey ZnxTech
+[22:55:51] pogpegabot: Pogpega (Generation #2) kamythol: ICANT haha funny number 10385369023 and rinne
+[22:56:08] kamythol: 10385369023 funny number
+[22:56:12] frumpy4: >pasta randomyballs
+[22:56:21] kamythol: noob
+[22:56:29] kamythol: >pastarandom random
+[22:56:33] kamythol: ok
+[22:56:42] frumpy4: >pasta
+[22:56:43] znxtech: >markovrandomsaucedickballs
+[22:56:47] pogpegabot: Pogpega (Generation #1) znxtech: annytfLebronJam annytfLebronJam annytfLebronJam annytfLebronJam annytfLebronJam annytfLebronJam annytfLebronJam annytfLebronJam annytfLebronJam annytfLebronJam annytfLebronJam annytfLebronJam annytfLebronJam annytfLebronJam annytfLebronJam annytfLebronJam annytfLebronJam annytfLebronJam annytfLebronJam annytfLebronJam annytfLebronJam annytfLebronJam annytfLebronJam annytfLebronJam annytfLebronJam annytfLebronJam annytfLebronJam annytfLebronJam
+[22:56:54] kamythol: >shockmyballs
+[22:56:58] frumpy4: >helpme
+[22:56:58] pogpegabot: Pogpega @frumpy4 List of commands for the Pogpega bots: https://pogpega.farm/bots
+[22:57:00] kamythol: damn
+[22:57:07] kamythol: >shock
+[22:57:11] kamythol: feelsd
+[22:57:12] kamythol: ok
+[22:58:49] kamythol: Render Cache Smart
+[22:58:52] kamythol: this shit ain't smart at all
+[22:58:58] noelletgs: more like render cache STUPID
+[23:12:23] kamythol: spunch bob..
+[23:35:32] znxtech: BELIEVERS time to mv everything to mv https://znx.s-ul.eu/6AnWfZk6

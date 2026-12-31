@@ -1,0 +1,301 @@
+# Start logging at 2026-10-18 00:20:48 PDT
+[00:20:48] znxtech: @znxmech
+[00:21:02] znxtech: @ZnxMech
+[00:21:04] znxtech: ok
+[00:24:02] kamythol: epost
+# Start logging at 2026-10-18 00:29:40 PDT
+[00:29:40] connected
+[00:29:40] joined channel
+[00:30:15] disconnected
+[00:30:15] Server connection timed out, reconnecting
+[00:30:17] connected
+[00:30:17] joined channel
+[00:30:57] Message history service unavailable (Error: ContentReSendError)
+[00:37:56] defendium: !scramble
+[00:37:56] sheppsubot: Unscramble this word: tcsko
+[00:38:00] defendium: stock
+[00:38:00] sheppsubot: @Defendium You got it right! stock was the word. Drake You've won 35 Becky Bucks!
+[00:42:36] frumpy4: =rfind \w{20,}
+[00:42:38] kamychine: 2021-11-16:[23:09:30] rei͏gno͏fth͏emo͏urn͏ing͏sta͏r: lmao
+[00:42:50] frumpy4: =rfind \w{26,}
+[00:42:52] kamychine: 2023-05-16:[17:13:54] kur͏oga͏mer͏58: https://www.youtube.com/watch?v=vQ0fseUClbw&pp=ygUTYnRtYyByZWFjdHMgdG8gYnRtYw%3D%3D 󠀀
+[00:43:38] frumpy4: =rfind \s\w{26,}\b
+[00:44:05] kamychine: 2022-11-26:[20:17:00] raz͏rqu͏ine: NOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+[00:57:31] kamythol: same
+[01:14:45] getchanned: good morning
+[01:14:46] sheppsubot: @getChanned Your afk has been removed. (Afk for 8 hours 52 minutes)
+[01:18:35] getchanned: ok I'm starting to think zen might be related to my gpu crashes
+[01:18:59] getchanned: every time it happens I have a video/livestream on it when I alttab
+[01:32:46] znxtech: gm chan!! catKISS
+[01:33:34] znxtech: @getchanned have you tried any other ff forks? i doubt zen changes much in the rendering backend to crash your drivers but idk
+[01:33:52] getchanned: Shrug
+[01:33:56] znxtech: Shrug
+[01:34:11] getchanned: I'm definitely sure it's not my drivers cuz I reinstalled them with ddu like 50 times and it keeps doing it
+[01:34:39] getchanned: might be michealsoft binblows doing that but I'm lazy as shit to reinstall it / switch to linus torvalds
+[01:36:38] kamythol: whatever you do, don't Switch to Linux Torvalds
+[01:36:44] kamythol: whatever you do don't Switch to Linux Torvalds
+[01:36:53] znxtech: https://file.znxtech.me/f/VvE9iReg.png
+[01:37:01] znxtech: surely not
+[01:37:05] getchanned: also gm znx!! catKISS
+[01:37:10] getchanned: gm kamy!! catKISS
+[01:37:15] kamythol: whatever you do DON'T Switch to Linux Torvalds
+[01:37:16] kamythol: catKISS
+[01:37:26] znxtech: whatever you do, DO Switch to Linux Torvalds
+[01:37:29] getchanned: I'm just tired as shit that these crashes keep happening
+[01:37:45] kamythol: me too
+[01:39:18] prodchay: Enyoti,
+[01:39:19] tapling: surely you can just see what's crashing it
+[01:39:28] kamythol: windows: no
+[01:39:32] prodchay: https://catboy.best/beatmaps/2447121#osu
+[01:39:35] tapling: ms makes minidumps n shit
+[01:39:42] tapling: or windows sorry
+[01:39:43] prodchay: literally the song u sent me i randomly f2d into it in osu
+[01:39:43] getchanned: already checked that
+[01:40:04] getchanned: and it's related to the driver timing out
+[01:40:06] getchanned: fuck ass amd
+[01:40:30] tapling: reinstall youe slef
+[01:41:07] kamythol: not being able to complain about shit sucks
+[01:41:23] kamythol: in the bad way
+[01:41:40] tapling: just complain
+[01:42:36] getchanned: VIDEO_TDR_TIMEOUT_DETECTED (117)
+[01:42:40] getchanned: YEAH NO SHIT
+[01:42:45] getchanned: I HAVE THIS EVERYTIME IMDONEMAN
+[01:43:14] kamythol: Abstract IDM Leftfield
+[01:43:23] kamythol: what kinda fuckin subgenre is that bro
+[01:43:51] getchanned: BOGGED yo claude tell me what goes wrong in the debug, make no mistakes
+[01:43:52] kamythol: abstract internet download manager out of left field
+[01:44:18] prodchay: man
+[01:44:50] tapling: i had frequent gpu crashes when my ram was running low
+[01:45:12] tapling: if i had like a modded mc instance open with a bunch of other stuff
+[01:45:35] getchanned: I doubt my ram was running low
+[01:45:46] getchanned: it literally happened within the first 10 minutes of my pc being on
+[01:47:28] tapling: whta windows
+[01:47:49] getchanned: I'll let u guess
+[01:47:52] getchanned: 🙄
+[01:47:54] tapling: 11
+[01:47:56] getchanned: yes
+[01:48:06] defendium: 12
+[01:48:09] defendium: cereal1
+[01:48:17] getchanned: cereal1
+[01:48:22] tapling: i wouldn't be surprised it was a factor
+[01:48:26] tapling: is
+[01:48:40] getchanned: tbf I wouldnt be surprised either LULE
+[01:48:44] tapling: that sentence didn't work
+[01:49:11] tapling: upgrade to w10 ltsc
+[01:49:17] tapling: and try again True
+[01:49:24] getchanned: True
+[01:49:27] getchanned: Chatting True aaaaaaaaaaaand... Yeah, that's pretty true. That's true and- yeah that's true. That's true. That's true- That's pretty true. That's pretty true, I mean-... That's true. Yeah. That's true. Uhm- That's true. That's fuckin' true. Uhm... That's how it is dude
+[01:49:34] defendium: Chatting False aaaaaaaaaaaand... Nah, that's pretty false. That's false and- nah that's false. That's false. That's false- That's pretty false. That's pretty false, I mean- *inhales* ... That's false. Nah. That's false. Uhm- That's false. That's fuckin' false. Uhm... That's not how it is dude.
+[01:49:41] getchanned: hai defender!! miyanoHype
+[01:49:44] defendium: hai chan miyanoHype
+[01:50:09] prodchay: !rs
+[01:50:10] sheppsubot: Recent score for prodchay: lexycat - glitter *.+^ (cut ver.) [archie *.+^] (khyda, 7.48*) 95.77% 227/964 | (724/14/0/26) | 216.11pp (557.62 for 98.78% FC) | 9 seconds ago
+[01:50:14] prodchay: this is soooooooooooooooooooo funnnn
+[01:50:16] prodchay: holy shit BANGER MAP
+[01:50:33] kamythol: does chosic not even exist anymore lol
+[01:51:08] getchanned: nm is fun?! NOWAY
+[01:52:05] prodchay: @getchanned if its not stream slop
+[01:52:09] getchanned: yeah
+[01:52:10] prodchay: but aim control
+[01:52:13] getchanned: I agree on that
+[01:52:18] getchanned: aim control is cool
+[01:58:37] kamythol: ReallyMad ReallyMad ReallyMad ReallyMad ReallyMad ReallyMad ReallyMad ReallyMad ReallyMad ReallyMad ReallyMad ReallyMad ReallyMad
+[02:11:03] kamythol: https://youtu.be/u5fR5rFGfho
+[02:11:04] kamythol has been timed out for 1s. 
+[02:11:18] kamythol: THIS is osu endgame
+[02:24:09] prodchay: !rs
+[02:24:10] sheppsubot: Recent score for prodchay: USAO - Quick Charge (Sped Up Ver.) [CS3] (apoq, 8.8*) 88.47% 208/1615 | (954/53/2/98) | 104.95pp (817.98 for 96.66% FC) | 12 seconds ago
+[02:24:13] prodchay: im gonna half this misscount
+[02:24:54] netrian_: !skin
+[02:24:54] streamelements: @netrian_ Current skin: FREEDOM DiVE REiMAGINED: https://osu.ppy.sh/community/forums/topics/2019099 | Skin Archive: https://skins.btmc.live
+[02:28:59] tapling: !scramble
+[02:28:59] sheppsubot: Unscramble this word: orclo
+[02:29:39] tapling: color
+[02:29:40] sheppsubot: @tapLing You got it right! color was the word. Drake You've won 35 Becky Bucks!
+[02:29:43] tapling: !scramble
+[02:29:43] sheppsubot: Unscramble this word: nadh
+[02:29:45] tapling: hand
+[02:29:45] sheppsubot: @tapLing You got it right! hand was the word. Drake You've won 28 Becky Bucks!
+[02:29:50] tapling: !scramble
+[02:29:50] sheppsubot: Unscramble this word: wonk
+[02:29:53] tapling: wonk
+[02:29:54] tapling: know
+[02:29:54] sheppsubot: @tapLing You got it right! know was the word. Drake You've won 32 Becky Bucks!
+[02:29:58] tapling: !scramble
+[02:29:58] sheppsubot: Unscramble this word: icemr
+[02:30:09] tapling: crime
+[02:30:09] sheppsubot: @tapLing You got it right! crime was the word. Drake You've won 45 Becky Bucks!
+[02:30:13] tapling: mr ice
+[02:31:38] prodchay: verity verity verity verity verity verity verity verity verity verity verity
+[02:32:36] tapling: !scramble
+[02:32:36] sheppsubot: Unscramble this word: otrefg
+[02:32:40] tapling: forget
+[02:32:40] sheppsubot: @tapLing You got it right! forget was the word. Drake You've won 30 Becky Bucks!
+[02:32:42] tapling: not
+[02:32:50] defendium: true
+[02:32:51] defendium: !scramble
+[02:32:51] sheppsubot: Unscramble this word: etpy
+[02:32:55] defendium: type
+[02:32:55] sheppsubot: @Defendium You got it right! type was the word. Drake You've won 36 Becky Bucks!
+[02:32:56] tapling: pety
+[02:52:51] getchanned: !rs
+[02:52:52] sheppsubot: Recent score for Channed: (Failed 46%) DragonForce - Inside the Winter Storm [Legend] +CL (Janssen, 7.41*) 94.36% 564/3888 | (1228/66/2/29) | 275.42pp (647.98 for 98.42% FC) | 18 seconds ago
+[02:52:53] getchanned: phock
+[02:56:03] defendium: cock
+[02:56:09] kamythol: phuck
+[03:11:07] mstr3: waga
+[03:32:29] florin1246: gumornin
+[03:54:47] disconnected
+[03:54:47] Server connection timed out, reconnecting
+[03:54:56] connected
+[03:54:56] joined channel
+[03:55:31] disconnected
+[03:55:31] Server connection timed out, reconnecting
+[03:55:48] connected
+[03:55:49] joined channel
+[03:56:03] disconnected
+[03:56:03] Server connection timed out, reconnecting
+[03:56:18] connected
+[03:56:18] joined channel
+[03:58:03] disconnected
+[03:58:03] Server connection timed out, reconnecting
+[03:58:11] connected
+[03:58:16] joined channel
+[04:05:49] mstr3: !rs
+[04:05:50] sheppsubot: Recent score for mstr3: Katy Perry - Hot N Cold [Hot&Cold] +DTCL (Kapiotson, 5.66*) 97.69% 247/791 | (476/8/0/6) | 146.37pp (279.07 for 98.91% FC) | 8 seconds ago
+[04:05:54] mstr3: ssable
+[04:06:18] getchanned: cuz you're hot 🔥 and you're cold ❄️
+[04:19:26] mstr3: !rs
+[04:19:26] sheppsubot: Recent score for mstr3: Leningrad - ZOZH (CUT VER.) [snyc's Insane] +DTCL (killian, 6.73*) 91.18% 142/381 | (195/18/3/5) | 137.75pp (281.42 for 93.44% FC) | 8 seconds ago
+[04:19:29] mstr3: sure
+[04:20:31] mstr3: !rs
+[04:20:32] sheppsubot: Recent score for mstr3: Leningrad - ZOZH (CUT VER.) [snyc's Insane] +DTCL (killian, 6.73*) 95.4% 248/381 | (207/11/1/2) | 203.95pp (316.19 for 96.3% FC) | 7 seconds ago
+[04:20:36] mstr3: okay man
+[04:26:32] fybakaa: chan chan man catKISS
+[04:26:38] getchanned: fybaka catKISS
+[04:32:06] getchanned: https://x.com/eduard_daily/status/2111487430805082530 @Defendium
+[04:53:36] tapling: https://x.com/vaurealis/status/2111708019604226168?s=20
+[04:53:36] tapling has been timed out for 1s. 
+[04:56:29] getchanned: !afk yes
+[04:56:29] sheppsubot: @getChanned Your afk has been set.
+[05:05:00] florin1246: !afk no
+[05:05:00] sheppsubot: @Florin1246 Your afk has been set.
+[05:15:21] corpsesamadesu: Tasty @Fybakaa @getChanned @MSTR3
+[05:15:21] sheppsubot: @CorpseSamadesu getchanned is afk (18 minutes 53 seconds ago): yes
+[05:15:24] corpsesamadesu: gm gamers Tasty
+[05:15:29] mstr3: Tasty @CorpseSamadesu
+[05:15:30] corpsesamadesu: o channed ded gg
+[05:15:37] fybakaa: Tasty @CorpseSamadesu
+[05:15:48] corpsesamadesu: im bout to go pass out anyways but thought id say hello
+[05:15:56] fybakaa: gm candel desu man
+[05:16:03] fybakaa: o
+[05:48:17] getchanned: OK WILL MY PC SHIT ITSELF ON A FRESH INSTALL OF MICHEALSOFT BINBLOWS LETS FIND OUT
+[05:48:17] sheppsubot: @getChanned Your afk has been removed. (Afk for 51 minutes 49 seconds)
+[05:49:05] enyoti: it's soundcloud mix time
+[05:49:10] enyoti: DJStove
+[06:03:27] kamythol: >pasta random
+[06:03:46] kamythol: 4 years without pasta
+[06:12:52] tapling: italian nightmar
+[06:12:54] tapling: e
+[06:13:04] enyoti: @enyoti solid start
+[06:40:23] mstr3: waga
+[06:58:50] enyoti: idk if it's just overexposure or what but i lowkey cannot stand teto's voice anymore is it just me
+[06:59:27] prodchay: verity
+[07:07:21] aasd2gfn: nah u hve a point
+[07:11:21] enyoti: just saw an edit of the michael jordan trophy pic where he's holding a giant black dick and balls
+[07:11:27] enyoti: i guess bro
+[07:27:06] enyoti: good week for mixes
+[07:28:28] enyoti: https://x.com/x0_ox3/status/2111513730068459743 twitter putting some bullshit on my fyp
+[07:46:08] derpyfoxplayz: i did that shit unintentionally AINTNOWAY https://foxgirlsare.hot/raw/JdDVHyRvWBLcTzQry9
+[07:50:10] 1e16: how
+[07:50:15] 1e16: Glerm
+[07:58:24] enyoti: https://docs.google.com/spreadsheets/d/1Fo3QnnYazFlg37Ra0nWC5Krca6EXEM6I3vYplfuv
+[08:35:07] getchanned: @getchanned ok so I can rule out windows being windows cuz even after reinstalling windows it happened again
+[08:49:35] sencer173: !skin
+[08:49:35] streamelements: @sencer173 Current skin: FREEDOM DiVE REiMAGINED: https://osu.ppy.sh/community/forums/topics/2019099 | Skin Archive: https://skins.btmc.live
+[09:33:25] enyoti: i have 10 million things laying around my room
+[09:33:36] enyoti: in the middle of reorganizing Chatting
+[09:34:42] enyoti: perfect time to play osu
+[09:35:00] enyoti: i'm larping messy room
+[09:41:58] znxtech: @derpyfoxplayz fire domain
+[09:42:07] enyoti: !rs
+[09:42:09] sheppsubot: Recent score for Voyager: (Failed 79%) seatrus - V!rtuaresort [Sommerferien] +CL (-Atri-, 5.89*) 96.58% 243/1029 | (463/25/0/0) | 158.7pp (238.69 for 97.32% FC) | 8 seconds ago
+[09:42:10] enyoti: fire map
+[09:42:13] enyoti: and song
+[09:43:59] prodchay: hypergamy
+[09:45:21] enyoti: !rs
+[09:45:22] sheppsubot: Recent score for Voyager: (Failed 10%) Glass Animals - Take A Slice [Dream] +CL (Astrolis, 5.4*) 97.74% 119/944 | (57/2/0/0) | 183.6pp (257.42 for 99.78% FC) | 2 minutes 6 seconds ago
+[09:45:25] enyoti: !rs
+[09:45:26] sheppsubot: Recent score for Voyager: (Failed 30%) Sano Hiroaki feat. Tatsumi Megumi - Tsubomi (Long Version) [Eryngium] +CL (Primonix, 6.1*) 98.71% 344/2090 | (456/6/0/2) | 294.09pp (390.05 for 99.74% FC) | 8 seconds ago
+[09:45:33] enyoti: i love this song
+[09:52:40] enyoti: !rs
+[09:52:40] sheppsubot: Recent score for Voyager: (Failed 4%) HoneyWorks - Watashi no Tenshi feat. Narumi Sena (CV: Amamiya Sora) [I LOVE <3] +DTEZCL (-karUpA-, 6.43*) 96.97% 45/1268 | (32/0/0/1) | 157.81pp (342.2 for 100.0% FC) | 1 minutes 9 seconds ago
+[09:52:45] enyoti: honeyworkslop
+[10:10:32] enyoti: !rs
+[10:10:33] sheppsubot: Recent score for Voyager: (Failed 51%) cosMo@BousouP feat. Hatsune Miku - Machinegun Poem Doll [Chaotic Burst of Maniac Rhythm] +CL (Zoli, 6.97*) 88.29% 188/1393 | (448/72/2/13) | 183.56pp (371.75 for 95.24% FC) | 8 seconds ago
+[10:10:36] enyoti: banger
+[13:04:48] getchanned: !afk btmcLeave bed
+[13:04:48] sheppsubot: @getChanned Your afk has been set.
+[15:12:32] bbandi8: btmcLurk
+[15:21:20] florin1246: Hello
+[15:32:03] kamythol: =rmsg pogpegabot
+[15:32:06] kamychine: [2022-09-18 12:32:05] pog͏peg͏abo͏t: Pogpega @b͏ulb͏ekk You want a boyfriend?
+[15:57:56] znxtech: !afk gn https://youtu.be/NppDQO5yw0A
+[15:57:57] sheppsubot: @ZnxTech Your afk has been set.
+[16:45:05] florin1246: so dead
+[17:08:15] kamythol: piss
+[17:10:41] aasd2gfn: RNGdle 🎲 483014 ⬜ COMMON 🟩 🧘 Equilibrium 🟩 🥪 Sandwich ⬜ 🎰 Lucky Seven (Divisible) +8 more 3.447 EP https://rngdle.com
+[17:29:55] frumpy4: RNGdle 🎲 319545  ⬜ COMMON  🟩 🤝 Harshad Number 🟩 🧹 Semi-Clean ⬜ 🦘 Hopscotch +10 more  4,497 EP https://rngdle.com
+[17:29:55] frumpy4 has been timed out for 1s. 
+[17:38:24] florin1246: hi kamy
+[17:38:33] kamythol: sup
+[17:38:46] florin1246: I dont think i saw you around much lately
+[17:41:21] kamythol: i just don't really talk much
+[17:47:20] florin1246: yeah I know, you chat Chatting
+[17:47:43] frumpy4: chat dead
+[17:47:49] florin1246: yep
+[17:48:05] florin1246: !afk GoodNight
+[17:48:05] sheppsubot: @Florin1246 Your afk has been set.
+[17:48:08] kamythol: yeah i carried chat activity 🥱
+[17:48:19] florin1246: bring it ba k
+[17:48:58] kamythol: nah i'm too lazy for allat
+[18:28:33] enyoti: !osutop -i random
+[18:28:34] sheppsubot: Top 31 score for Voyager: Creative Life - I'm Screaming LOVE [D.N.Angel] +DTCL (yanlu, 5.86*) 99.63% 498/498 | (355/2/0/0) | 269.81pp | 3 years 0 months ago
+[18:28:52] enyoti: Deez Nuts Angel
+[18:32:02] enyoti: damn i missed the qualifiers pool showcase
+[18:32:15] enyoti: fuck my stupid chungus life
+[18:36:53] derpyfoxplayz: time to wait until ed goes live in another 2 weeks https://foxgirlsare.hot/raw/sHtxS1CmuxCPmXS208.png
+[18:47:20] frumpy4: !osutop -i random
+[18:47:20] sheppsubot: Top 67 score for frumpy4: Nijigasaki High School Idol Club - Colorful Dreams! Colorful Smiles! (TV Size) [Dream On!] +CL (Huzz, 5.71*) 98.91% 517/519 | (360/6/0/0) | 229.88pp | 4 years 5 months ago
+[18:47:24] frumpy4: 67
+[18:57:42] enyoti: six seven
+[18:57:57] aasd2gfn: Nice one man
+[18:58:04] enyoti: wasn't bro supposed to be live today
+[18:58:06] aasd2gfn: !osutop -i random
+[18:58:07] sheppsubot: Top 34 score for - Julio -: DJ Sharpnel - Back to the gate [Leave from the solitude] +CL (Firika, 6.57*) 96.23% 996/3059 | (1946/114/2/0) | 296.75pp (389.85 for 96.23% FC) | 1 years 11 months ago
+[18:58:12] enyoti: (i did see the tweet)
+[18:58:15] aasd2gfn: When is he supposed to be live
+[18:58:27] enyoti: he's not going live
+[18:58:42] aasd2gfn: gg another 2 week vacation
+[18:58:47] aasd2gfn: Did he go to the lan or smt
+[19:34:25] derpyfoxplayz: yeah he did
+[20:29:15] lv60risu: xdd https://ri.nadeko.net/Zkar9bc.png
+[21:40:32] kamythol: git.gay
+[21:40:32] kamythol has been timed out for 1s. 
+[21:40:57] frumpy4: no thanks
+[21:54:16] kamythol: im losing my hearing or some shit why is everything quiet now
+[21:54:52] kamythol: nvm it's fucking replaygain putting negative gain on everything
+[21:54:55] kamythol: useless Fuck
+[22:10:51] Started upload...
+[22:10:52] Your image has been uploaded tohttps://ftn.s-ul.eu/cx4PbT7i(Deletion link:https://s-ul.eu/delete.php?file=cx4PbT7i&key={key}).
+[22:11:04] kamythol: https://ftn.s-ul.eu/cx4PbT7i this can't be a real thing that happens
+[22:11:04] kamythol has been timed out for 1s. 
+[22:26:29] kamythol: now i wonder
+[22:26:34] kamythol: can ai re denuvo
+[23:12:58] kamythol: https://redlib.catsarch.com/r/jailbreak/comments/1x87heu/untethered_2701_iphone_18_jailbreak_we_are_so_back/ interesting....
+[23:12:58] kamythol has been timed out for 1s. 
+[23:18:52] kamythol: man that shit looks like pure butt
+[23:20:41] kamythol: bro jesus christ i thought you could turn off liquid ass all this time
+[23:20:46] kamythol: 😭
+[23:40:26] defendium: !remind 20m DinkDonk
+[23:40:27] sheppsubot: @Defendium Set reminder to occur in 20 minutes 0 seconds YIPPEE

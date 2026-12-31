@@ -49,3 +49,14 @@ pub fn determine_winner(player_list: Vec<match_history::Player>, uuid: Option<St
     };
     return winner
 }
+
+pub fn fmt_avg(total_ms: u64, matches: u64) -> String {
+    if matches == 0 {
+        return String::from("--:--");
+    }
+    let avg_ms = total_ms / matches;
+    let secs = avg_ms / 1000;
+    let minutes = secs / 60;
+    let seconds = secs % 60;
+    format!("{:02}:{:02}", minutes, seconds)
+}
