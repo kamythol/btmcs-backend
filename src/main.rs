@@ -34,4 +34,5 @@ fn rocket() -> _ {
         .mount("/twitch", routes![Twitch::latest_streams])
         // .mount("/twitter", routes![Twitter::get_followers])
         .mount("/chat-wrapped", routes![wrapped::get_chatter_data])
+        // .mount("/chat-wrapped", routes![wrapped::gen_data])
 }
